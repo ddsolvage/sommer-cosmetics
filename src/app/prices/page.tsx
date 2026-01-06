@@ -58,9 +58,9 @@ export default function PricesPage() {
   return (
     <>
       <Section>
-        <div className="text-left space-y-4">
-          <h1 className="text-4xl md:text-5xl font-bold font-headline">Pricing Plans</h1>
-          <p className="text-lg text-muted-foreground max-w-2xl">
+        <div className="space-y-4">
+          <h1>Pricing Plans</h1>
+          <p className="max-w-2xl">
             Choose a plan that fits your project's needs. All plans are built on our stable, mobile-first scaffold.
           </p>
         </div>
@@ -71,7 +71,7 @@ export default function PricesPage() {
           {pricingTiers.map((tier) => (
             <Card key={tier.name} className={`flex flex-col ${tier.isFeatured ? 'border-primary ring-2 ring-primary' : ''}`}>
               <CardHeader>
-                <CardTitle>{tier.name}</CardTitle>
+                <CardTitle as="h2">{tier.name}</CardTitle>
                 <CardDescription>{tier.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-grow">
@@ -83,7 +83,7 @@ export default function PricesPage() {
                   {tier.features.map((feature) => (
                     <li key={feature} className="flex items-start">
                       <Check className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />
-                      <span className="text-muted-foreground">{feature}</span>
+                      <span>{feature}</span>
                     </li>
                   ))}
                 </ul>

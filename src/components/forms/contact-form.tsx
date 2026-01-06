@@ -41,7 +41,7 @@ export function ContactForm() {
   return (
     <Card className="w-full">
       <CardHeader>
-        <CardTitle>Send us a message</CardTitle>
+        <CardTitle as="h2">Send us a message</CardTitle>
         <CardDescription>
           We'll get back to you as soon as possible.
         </CardDescription>

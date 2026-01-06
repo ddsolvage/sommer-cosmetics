@@ -30,8 +30,8 @@ export default function ServicesPage() {
     <>
       <Section>
         <div className="space-y-4">
-          <h1 className="text-4xl md:text-5xl font-bold font-headline">Our Services</h1>
-          <p className="text-lg text-muted-foreground">
+          <h1>Our Services</h1>
+          <p>
             Providing the structural integrity for your digital projects.
           </p>
         </div>
@@ -43,7 +43,7 @@ export default function ServicesPage() {
               <CardHeader>
                 <div className="flex items-center gap-4">
                   {service.icon}
-                  <CardTitle>{service.title}</CardTitle>
+                  <CardTitle as="h2">{service.title}</CardTitle>
                 </div>
               </CardHeader>
               <CardContent className="flex-grow space-y-4">
@@ -59,7 +59,7 @@ export default function ServicesPage() {
                     />
                   </div>
                 )}
-                <p className="text-muted-foreground">{service.description}</p>
+                <p>{service.description}</p>
               </CardContent>
             </Card>
           ))}

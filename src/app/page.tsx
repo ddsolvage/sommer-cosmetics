@@ -14,10 +14,10 @@ export default function Home() {
       <Section>
         <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div className="space-y-6">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-headline tracking-tight">
+            <h1>
               Build Stable, Responsive Websites
             </h1>
-            <p className="text-lg text-muted-foreground">
+            <p>
               Leverage a powerful, mobile-first scaffold designed for clean scaling and predictability. Focus on your content, not on fighting layout quirks.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -60,11 +60,11 @@ export default function Home() {
             )}
           </div>
           <div className="order-1 md:order-2 space-y-4">
-            <h2 className="text-3xl md:text-4xl font-bold font-headline">Predictable by Design</h2>
-            <p className="text-muted-foreground">
+            <h2>Predictable by Design</h2>
+            <p>
               With a foundation of CSS Grid for sections and strict layout rules, every component fits perfectly into place. Say goodbye to unpredictable rendering and hello to a stable, maintainable codebase.
             </p>
-            <ul className="space-y-2 text-muted-foreground">
+            <ul className="space-y-2">
               <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Mobile-first responsive design.</li>
               <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Consistent sections across all pages.</li>
               <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Strict breakpoints for controlled scaling.</li>

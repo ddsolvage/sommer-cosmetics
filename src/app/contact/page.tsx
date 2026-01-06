@@ -7,8 +7,8 @@ export default function ContactPage() {
     <>
       <Section>
         <div className="space-y-4">
-          <h1 className="text-4xl md:text-5xl font-bold font-headline">Contact Us</h1>
-          <p className="text-lg text-muted-foreground max-w-2xl">
+          <h1>Contact Us</h1>
+          <p className="max-w-2xl">
             Have a question or want to start a project? We'd love to hear from you.
           </p>
         </div>
@@ -24,8 +24,8 @@ export default function ContactPage() {
                   </div>
               </div>
               <div>
-                <h3 className="text-lg font-medium">Email</h3>
-                <p className="text-muted-foreground">General Inquiries</p>
+                <h3>Email</h3>
+                <p>General Inquiries</p>
                 <a href="mailto:hello@scaffoldpro.com" className="text-primary hover:underline">
                   hello@scaffoldpro.com
                 </a>
@@ -38,8 +38,8 @@ export default function ContactPage() {
                   </div>
               </div>
               <div>
-                <h3 className="text-lg font-medium">Phone</h3>
-                <p className="text-muted-foreground">Mon-Fri from 9am to 5pm.</p>
+                <h3>Phone</h3>
+                <p>Mon-Fri from 9am to 5pm.</p>
                 <a href="tel:+1234567890" className="text-primary hover:underline">
                   +1 (234) 567-890
                 </a>
@@ -52,8 +52,8 @@ export default function ContactPage() {
                   </div>
               </div>
               <div>
-                <h3 className="text-lg font-medium">Location</h3>
-                <p className="text-muted-foreground">123 Structure St, Grid City, 12345</p>
+                <h3>Location</h3>
+                <p>123 Structure St, Grid City, 12345</p>
                 <a href="#" className="text-primary hover:underline">
                   View on map
                 </a>

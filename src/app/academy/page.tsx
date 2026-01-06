@@ -11,13 +11,13 @@ export default function AcademyPage() {
         <Section>
             <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
                 <div className="space-y-6">
-                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-headline tracking-tight">
+                    <h1>
                         Join the Academy
                     </h1>
-                    <p className="text-lg text-muted-foreground">
+                    <p>
                         Master the art of building robust, scalable web structures. Our academy offers hands-on courses designed to teach you the principles of predictable and clean web development, from layout fundamentals to advanced scaffolding techniques.
                     </p>
-                    <p className="text-muted-foreground">
+                    <p>
                         Learn how to avoid common pitfalls and build websites that are easy to maintain and scale. Our curriculum is focused on practical skills that you can apply immediately to your projects.
                     </p>
                     <Button asChild size="lg">

@@ -44,7 +44,7 @@ export function ApplicationForm() {
     <Section>
       <Card className="max-w-2xl mx-auto">
         <CardHeader>
-          <CardTitle>Academy Application</CardTitle>
+          <CardTitle as="h1">Academy Application</CardTitle>
           <CardDescription>
             Tell us a bit about yourself and why you want to join.
           </CardDescription>

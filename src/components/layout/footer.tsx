@@ -19,7 +19,7 @@ export function Footer() {
               <Mountain className="h-8 w-8 text-primary" />
               <span className="font-bold text-2xl">Scaffold Pro</span>
             </Link>
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm">
               A multi-page, mobile-first website scaffold built for stability and predictability.
             </p>
           </div>
@@ -30,7 +30,7 @@ export function Footer() {
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(0, 3).map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="text-base text-muted-foreground hover:text-primary">
+                      <Link href={link.href} className="text-base hover:text-primary">
                         {link.label}
                       </Link>
                     </li>
@@ -42,7 +42,7 @@ export function Footer() {
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(3).map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="text-base text-muted-foreground hover:text-primary">
+                      <Link href={link.href} className="text-base hover:text-primary">
                         {link.label}
                       </Link>
                     </li>
@@ -55,10 +55,10 @@ export function Footer() {
                 <h3 className="text-sm font-semibold tracking-wider uppercase">Legal</h3>
                 <ul className="mt-4 space-y-4">
                   <li>
-                    <Link href="#" className="text-base text-muted-foreground hover:text-primary">Privacy Policy</Link>
+                    <Link href="#" className="text-base hover:text-primary">Privacy Policy</Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-base text-muted-foreground hover:text-primary">Terms of Service</Link>
+                    <Link href="#" className="text-base hover:text-primary">Terms of Service</Link>
                   </li>
                 </ul>
               </div>
@@ -66,7 +66,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-border pt-8">
-          <p className="text-base text-muted-foreground text-center">&copy; {new Date().getFullYear()} Scaffold Pro. All rights reserved.</p>
+          <p className="text-base text-center">&copy; {new Date().getFullYear()} Scaffold Pro. All rights reserved.</p>
         </div>
       </div>
     </footer>
