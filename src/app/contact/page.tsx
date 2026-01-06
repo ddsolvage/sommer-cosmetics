@@ -41,7 +41,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <h3 className="text-xl">Telefon</h3>
-                <p>Studio-Zeiten: 10:00 bis 18:00, Di-Sa.</p>
+                <p>Studio-Zeiten: Di–Sa, 10–18 Uhr.</p>
                 <a href="tel:+49123456789" className="text-primary hover:underline">
                   +49 123 456789
                 </a>
@@ -76,3 +76,5 @@ export default function ContactPage() {
     </>
   );
 }
+
+    

@@ -49,7 +49,7 @@ export default function ServicesPage() {
         <div className="space-y-4 text-center">
           <h1>Behandlungen</h1>
           <p className="max-w-2xl mx-auto">
-            Unsere Behandlungen sind geprägt von Präzision, Qualität und einer individuellen Beratung, um für Sie das bestmögliche Ergebnis zu erzielen.
+            Geprägt von Präzision, Qualität und einer individuellen Beratung, um für Sie das bestmögliche Ergebnis zu erzielen.
           </p>
         </div>
       </Section>
@@ -131,3 +131,5 @@ export default function ServicesPage() {
     </>
   );
 }
+
+    

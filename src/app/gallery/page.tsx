@@ -27,7 +27,7 @@ export default function GalleryPage() {
         <div className="space-y-4 text-center">
           <h1>Galerie</h1>
           <p className="max-w-2xl mx-auto">
-            Ein Einblick in die Ergebnisse unserer Behandlungen und Eindrücke aus den Schulungen unserer Academy.
+            Ein Einblick in die Ergebnisse unserer Behandlungen und Eindrücke aus der Academy.
           </p>
         </div>
       </Section>
@@ -84,3 +84,5 @@ export default function GalleryPage() {
     </>
   );
 }
+
+    

@@ -50,7 +50,7 @@ export function ApplicationForm() {
         <CardHeader className="text-center">
           <CardTitle as="h1">Academy Bewerbung</CardTitle>
           <CardDescription className="max-w-prose mx-auto">
-            Bitte füllen Sie das Formular aus, um sich für unsere professionellen Schulungen zu bewerben. Wir prüfen jede Bewerbung sorgfältig, um sicherzustellen, dass unsere intensiven Programme zu Ihnen und Ihren Zielen passen.
+            Bitte füllen Sie das Formular aus. Wir prüfen jede Bewerbung sorgfältig, um sicherzustellen, dass unsere Programme zu Ihnen und Ihren Zielen passen.
           </CardDescription>
         </CardHeader>
         <CardContent className="p-0 sm:p-6 sm:border-0 sm:bg-transparent">
@@ -116,3 +116,5 @@ export function ApplicationForm() {
     </Section>
   );
 }
+
+    

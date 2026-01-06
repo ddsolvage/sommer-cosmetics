@@ -5,3 +5,5 @@ export default function ApplyPage() {
     <ApplicationForm />
   );
 }
+
+    

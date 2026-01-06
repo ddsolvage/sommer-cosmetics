@@ -26,7 +26,7 @@ export default function Home() {
 
   return (
     <>
-      <Section className="relative min-h-[70vh] flex items-center">
+      <Section className="relative flex items-center min-h-[60vh]">
         <div className="absolute inset-0">
           {heroImage && (
             <Image
@@ -41,14 +41,14 @@ export default function Home() {
           <div className="absolute inset-0 bg-background/70"></div>
         </div>
         <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-          <div className="space-y-6 text-center md:text-left">
+          <div className="space-y-6 text-left">
             <h1 className="text-foreground">
-              SOMMER Cosmetics
+              Präzision in Reinform.
             </h1>
             <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
-              Premium Behandlungen für Wimpern, Augenbrauen und Haut.
+              Studio für spezialisierte Kosmetik & professionelle Ausbildung.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <div className="flex flex-col sm:flex-row gap-4 justify-start">
               <Button asChild size="lg">
                 <Link href="/contact">Termin anfragen</Link>
               </Button>
@@ -84,7 +84,7 @@ export default function Home() {
       <Section>
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
             <h2>Behandlungen</h2>
-            <p>Entdecken Sie unsere spezialisierten Behandlungen, die auf Präzision, Qualität und Ästhetik ausgerichtet sind.</p>
+            <p>Spezialisierte Behandlungen, die auf Präzision, Qualität und eine ruhige Ästhetik ausgerichtet sind.</p>
         </div>
         <div className="grid md:grid-cols-3 gap-8">
             <Link href="/services" className="group">
@@ -96,7 +96,7 @@ export default function Home() {
                     )}
                     <div className="p-6 text-center">
                         <h3 className="mb-2 text-2xl">Wimpern</h3>
-                        <p>Perfekt applizierte Wimpernverlängerungen und -liftings für einen ausdrucksstarken Blick.</p>
+                        <p>Wimpernverlängerungen und -liftings für einen ausdrucksstarken, definierten Blick.</p>
                     </div>
                 </Card>
             </Link>
@@ -109,7 +109,7 @@ export default function Home() {
                     )}
                     <div className="p-6 text-center">
                         <h3 className="mb-2 text-2xl">Brows</h3>
-                        <p>Professionelles Brow-Styling, von Shaping bis Lamination, für perfekt definierte Augenbrauen.</p>
+                        <p>Professionelles Brow-Styling für eine Form, die Ihre Gesichtszüge unterstreicht.</p>
                     </div>
                 </Card>
             </Link>
@@ -132,7 +132,7 @@ export default function Home() {
       <Section className="bg-secondary">
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
             <h2>Galerie</h2>
-            <p>Ein Einblick in die Qualität und Präzision unserer Arbeit im Studio und in unseren Schulungen.</p>
+            <p>Ein Einblick in die Qualität und Präzision unserer Arbeit.</p>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4">
             {galleryImages.map((image) => (
@@ -160,7 +160,7 @@ export default function Home() {
             <div className="order-1 md:order-2 space-y-6">
                 <h2>SOMMER Academy</h2>
                 <p className="text-lg">
-                    Professionelle Schulungen für angehende & fortgeschrittene Stylistinnen. Wir vermitteln praxisnahes Wissen und Techniken auf höchstem Niveau für eine erfolgreiche Karriere.
+                    Professionelle Ausbildung für angehende & fortgeschrittene Stylistinnen. Wir vermitteln Techniken auf höchstem Niveau für eine erfolgreiche Karriere.
                 </p>
                 <Button asChild size="lg">
                     <Link href="/academy">Zur Academy</Link>
@@ -172,7 +172,7 @@ export default function Home() {
        <Section className="bg-secondary/50">
         <div className="text-center space-y-6 max-w-xl mx-auto">
             <h2>Kontakt</h2>
-            <p className="max-w-2xl mx-auto">Haben Sie Fragen oder möchten Sie einen Termin vereinbaren? Wir sind für Sie da.</p>
+            <p className="max-w-2xl mx-auto">Haben Sie Fragen oder möchten Sie einen Termin vereinbaren?</p>
             <div className="flex flex-col sm:flex-row gap-8 justify-center items-center">
                 <a href="mailto:info@sommer-cosmetics.de" className="flex items-center gap-2 text-lg hover:text-primary">
                     <Mail className="h-5 w-5" /> info@sommer-cosmetics.de
@@ -189,3 +189,5 @@ export default function Home() {
     </>
   );
 }
+
+    

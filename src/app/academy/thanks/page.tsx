@@ -17,7 +17,7 @@ export default function ThanksPage() {
           </CardHeader>
           <CardContent className="space-y-6">
             <CardDescription>
-              Vielen Dank für Ihr Interesse an der SOMMER Academy. Ihre Bewerbung wurde erfolgreich übermittelt und wird nun von uns geprüft. Wir werden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen melden, um die nächsten Schritte zu besprechen.
+              Vielen Dank für Ihr Interesse an der SOMMER Academy. Ihre Bewerbung wurde übermittelt. Wir prüfen jede Anfrage sorgfältig und melden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen, um die nächsten Schritte zu besprechen.
             </CardDescription>
             <Button asChild variant="secondary">
               <Link href="/">Zurück zur Startseite</Link>
@@ -28,3 +28,5 @@ export default function ThanksPage() {
     </Section>
   );
 }
+
+    

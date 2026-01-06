@@ -11,19 +11,19 @@ const programs = [
         title: "Wimpern Grundausbildung",
         duration: "3 Tage Intensiv",
         includes: ["1:1 Technik", "Materialkunde", "Hygiene", "Starter-Kit", "Zertifikat"],
-        target: "Für Anfängerinnen ohne Vorkenntnisse."
+        target: "Für Anfängerinnen ohne Vorkenntnisse, die höchste Standards von Anfang an lernen möchten."
     },
     {
         title: "Volumen & Perfektionstraining",
         duration: "2 Tage",
         includes: ["Volumentechniken (2D-5D)", "Fächertechnik", "Kleben & Haltbarkeit", "Zertifikat"],
-        target: "Für Stylistinnen mit Grundkenntnissen."
+        target: "Für Stylistinnen mit Grundkenntnissen, die ihre Technik auf ein neues Level heben wollen."
     },
     {
         title: "Lash- & Browlifting Kombi",
         duration: "1 Tag",
         includes: ["Lashlifting Theorie & Praxis", "Browlifting Theorie & Praxis", "Starter-Kit", "Zertifikat"],
-        target: "Für alle, die ihr Service-Angebot erweitern wollen."
+        target: "Für alle, die ihr Service-Angebot mit gefragten Behandlungen erweitern wollen."
     }
 ];
 
@@ -38,10 +38,10 @@ export default function AcademyPage() {
                             SOMMER Academy
                         </h1>
                         <p className="text-xl font-light">
-                           Professionelle Schulungen für eine erfolgreiche Karriere in der Beauty-Branche. Wir bilden die nächste Generation von Expertinnen aus.
+                           Professionelle Ausbildung für eine erfolgreiche Karriere. Wir bilden die nächste Generation von Beauty-Expertinnen aus.
                         </p>
                         <p>
-                            Unsere Schulungen sind darauf ausgelegt, Ihnen nicht nur präzise Techniken, sondern auch das nötige unternehmerische Wissen zu vermitteln. Wir legen Wert auf kleine Gruppen, intensive Betreuung und praxisnahe Übungen an Modellen.
+                            Unsere Schulungen sind darauf ausgelegt, Ihnen präzise Techniken und fundiertes unternehmerisches Wissen zu vermitteln. Wir legen Wert auf kleine Gruppen und intensive Betreuung.
                         </p>
                         <Button asChild size="lg">
                             <Link href="/academy/apply">Bewerbung starten</Link>
@@ -102,7 +102,7 @@ export default function AcademyPage() {
                         <ul className="space-y-8">
                             <li>
                                 <p className="font-semibold text-foreground mb-1">Anfängerinnen</p>
-                                <p>Die den Grundstein für eine erfolgreiche Karriere legen wollen und höchste Standards von Anfang an lernen möchten.</p>
+                                <p>Die den Grundstein für eine erfolgreiche Karriere legen und höchste Standards anstreben.</p>
                             </li>
                             <li>
                                 <p className="font-semibold text-foreground mb-1">Selbstständige Stylistinnen</p>
@@ -110,7 +110,7 @@ export default function AcademyPage() {
                             </li>
                             <li>
                                 <p className="font-semibold text-foreground mb-1">Studio-Inhaberinnen</p>
-                                <p>Die ihr Team auf den höchsten Qualitätsstandard bringen und die neuesten Techniken im Studio anbieten wollen.</p>
+                                <p>Die ihr Team auf den höchsten Qualitätsstandard bringen und die neuesten Techniken anbieten wollen.</p>
                             </li>
                         </ul>
                     </div>
@@ -145,3 +145,5 @@ export default function AcademyPage() {
         </>
     );
 }
+
+    

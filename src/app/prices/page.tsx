@@ -37,7 +37,7 @@ export default function PricesPage() {
         <div className="space-y-4 text-center">
           <h1>Preise</h1>
           <p className="max-w-2xl mx-auto">
-            Eine transparente Übersicht über die Preise für unsere Behandlungen und Academy-Schulungen.
+            Eine transparente Übersicht für unsere Behandlungen und Academy-Schulungen.
           </p>
         </div>
       </Section>
@@ -63,7 +63,7 @@ export default function PricesPage() {
                     </div>
                 </div>
                  <p className="text-muted-foreground text-sm">
-                    Alle Preise sind Richtwerte und können je nach individuellem Aufwand variieren. Der Endpreis wird vor der Behandlung in einer persönlichen Beratung festgelegt. Alle Preise sind inkl. gesetzlicher MwSt.
+                    Alle Preise sind Richtwerte und können je nach individuellem Aufwand variieren. Der Endpreis wird vor der Behandlung festgelegt. Alle Preise sind inkl. gesetzlicher MwSt.
                 </p>
                  <Button asChild size="lg">
                     <Link href="/contact">Termin anfragen</Link>
@@ -73,7 +73,7 @@ export default function PricesPage() {
                 <Card className="bg-secondary border-0">
                     <CardHeader>
                         <CardTitle as="h2">Academy</CardTitle>
-                        <CardDescription>Investieren Sie in Ihre berufliche Zukunft mit unseren professionellen Schulungen.</CardDescription>
+                        <CardDescription>Investition in Ihre berufliche Zukunft.</CardDescription>
                     </CardHeader>
                     <CardContent>
                         <PriceTable data={prices.academy} />
@@ -108,3 +108,5 @@ function PriceTable({ data }: { data: { service: string; price: string }[] }) {
         </div>
     )
 }
+
+    
