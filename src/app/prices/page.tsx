@@ -56,43 +56,47 @@ const pricingTiers = [
 
 export default function PricesPage() {
   return (
-    <Section>
-      <div className="text-left space-y-4 mb-12">
-        <h1 className="text-4xl md:text-5xl font-bold font-headline">Pricing Plans</h1>
-        <p className="text-lg text-muted-foreground max-w-2xl">
-          Choose a plan that fits your project's needs. All plans are built on our stable, mobile-first scaffold.
-        </p>
-      </div>
+    <>
+      <Section>
+        <div className="text-left space-y-4">
+          <h1 className="text-4xl md:text-5xl font-bold font-headline">Pricing Plans</h1>
+          <p className="text-lg text-muted-foreground max-w-2xl">
+            Choose a plan that fits your project's needs. All plans are built on our stable, mobile-first scaffold.
+          </p>
+        </div>
+      </Section>
 
-      <div className="grid lg:grid-cols-3 gap-8 items-start">
-        {pricingTiers.map((tier) => (
-          <Card key={tier.name} className={`flex flex-col ${tier.isFeatured ? 'border-primary ring-2 ring-primary' : ''}`}>
-            <CardHeader>
-              <CardTitle>{tier.name}</CardTitle>
-              <CardDescription>{tier.description}</CardDescription>
-            </CardHeader>
-            <CardContent className="flex-grow">
-              <div className="mb-6">
-                <span className="text-4xl font-bold">{tier.price}</span>
-                <span className="text-muted-foreground">{tier.pricePeriod}</span>
-              </div>
-              <ul className="space-y-4">
-                {tier.features.map((feature) => (
-                  <li key={feature} className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />
-                    <span className="text-muted-foreground">{feature}</span>
-                  </li>
-                ))}
-              </ul>
-            </CardContent>
-            <CardFooter>
-              <Button asChild className="w-full" variant={tier.isFeatured ? 'default' : 'secondary'}>
-                <Link href={tier.ctaLink}>{tier.cta}</Link>
-              </Button>
-            </CardFooter>
-          </Card>
-        ))}
-      </div>
-    </Section>
+      <Section>
+        <div className="grid lg:grid-cols-3 gap-8 items-start">
+          {pricingTiers.map((tier) => (
+            <Card key={tier.name} className={`flex flex-col ${tier.isFeatured ? 'border-primary ring-2 ring-primary' : ''}`}>
+              <CardHeader>
+                <CardTitle>{tier.name}</CardTitle>
+                <CardDescription>{tier.description}</CardDescription>
+              </CardHeader>
+              <CardContent className="flex-grow">
+                <div className="mb-6">
+                  <span className="text-4xl font-bold">{tier.price}</span>
+                  <span className="text-muted-foreground">{tier.pricePeriod}</span>
+                </div>
+                <ul className="space-y-4">
+                  {tier.features.map((feature) => (
+                    <li key={feature} className="flex items-start">
+                      <Check className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />
+                      <span className="text-muted-foreground">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </CardContent>
+              <CardFooter>
+                <Button asChild className="w-full" variant={tier.isFeatured ? 'default' : 'secondary'}>
+                  <Link href={tier.ctaLink}>{tier.cta}</Link>
+                </Button>
+              </CardFooter>
+            </Card>
+          ))}
+        </div>
+      </Section>
+    </>
   );
 }
