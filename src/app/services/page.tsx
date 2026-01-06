@@ -2,67 +2,128 @@ import { Section } from "@/components/layout/section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Eye, Droplets, Sparkles } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
-const services = [
-  {
-    title: "Lash Artistry",
-    description: "Meticulously applied lash extensions using premium materials. Each set is customized to enhance your natural eye shape, with a focus on lash health and longevity.",
-    icon: <Eye className="h-8 w-8 text-primary" />,
+const treatments = {
+  wimpern: {
+    title: "Wimpern",
+    description: "Unsere Wimpernbehandlungen werden mit höchster Präzision und den besten Materialien durchgeführt, um einen langanhaltenden und natürlichen Look zu gewährleisten.",
     image: PlaceHolderImages.find(p => p.id === "service1"),
+    services: [
+      { name: "Klassische Wimpernverlängerung - Neuanlage", desc: "Für einen dezenten, natürlichen Look." },
+      { name: "Volumentechnik - Neuanlage", desc: "Für mehr Dichte und einen dramatischen Augenaufschlag." },
+      { name: "Hybrid-Technik - Neuanlage", desc: "Eine Mischung aus klassischer und Volumentechnik." },
+      { name: "Wimpernlifting (Lashlifting)", desc: "Verleiht den Naturwimpern einen starken Schwung nach oben." },
+      { name: "Auffülltermine", desc: "Regelmäßiges Auffüllen zur Erhaltung der Dichte." },
+    ]
   },
-  {
-    title: "Brow Couture",
-    description: "Expert brow shaping, tinting, and lamination services. We design and perfect your brows to create a polished, balanced look that frames your features.",
-    icon: <Sparkles className="h-8 w-8 text-primary" />,
+  brows: {
+    title: "Brows",
+    description: "Perfekt geformte Augenbrauen, die Ihr Gesicht optimal zur Geltung bringen. Wir bieten verschiedene Techniken für ein individuelles Ergebnis.",
     image: PlaceHolderImages.find(p => p.id === "service2"),
+     services: [
+      { name: "Browlifting / Lamination", desc: "Bringt die Augenbrauen in eine perfekte Form und fixiert sie." },
+      { name: "Augenbrauen formen & färben", desc: "Klassisches Zupfen und Färben für eine klare Kontur." },
+      { name: "Henna Brows", desc: "Färbt sowohl die Härchen als auch die Haut für ein volleres Ergebnis." },
+      { name: "Brow Styling", desc: "Professionelle Formgebung und Beratung für Ihre Augenbrauen." },
+    ]
   },
-  {
-    title: "Skin Rituals",
-    description: "Result-driven facials and skin treatments tailored to your specific needs. Our approach combines advanced techniques with calming protocols for healthy, radiant skin.",
-    icon: <Droplets className="h-8 w-8 text-primary" />,
+  skin: {
+    title: "Skin",
+    description: "Unsere Gesichtsbehandlungen sind darauf ausgerichtet, Ihre Hautgesundheit gezielt zu verbessern und für einen strahlenden Teint zu sorgen.",
     image: PlaceHolderImages.find(p => p.id === "service3"),
+    services: [
+      { name: "Microneedling", desc: "Zur Anregung der Kollagenproduktion und Hautverjüngung." },
+      { name: "Aquafacial / Hydrofacial", desc: "Tiefenreinigung und Hydratation für einen sofortigen Glow." },
+      { name: "Klassische Gesichtsbehandlung", desc: "Reinigung, Peeling, Maske – auf Ihren Hauttyp abgestimmt." },
+      { name: "Chemische Peelings", desc: "Zur Behandlung von Akne, Pigmentflecken und feinen Linien." },
+    ]
   },
-];
+};
 
 export default function ServicesPage() {
   return (
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Studio Services</h1>
-          <p>
-            Our treatments are defined by precision, quality, and personalized care.
+          <h1>Behandlungen</h1>
+          <p className="max-w-2xl">
+            Unsere Behandlungen sind geprägt von Präzision, Qualität und einer individuellen Beratung, um für Sie das bestmögliche Ergebnis zu erzielen.
           </p>
         </div>
       </Section>
-      <Section>
-        <div className="grid gap-8 md:grid-cols-1 lg:grid-cols-3">
-          {services.map((service) => (
-            <Card key={service.title} className="flex flex-col">
-              <CardHeader>
-                <div className="flex items-center gap-4">
-                  {service.icon}
-                  <CardTitle as="h2">{service.title}</CardTitle>
+      
+      <Section id="wimpern">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div>
+                <h2>{treatments.wimpern.title}</h2>
+                <p className="mb-6">{treatments.wimpern.description}</p>
+                <ul className="space-y-4 mb-8">
+                    {treatments.wimpern.services.map(s => (
+                        <li key={s.name}>
+                            <h3 className="text-lg font-semibold">{s.name}</h3>
+                            <p>{s.desc}</p>
+                        </li>
+                    ))}
+                </ul>
+                <div className="flex flex-col sm:flex-row gap-4">
+                    <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
+                    <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
                 </div>
-              </CardHeader>
-              <CardContent className="flex-grow space-y-4">
-                {service.image && (
-                  <div className="aspect-[4/3]">
-                    <Image
-                      src={service.image.imageUrl}
-                      alt={service.image.description}
-                      width={600}
-                      height={450}
-                      className="rounded-md object-cover w-full h-full"
-                      data-ai-hint={service.image.imageHint}
-                    />
-                  </div>
-                )}
-                <p>{service.description}</p>
-              </CardContent>
-            </Card>
-          ))}
+            </div>
+            <div className="aspect-[4/3]">
+                {treatments.wimpern.image && <Image src={treatments.wimpern.image.imageUrl} alt={treatments.wimpern.image.description} width={800} height={600} className="rounded-lg object-cover w-full h-full" data-ai-hint={treatments.wimpern.image.imageHint} />}
+            </div>
+        </div>
+      </Section>
+      
+      <Section id="brows" className="bg-secondary">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div className="order-2 md:order-1 aspect-[4/3]">
+                {treatments.brows.image && <Image src={treatments.brows.image.imageUrl} alt={treatments.brows.image.description} width={800} height={600} className="rounded-lg object-cover w-full h-full" data-ai-hint={treatments.brows.image.imageHint} />}
+            </div>
+            <div className="order-1 md:order-2">
+                <h2>{treatments.brows.title}</h2>
+                <p className="mb-6">{treatments.brows.description}</p>
+                <ul className="space-y-4 mb-8">
+                    {treatments.brows.services.map(s => (
+                        <li key={s.name}>
+                            <h3 className="text-lg font-semibold">{s.name}</h3>
+                            <p>{s.desc}</p>
+                        </li>
+                    ))}
+                </ul>
+                <div className="flex flex-col sm:flex-row gap-4">
+                    <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
+                    <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
+                </div>
+            </div>
+        </div>
+      </Section>
+
+      <Section id="skin">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div>
+                <h2>{treatments.skin.title}</h2>
+                <p className="mb-6">{treatments.skin.description}</p>
+                <ul className="space-y-4 mb-8">
+                    {treatments.skin.services.map(s => (
+                        <li key={s.name}>
+                            <h3 className="text-lg font-semibold">{s.name}</h3>
+                            <p>{s.desc}</p>
+                        </li>
+                    ))}
+                </ul>
+                <div className="flex flex-col sm:flex-row gap-4">
+                    <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
+                    <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
+                </div>
+            </div>
+            <div className="aspect-[4/3]">
+                {treatments.skin.image && <Image src={treatments.skin.image.imageUrl} alt={treatments.skin.image.description} width={800} height={600} className="rounded-lg object-cover w-full h-full" data-ai-hint={treatments.skin.image.imageHint} />}
+            </div>
         </div>
       </Section>
     </>

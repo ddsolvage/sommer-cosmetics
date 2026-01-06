@@ -4,16 +4,18 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 
 const applicationSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters."),
-  email: z.string().email("Invalid email address."),
-  experience: z.string().min(1, "Please select your experience level."),
-  reason: z.string().min(10, "Reason must be at least 10 characters.").max(500),
+  name: z.string().min(2, "Name muss mindestens 2 Zeichen lang sein."),
+  email: z.string().email("Ungültige E-Mail-Adresse."),
+  phone: z.string().min(5, "Ungültige Telefonnummer."),
+  experience: z.string().min(1, "Bitte wählen Sie Ihr Erfahrungslevel aus."),
+  goal: z.string().min(1, "Bitte wählen Sie Ihr Ziel aus."),
+  message: z.string().min(10, "Nachricht muss mindestens 10 Zeichen lang sein.").max(500),
 });
 
 const contactSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters."),
-  email: z.string().email("Invalid email address."),
-  message: z.string().min(10, "Message must be at least 10 characters.").max(1000),
+  name: z.string().min(2, "Name muss mindestens 2 Zeichen lang sein."),
+  email: z.string().email("Ungültige E-Mail-Adresse."),
+  message: z.string().min(10, "Nachricht muss mindestens 10 Zeichen lang sein.").max(1000),
 });
 
 export type FormState = {
@@ -27,13 +29,15 @@ export async function submitApplication(prevState: FormState, formData: FormData
   const validatedFields = applicationSchema.safeParse({
     name: formData.get("name"),
     email: formData.get("email"),
+    phone: formData.get("phone"),
     experience: formData.get("experience"),
-    reason: formData.get("reason"),
+    goal: formData.get("goal"),
+    message: formData.get("message"),
   });
 
   if (!validatedFields.success) {
     return {
-      message: "Form submission failed. Please check the errors.",
+      message: "Formularübermittlung fehlgeschlagen. Bitte überprüfen Sie die Fehler.",
       errors: validatedFields.error.flatten().fieldErrors,
     };
   }
@@ -55,7 +59,7 @@ export async function submitContactForm(prevState: FormState, formData: FormData
 
   if (!validatedFields.success) {
     return {
-      message: "Form submission failed. Please check the errors.",
+      message: "Formularübermittlung fehlgeschlagen. Bitte überprüfen Sie die Fehler.",
       errors: validatedFields.error.flatten().fieldErrors,
     };
   }

@@ -2,11 +2,11 @@ import Link from 'next/link';
 import { Sparkles } from 'lucide-react';
 
 const navLinks = [
-  { href: "/services", label: "Services" },
-  { href: "/prices", label: "Prices" },
+  { href: "/services", label: "Behandlungen" },
+  { href: "/prices", label: "Preise" },
   { href: "/academy", label: "Academy" },
-  { href: "/gallery", label: "Gallery" },
-  { href: "/contact", label: "Contact" },
+  { href: "/gallery", label: "Galerie" },
+  { href: "/contact", label: "Kontakt" },
 ];
 
 export function Footer() {
@@ -17,16 +17,16 @@ export function Footer() {
           <div className="space-y-8 xl:col-span-1">
             <Link href="/" className="flex items-center space-x-2">
               <Sparkles className="h-8 w-8 text-primary" />
-              <span className="font-bold text-2xl">Aura Beauty</span>
+              <span className="font-bold text-2xl">SOMMER Cosmetics</span>
             </Link>
             <p className="text-sm">
-              Precision beauty services and professional training.
+              Premium Behandlungen & professionelle Schulungen.
             </p>
           </div>
           <div className="mt-12 grid grid-cols-2 gap-8 xl:mt-0 xl:col-span-2">
             <div className="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <h3 className="text-sm font-semibold tracking-wider uppercase">Explore</h3>
+                <h3 className="text-sm font-semibold tracking-wider uppercase">Navigation</h3>
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(0, 3).map((link) => (
                     <li key={link.href}>
@@ -38,7 +38,7 @@ export function Footer() {
                 </ul>
               </div>
               <div className="mt-12 md:mt-0">
-                <h3 className="text-sm font-semibold tracking-wider uppercase">Connect</h3>
+                <h3 className="text-sm font-semibold tracking-wider uppercase">Information</h3>
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(3).map((link) => (
                     <li key={link.href}>
@@ -52,13 +52,13 @@ export function Footer() {
             </div>
             <div className="md:grid md:grid-cols-1 md:gap-8">
                <div>
-                <h3 className="text-sm font-semibold tracking-wider uppercase">Legal</h3>
+                <h3 className="text-sm font-semibold tracking-wider uppercase">Rechtliches</h3>
                 <ul className="mt-4 space-y-4">
                   <li>
-                    <Link href="#" className="text-base hover:text-primary">Privacy Policy</Link>
+                    <Link href="#" className="text-base hover:text-primary">Impressum</Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-base hover:text-primary">Terms of Service</Link>
+                    <Link href="#" className="text-base hover:text-primary">Datenschutz</Link>
                   </li>
                 </ul>
               </div>
@@ -66,7 +66,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-border pt-8">
-          <p className="text-base text-center">&copy; {new Date().getFullYear()} Aura Beauty. All rights reserved.</p>
+          <p className="text-base text-center">&copy; {new Date().getFullYear()} SOMMER Cosmetics. Alle Rechte vorbehalten.</p>
         </div>
       </div>
     </footer>

@@ -19,7 +19,7 @@ function SubmitButton() {
   const { pending } = useFormStatus();
   return (
     <Button type="submit" className="w-full" disabled={pending}>
-      {pending ? "Sending..." : "Send Message"}
+      {pending ? "Wird gesendet..." : "Nachricht senden"}
     </Button>
   );
 }
@@ -32,7 +32,7 @@ export function ContactForm() {
     if (state?.message && state.errors) {
       toast({
         variant: "destructive",
-        title: "Error",
+        title: "Fehler",
         description: state.message,
       });
     }
@@ -41,26 +41,26 @@ export function ContactForm() {
   return (
     <Card className="w-full">
       <CardHeader>
-        <CardTitle as="h2">Send a Message</CardTitle>
+        <CardTitle as="h2">Termin anfragen</CardTitle>
         <CardDescription>
-          For booking or inquiries, please use the form below.
+          Für Terminanfragen oder sonstige Fragen, nutzen Sie bitte das Formular.
         </CardDescription>
       </CardHeader>
       <CardContent>
         <form action={formAction} className="space-y-6">
           <div className="space-y-2">
-            <Label htmlFor="name">Full Name</Label>
-            <Input id="name" name="name" placeholder="Jane Doe" required />
+            <Label htmlFor="name">Vollständiger Name</Label>
+            <Input id="name" name="name" placeholder="Maria Muster" required />
             {state?.errors?.name && <p className="text-sm text-destructive">{state.errors.name.join(", ")}</p>}
           </div>
           <div className="space-y-2">
-            <Label htmlFor="email">Email Address</Label>
-            <Input id="email" name="email" type="email" placeholder="jane.doe@example.com" required />
+            <Label htmlFor="email">E-Mail-Adresse</Label>
+            <Input id="email" name="email" type="email" placeholder="maria@beispiel.com" required />
             {state?.errors?.email && <p className="text-sm text-destructive">{state.errors.email.join(", ")}</p>}
           </div>
           <div className="space-y-2">
-            <Label htmlFor="message">Message</Label>
-            <Textarea id="message" name="message" placeholder="Please include your inquiry or desired appointment details." required rows={5} />
+            <Label htmlFor="message">Nachricht</Label>
+            <Textarea id="message" name="message" placeholder="Bitte nennen Sie Ihre gewünschte Behandlung und eventuelle Terminwünsche." required rows={5} />
             {state?.errors?.message && <p className="text-sm text-destructive">{state.errors.message.join(", ")}</p>}
           </div>
           <SubmitButton />

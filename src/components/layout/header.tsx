@@ -11,11 +11,11 @@ import { cn } from "@/lib/utils";
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/services", label: "Services" },
-  { href: "/prices", label: "Prices" },
+  { href: "/services", label: "Behandlungen" },
+  { href: "/prices", label: "Preise" },
   { href: "/academy", label: "Academy" },
-  { href: "/gallery", label: "Gallery" },
-  { href: "/contact", label: "Contact" },
+  { href: "/gallery", label: "Galerie" },
+  { href: "/contact", label: "Kontakt" },
 ];
 
 export function Header() {
@@ -29,7 +29,7 @@ export function Header() {
           <div className="flex items-center">
             <Link href="/" className="flex items-center space-x-2">
               <Sparkles className="h-6 w-6 text-primary" />
-              <span className="font-bold text-lg">Aura Beauty</span>
+              <span className="font-bold text-lg">SOMMER Cosmetics</span>
             </Link>
           </div>
           <div className="hidden md:block">
@@ -55,14 +55,14 @@ export function Header() {
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
                   <Menu className="h-6 w-6" />
-                  <span className="sr-only">Open main menu</span>
+                  <span className="sr-only">Menü öffnen</span>
                 </Button>
               </SheetTrigger>
               <SheetContent side="right">
                 <div className="flex flex-col space-y-6 pt-6">
-                  <Link href="/" className="flex items-center space-x-2">
+                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center space-x-2">
                     <Sparkles className="h-6 w-6 text-primary" />
-                    <span className="font-bold text-lg">Aura Beauty</span>
+                    <span className="font-bold text-lg">SOMMER Cosmetics</span>
                   </Link>
                   <nav className="flex flex-col space-y-2">
                     {navLinks.map((link) => (

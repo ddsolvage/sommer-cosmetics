@@ -1,102 +1,116 @@
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check } from "lucide-react";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import Link from "next/link";
 
-const pricingTiers = [
-  {
-    name: "Studio Services",
-    price: "Varies",
-    pricePeriod: "",
-    description: "Pricing for our lash, brow, and skin treatments is based on the specific service.",
-    features: [
-      "Lash Artistry (Classic, Volume, Hybrid)",
-      "Brow Couture (Shaping, Tinting, Lamination)",
-      "Signature Skin Rituals",
-      "Consultation Included",
-    ],
-    cta: "View Service Details",
-    ctaLink: "/services",
-    isFeatured: false,
-  },
-  {
-    name: "Academy Certification",
-    price: "$2,500",
-    pricePeriod: "/course",
-    description: "For professionals seeking to master their craft and earn a certification.",
-    features: [
-      "Complete Lash & Brow Curriculum",
-      "Live Model Practice",
-      "Professional Kit Included",
-      "Business & Marketing Module",
-      "Ongoing Mentorship",
-    ],
-    cta: "Apply to the Academy",
-    ctaLink: "/academy/apply",
-    isFeatured: true,
-  },
-  {
-    name: "Advanced Workshops",
-    price: "Custom",
-    pricePeriod: "",
-    description: "For certified professionals looking to specialize in advanced techniques.",
-    features: [
-      "Mega Volume Lashing",
-      "Advanced Brow Correction",
-      "Skin Treatment Protocols",
-      "Small Group Setting",
-      "Personalized Attention",
-    ],
-    cta: "Inquire for Details",
-    ctaLink: "/contact",
-    isFeatured: false,
-  },
-];
+const prices = {
+  wimpern: [
+    { service: "Wimpernverlängerung Neuanlage (1:1)", price: "ab 120 €" },
+    { service: "Wimpernverlängerung Neuanlage (Volumen)", price: "ab 150 €" },
+    { service: "Auffüllen nach 2 Wochen", price: "ab 50 €" },
+    { service: "Auffüllen nach 3 Wochen", price: "ab 65 €" },
+    { service: "Wimpernlifting (Lashlifting)", price: "ab 60 €" },
+  ],
+  brows: [
+    { service: "Browlifting / Lamination", price: "ab 55 €" },
+    { service: "Augenbrauen formen & färben", price: "ab 30 €" },
+    { service: "Henna Brows", price: "ab 45 €" },
+  ],
+  skin: [
+    { service: "Microneedling", price: "ab 130 €" },
+    { service: "Aquafacial / Hydrofacial", price: "ab 99 €" },
+    { service: "Klassische Gesichtsbehandlung", price: "ab 80 €" },
+  ],
+  academy: [
+    { service: "Wimpern Grundausbildung", price: "ab 1.500 €" },
+    { service: "Volumen- / Perfektionstraining", price: "ab 800 €" },
+    { service: "Lash- & Browlifting Kombi-Schulung", price: "ab 950 €" },
+  ],
+};
+
 
 export default function PricesPage() {
   return (
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Services & Tuition</h1>
+          <h1>Preise</h1>
           <p className="max-w-2xl">
-            A transparent overview of our pricing for studio services and professional training programs.
+            Eine transparente Übersicht über die Preise für unsere Behandlungen und Academy-Schulungen.
           </p>
         </div>
       </Section>
 
       <Section>
-        <div className="grid lg:grid-cols-3 gap-8 items-start">
-          {pricingTiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col ${tier.isFeatured ? 'border-primary ring-2 ring-primary' : ''}`}>
-              <CardHeader>
-                <CardTitle as="h2">{tier.name}</CardTitle>
-                <CardDescription>{tier.description}</CardDescription>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <div className="mb-6">
-                  <span className="text-4xl font-bold">{tier.price}</span>
-                  <span className="text-muted-foreground">{tier.pricePeriod}</span>
-                </div>
-                <ul className="space-y-4">
-                  {tier.features.map((feature) => (
-                    <li key={feature} className="flex items-start">
-                      <Check className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-              <CardFooter>
-                <Button asChild className="w-full" variant={tier.isFeatured ? 'default' : 'secondary'}>
-                  <Link href={tier.ctaLink}>{tier.cta}</Link>
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
+            <div className="space-y-8">
+                <Card>
+                    <CardHeader>
+                        <CardTitle as="h2">Behandlungen</CardTitle>
+                    </CardHeader>
+                    <CardContent className="space-y-6">
+                        <div>
+                            <h3 className="mb-4">Wimpern</h3>
+                            <PriceTable data={prices.wimpern} />
+                        </div>
+                        <div>
+                            <h3 className="mb-4">Brows</h3>
+                            <PriceTable data={prices.brows} />
+                        </div>
+                        <div>
+                            <h3 className="mb-4">Skin</h3>
+                            <PriceTable data={prices.skin} />
+                        </div>
+                    </CardContent>
+                </Card>
+                 <p className="text-muted-foreground text-sm">
+                    Alle Preise sind Richtwerte und können je nach individuellem Aufwand variieren. Der Endpreis wird vor der Behandlung in einer persönlichen Beratung festgelegt. Alle Preise sind inkl. gesetzlicher MwSt.
+                </p>
+                 <Button asChild size="lg">
+                    <Link href="/contact">Termin anfragen</Link>
                 </Button>
-              </CardFooter>
-            </Card>
-          ))}
+            </div>
+            <div className="space-y-8">
+                <Card className="border-primary ring-2 ring-primary">
+                    <CardHeader>
+                        <CardTitle as="h2">Academy</CardTitle>
+                        <CardDescription>Investieren Sie in Ihre berufliche Zukunft mit unseren professionellen Schulungen.</CardDescription>
+                    </CardHeader>
+                    <CardContent>
+                        <PriceTable data={prices.academy} />
+                    </CardContent>
+                </Card>
+                 <p className="text-muted-foreground text-sm">
+                    Die Schulungsgebühren beinhalten ein professionelles Starter-Kit, Schulungsunterlagen und ein Zertifikat.
+                </p>
+                 <Button asChild size="lg" variant="secondary">
+                    <Link href="/academy/apply">Zur Academy-Bewerbung</Link>
+                </Button>
+            </div>
         </div>
       </Section>
     </>
   );
+}
+
+function PriceTable({ data }: { data: { service: string; price: string }[] }) {
+    return (
+        <Table>
+            <TableHeader>
+                <TableRow>
+                    <TableHead>Leistung</TableHead>
+                    <TableHead className="text-right">Preis</TableHead>
+                </TableRow>
+            </TableHeader>
+            <TableBody>
+                {data.map(item => (
+                    <TableRow key={item.service}>
+                        <TableCell>{item.service}</TableCell>
+                        <TableCell className="text-right font-medium">{item.price}</TableCell>
+                    </TableRow>
+                ))}
+            </TableBody>
+        </Table>
+    )
 }

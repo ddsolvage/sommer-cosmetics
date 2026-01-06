@@ -1,42 +1,137 @@
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, CheckCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+const programs = [
+    {
+        title: "Wimpern Grundausbildung",
+        duration: "3 Tage Intensiv",
+        includes: ["1:1 Technik", "Materialkunde", "Hygiene", "Starter-Kit", "Zertifikat"],
+        target: "Für Anfängerinnen ohne Vorkenntnisse."
+    },
+    {
+        title: "Volumen & Perfektionstraining",
+        duration: "2 Tage",
+        includes: ["Volumentechniken (2D-5D)", "Fächertechnik", "Kleben & Haltbarkeit", "Zertifikat"],
+        target: "Für Stylistinnen mit Grundkenntnissen."
+    },
+    {
+        title: "Lash- & Browlifting Kombi",
+        duration: "1 Tag",
+        includes: ["Lashlifting Theorie & Praxis", "Browlifting Theorie & Praxis", "Starter-Kit", "Zertifikat"],
+        target: "Für alle, die ihr Service-Angebot erweitern wollen."
+    }
+];
 
 export default function AcademyPage() {
-    const featureImage = PlaceHolderImages.find(p => p.id === "feature1");
+    const featureImage = PlaceHolderImages.find(p => p.id === "academy_hero");
     return (
-        <Section>
-            <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-                <div className="space-y-6">
-                    <h1>
-                        Professional Training
-                    </h1>
-                    <p>
-                        Our academy is dedicated to elevating the standards of the beauty industry. We offer rigorous, hands-on training for aspiring and established professionals who seek to master advanced techniques in lash, brow, and skin care.
-                    </p>
-                    <p>
-                        Our curriculum emphasizes technical precision, client safety, and the business acumen required to build a successful career. Graduates receive a recognized certification, demonstrating their commitment to excellence.
-                    </p>
-                    <Button asChild size="lg">
-                        <Link href="/academy/apply">Submit Your Application <ArrowRight className="ml-2" /></Link>
-                    </Button>
+        <>
+            <Section>
+                <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+                    <div className="space-y-6">
+                        <h1>
+                            SOMMER Academy
+                        </h1>
+                        <p className="text-xl">
+                           Professionelle Schulungen für eine erfolgreiche Karriere in der Beauty-Branche. Wir bilden die nächste Generation von Expertinnen aus.
+                        </p>
+                        <p>
+                            Unsere Schulungen sind darauf ausgelegt, Ihnen nicht nur präzise Techniken, sondern auch das nötige unternehmerische Wissen zu vermitteln. Wir legen Wert auf kleine Gruppen, intensive Betreuung und praxisnahe Übungen an Modellen.
+                        </p>
+                        <Button asChild size="lg">
+                            <Link href="/academy/apply">Bewerbung starten <ArrowRight className="ml-2" /></Link>
+                        </Button>
+                    </div>
+                     <div className="aspect-[4/3]">
+                        {featureImage && (
+                        <Image
+                            src={featureImage.imageUrl}
+                            alt={featureImage.description}
+                            width={800}
+                            height={600}
+                            className="rounded-lg object-cover shadow-lg w-full h-full"
+                            data-ai-hint={featureImage.imageHint}
+                        />
+                        )}
+                    </div>
                 </div>
-                 <div className="aspect-[4/3]">
-                    {featureImage && (
-                    <Image
-                        src={featureImage.imageUrl}
-                        alt={featureImage.description}
-                        width={800}
-                        height={600}
-                        className="rounded-lg object-cover shadow-lg w-full h-full"
-                        data-ai-hint={featureImage.imageHint}
-                    />
-                    )}
+            </Section>
+
+            <Section className="bg-secondary">
+                <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
+                    <h2>Unsere Schulungsprogramme</h2>
+                    <p>Wählen Sie das Programm, das zu Ihren Karrierezielen passt. Jede Schulung ist intensiv und praxisorientiert.</p>
                 </div>
-            </div>
-        </Section>
+                <div className="grid lg:grid-cols-3 gap-8 items-start">
+                    {programs.map(p => (
+                        <Card key={p.title} className="flex flex-col h-full">
+                            <CardHeader>
+                                <CardTitle as="h3">{p.title}</CardTitle>
+                                <p className="font-semibold text-primary">{p.duration}</p>
+                            </CardHeader>
+                            <CardContent className="flex-grow">
+                                <p className="mb-6">{p.target}</p>
+                                <ul className="space-y-3">
+                                    {p.includes.map(item => (
+                                        <li key={item} className="flex items-start">
+                                            <CheckCircle className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />
+                                            <span>{item}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </CardContent>
+                             <div className="p-6 pt-0">
+                                <Button asChild className="w-full mt-4">
+                                    <Link href="/academy/apply">Jetzt bewerben</Link>
+                                </Button>
+                            </div>
+                        </Card>
+                    ))}
+                </div>
+            </Section>
+
+            <Section>
+                <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+                    <div>
+                        <h2>Für wen sind unsere Schulungen?</h2>
+                        <p className="mb-6">Unsere Programme richten sich an engagierte Personen, die eine professionelle Karriere anstreben oder ihre Fähigkeiten auf das nächste Level bringen möchten.</p>
+                        <ul className="space-y-4">
+                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" /><b>Anfängerinnen</b>, die den Grundstein für eine erfolgreiche Karriere legen wollen.</li>
+                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" /><b>Selbstständige Stylistinnen</b>, die ihr Service-Portfolio erweitern möchten.</li>
+                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" /><b>Studio-Inhaberinnen</b>, die ihr Team auf den höchsten Qualitätsstandard bringen wollen.</li>
+                        </ul>
+                    </div>
+                     <div className="space-y-8">
+                        <h2>So läuft die Bewerbung ab</h2>
+                        <div className="flex items-start gap-4">
+                            <div className="flex-shrink-0 text-primary font-bold text-3xl">1</div>
+                            <div>
+                                <h3 className="text-xl font-semibold">Online-Bewerbung</h3>
+                                <p>Füllen Sie das Bewerbungsformular sorgfältig aus. Wir möchten mehr über Sie und Ihre Ziele erfahren.</p>
+                            </div>
+                        </div>
+                         <div className="flex items-start gap-4">
+                            <div className="flex-shrink-0 text-primary font-bold text-3xl">2</div>
+                            <div>
+                                <h3 className="text-xl font-semibold">Prüfung & Rückmeldung</h3>
+                                <p>Wir prüfen Ihre Bewerbung und melden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen.</p>
+                            </div>
+                        </div>
+                         <div className="flex items-start gap-4">
+                            <div className="flex-shrink-0 text-primary font-bold text-3xl">3</div>
+                            <div>
+                                <h3 className="text-xl font-semibold">Beratungsgespräch</h3>
+                                <p>In einem kurzen Gespräch klären wir offene Fragen und stellen sicher, dass die Schulung zu Ihnen passt.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </Section>
+        </>
     );
 }

@@ -7,20 +7,20 @@ import Link from "next/link";
 export default function ThanksPage() {
   return (
     <Section>
-      <div className="flex justify-center">
-        <Card className="max-w-lg">
-          <CardHeader className="text-left">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
+      <div className="flex justify-center py-12">
+        <Card className="max-w-lg text-center">
+          <CardHeader>
+            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-4">
                 <CheckCircle className="h-10 w-10 text-primary" />
             </div>
-            <CardTitle as="h1" className="mt-4">Application Received</CardTitle>
+            <CardTitle as="h1">Bewerbung erhalten</CardTitle>
           </CardHeader>
-          <CardContent className="space-y-4 text-left">
+          <CardContent className="space-y-6">
             <CardDescription>
-              Thank you for your interest. Your application has been received and is now under review. We will contact you personally within 3-5 business days to discuss the next steps.
+              Vielen Dank für Ihr Interesse an der SOMMER Academy. Ihre Bewerbung wurde erfolgreich übermittelt und wird nun von uns geprüft. Wir werden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen melden, um die nächsten Schritte zu besprechen.
             </CardDescription>
             <Button asChild>
-              <Link href="/">Return to Home</Link>
+              <Link href="/">Zurück zur Startseite</Link>
             </Button>
           </CardContent>
         </Card>

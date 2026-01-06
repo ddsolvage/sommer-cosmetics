@@ -1,15 +1,17 @@
 import { ContactForm } from "@/components/forms/contact-form";
 import { Section } from "@/components/layout/section";
+import { Button } from "@/components/ui/button";
 import { Mail, Phone, MapPin } from "lucide-react";
+import Link from "next/link";
 
 export default function ContactPage() {
   return (
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Contact</h1>
+          <h1>Kontakt</h1>
           <p className="max-w-2xl">
-            For inquiries regarding our services or academy, please use the form or contact information below.
+            Für Terminanfragen oder Fragen zu unseren Schulungen nutzen Sie bitte das Formular oder die untenstehenden Kontaktinformationen.
           </p>
         </div>
       </Section>
@@ -25,9 +27,9 @@ export default function ContactPage() {
               </div>
               <div>
                 <h3>Email</h3>
-                <p>For all inquiries.</p>
-                <a href="mailto:contact@scaffoldpro.com" className="text-primary hover:underline">
-                  contact@scaffoldpro.com
+                <p>Für alle Anfragen.</p>
+                <a href="mailto:info@sommer-cosmetics.de" className="text-primary hover:underline">
+                  info@sommer-cosmetics.de
                 </a>
               </div>
             </div>
@@ -38,10 +40,10 @@ export default function ContactPage() {
                   </div>
               </div>
               <div>
-                <h3>Phone</h3>
-                <p>Studio hours: 10am to 6pm, Tue-Sat.</p>
-                <a href="tel:+1234567890" className="text-primary hover:underline">
-                  +1 (234) 567-890
+                <h3>Telefon</h3>
+                <p>Studio-Zeiten: 10:00 bis 18:00, Di-Sa.</p>
+                <a href="tel:+49123456789" className="text-primary hover:underline">
+                  +49 123 456789
                 </a>
               </div>
             </div>
@@ -52,12 +54,17 @@ export default function ContactPage() {
                   </div>
               </div>
               <div>
-                <h3>Location</h3>
-                <p>456 Beauty Ave, Suite 100, Style City, 12345</p>
+                <h3>Standort</h3>
+                <p>Musterstraße 1, 12345 Musterstadt</p>
                 <a href="#" className="text-primary hover:underline">
-                  View on map
+                  Auf Karte ansehen
                 </a>
               </div>
+            </div>
+            <div className="mt-8">
+                <Button asChild variant="secondary" size="lg">
+                    <Link href="/academy/apply">Zur Academy-Bewerbung</Link>
+                </Button>
             </div>
           </div>
 
