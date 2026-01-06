@@ -131,7 +131,7 @@ export default function AcademyPage() {
                         </div>
                     </div>
                 </div>
-            </section>
+            </Section>
         </>
     );
 }
