@@ -6,49 +6,49 @@ import Link from "next/link";
 
 const pricingTiers = [
   {
-    name: "Starter",
-    price: "$49",
-    pricePeriod: "/project",
-    description: "For small-scale projects and prototypes.",
+    name: "Studio Services",
+    price: "Varies",
+    pricePeriod: "",
+    description: "Pricing for our lash, brow, and skin treatments is based on the specific service.",
     features: [
-      "Single Page Application",
-      "Responsive Layout",
-      "Basic Form Integration",
-      "Standard Support",
+      "Lash Artistry (Classic, Volume, Hybrid)",
+      "Brow Couture (Shaping, Tinting, Lamination)",
+      "Signature Skin Rituals",
+      "Consultation Included",
     ],
-    cta: "Get Started",
-    ctaLink: "/contact",
+    cta: "View Service Details",
+    ctaLink: "/services",
     isFeatured: false,
   },
   {
-    name: "Professional",
-    price: "$199",
-    pricePeriod: "/project",
-    description: "For multi-page websites and growing businesses.",
+    name: "Academy Certification",
+    price: "$2,500",
+    pricePeriod: "/course",
+    description: "For professionals seeking to master their craft and earn a certification.",
     features: [
-      "Up to 10 Pages",
-      "Custom CMS Integration",
-      "Advanced Form Logic",
-      "Priority Support",
-      "SEO Optimization",
+      "Complete Lash & Brow Curriculum",
+      "Live Model Practice",
+      "Professional Kit Included",
+      "Business & Marketing Module",
+      "Ongoing Mentorship",
     ],
-    cta: "Choose Professional",
-    ctaLink: "/contact",
+    cta: "Apply to the Academy",
+    ctaLink: "/academy/apply",
     isFeatured: true,
   },
   {
-    name: "Enterprise",
+    name: "Advanced Workshops",
     price: "Custom",
     pricePeriod: "",
-    description: "For large-scale applications and custom requirements.",
+    description: "For certified professionals looking to specialize in advanced techniques.",
     features: [
-      "Unlimited Pages",
-      "Dedicated Academy Course",
-      "API Integrations",
-      "24/7 Dedicated Support",
-      "Full Code Ownership",
+      "Mega Volume Lashing",
+      "Advanced Brow Correction",
+      "Skin Treatment Protocols",
+      "Small Group Setting",
+      "Personalized Attention",
     ],
-    cta: "Contact Us",
+    cta: "Inquire for Details",
     ctaLink: "/contact",
     isFeatured: false,
   },
@@ -59,9 +59,9 @@ export default function PricesPage() {
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Pricing Plans</h1>
+          <h1>Services & Tuition</h1>
           <p className="max-w-2xl">
-            Choose a plan that fits your project's needs. All plans are built on our stable, mobile-first scaffold.
+            A transparent overview of our pricing for studio services and professional training programs.
           </p>
         </div>
       </Section>

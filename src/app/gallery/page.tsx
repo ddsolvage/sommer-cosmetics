@@ -17,9 +17,9 @@ export default function GalleryPage() {
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Gallery</h1>
+          <h1>Work & Training</h1>
           <p className="max-w-2xl">
-            A showcase of projects built with our structural principles. Notice the consistency and clean presentation.
+            A showcase of our client results and impressions from our professional training sessions.
           </p>
         </div>
       </Section>

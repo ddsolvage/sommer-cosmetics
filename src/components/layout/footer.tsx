@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Mountain } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 
 const navLinks = [
   { href: "/services", label: "Services" },
@@ -16,17 +16,17 @@ export function Footer() {
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="space-y-8 xl:col-span-1">
             <Link href="/" className="flex items-center space-x-2">
-              <Mountain className="h-8 w-8 text-primary" />
-              <span className="font-bold text-2xl">Scaffold Pro</span>
+              <Sparkles className="h-8 w-8 text-primary" />
+              <span className="font-bold text-2xl">Aura Beauty</span>
             </Link>
             <p className="text-sm">
-              A multi-page, mobile-first website scaffold built for stability and predictability.
+              Precision beauty services and professional training.
             </p>
           </div>
           <div className="mt-12 grid grid-cols-2 gap-8 xl:mt-0 xl:col-span-2">
             <div className="md:grid md:grid-cols-2 md:gap-8">
               <div>
-                <h3 className="text-sm font-semibold tracking-wider uppercase">Solutions</h3>
+                <h3 className="text-sm font-semibold tracking-wider uppercase">Explore</h3>
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(0, 3).map((link) => (
                     <li key={link.href}>
@@ -38,7 +38,7 @@ export function Footer() {
                 </ul>
               </div>
               <div className="mt-12 md:mt-0">
-                <h3 className="text-sm font-semibold tracking-wider uppercase">Support</h3>
+                <h3 className="text-sm font-semibold tracking-wider uppercase">Connect</h3>
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(3).map((link) => (
                     <li key={link.href}>
@@ -66,7 +66,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-border pt-8">
-          <p className="text-base text-center">&copy; {new Date().getFullYear()} Scaffold Pro. All rights reserved.</p>
+          <p className="text-base text-center">&copy; {new Date().getFullYear()} Aura Beauty. All rights reserved.</p>
         </div>
       </div>
     </footer>

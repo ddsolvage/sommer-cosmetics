@@ -12,16 +12,16 @@ export default function AcademyPage() {
             <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
                 <div className="space-y-6">
                     <h1>
-                        Join the Academy
+                        Professional Training
                     </h1>
                     <p>
-                        Master the art of building robust, scalable web structures. Our academy offers hands-on courses designed to teach you the principles of predictable and clean web development, from layout fundamentals to advanced scaffolding techniques.
+                        Our academy is dedicated to elevating the standards of the beauty industry. We offer rigorous, hands-on training for aspiring and established professionals who seek to master advanced techniques in lash, brow, and skin care.
                     </p>
                     <p>
-                        Learn how to avoid common pitfalls and build websites that are easy to maintain and scale. Our curriculum is focused on practical skills that you can apply immediately to your projects.
+                        Our curriculum emphasizes technical precision, client safety, and the business acumen required to build a successful career. Graduates receive a recognized certification, demonstrating their commitment to excellence.
                     </p>
                     <Button asChild size="lg">
-                        <Link href="/academy/apply">Apply Now <ArrowRight className="ml-2" /></Link>
+                        <Link href="/academy/apply">Submit Your Application <ArrowRight className="ml-2" /></Link>
                     </Button>
                 </div>
                  <div className="aspect-[4/3]">

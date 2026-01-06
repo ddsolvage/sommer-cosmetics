@@ -5,8 +5,8 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Scaffold Pro',
-  description: 'A multi-page, mobile-first website scaffold.',
+  title: 'Aura Beauty - Studio & Academy',
+  description: 'Premium beauty services and professional training.',
 };
 
 export default function RootLayout({

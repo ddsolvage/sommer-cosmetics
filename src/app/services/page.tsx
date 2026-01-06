@@ -2,25 +2,25 @@ import { Section } from "@/components/layout/section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Code, Smartphone, Database } from "lucide-react";
+import { Eye, Droplets, Sparkles } from "lucide-react";
 
 const services = [
   {
-    title: "Web Development",
-    description: "We build responsive, high-performance websites using modern technologies. Our mobile-first approach ensures a seamless experience on any device.",
-    icon: <Code className="h-8 w-8 text-primary" />,
+    title: "Lash Artistry",
+    description: "Meticulously applied lash extensions using premium materials. Each set is customized to enhance your natural eye shape, with a focus on lash health and longevity.",
+    icon: <Eye className="h-8 w-8 text-primary" />,
     image: PlaceHolderImages.find(p => p.id === "service1"),
   },
   {
-    title: "Mobile App Design",
-    description: "From concept to launch, we design and prototype intuitive mobile applications that engage users and drive business goals.",
-    icon: <Smartphone className="h-8 w-8 text-primary" />,
+    title: "Brow Couture",
+    description: "Expert brow shaping, tinting, and lamination services. We design and perfect your brows to create a polished, balanced look that frames your features.",
+    icon: <Sparkles className="h-8 w-8 text-primary" />,
     image: PlaceHolderImages.find(p => p.id === "service2"),
   },
   {
-    title: "Backend Scaffolding",
-    description: "Our robust backend solutions provide a stable and scalable foundation for your applications, focusing on clean architecture and performance.",
-    icon: <Database className="h-8 w-8 text-primary" />,
+    title: "Skin Rituals",
+    description: "Result-driven facials and skin treatments tailored to your specific needs. Our approach combines advanced techniques with calming protocols for healthy, radiant skin.",
+    icon: <Droplets className="h-8 w-8 text-primary" />,
     image: PlaceHolderImages.find(p => p.id === "service3"),
   },
 ];
@@ -30,9 +30,9 @@ export default function ServicesPage() {
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Our Services</h1>
+          <h1>Studio Services</h1>
           <p>
-            Providing the structural integrity for your digital projects.
+            Our treatments are defined by precision, quality, and personalized care.
           </p>
         </div>
       </Section>

@@ -7,9 +7,9 @@ export default function ContactPage() {
     <>
       <Section>
         <div className="space-y-4">
-          <h1>Contact Us</h1>
+          <h1>Contact</h1>
           <p className="max-w-2xl">
-            Have a question or want to start a project? We'd love to hear from you.
+            For inquiries regarding our services or academy, please use the form or contact information below.
           </p>
         </div>
       </Section>
@@ -25,9 +25,9 @@ export default function ContactPage() {
               </div>
               <div>
                 <h3>Email</h3>
-                <p>General Inquiries</p>
-                <a href="mailto:hello@scaffoldpro.com" className="text-primary hover:underline">
-                  hello@scaffoldpro.com
+                <p>For all inquiries.</p>
+                <a href="mailto:contact@scaffoldpro.com" className="text-primary hover:underline">
+                  contact@scaffoldpro.com
                 </a>
               </div>
             </div>
@@ -39,7 +39,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <h3>Phone</h3>
-                <p>Mon-Fri from 9am to 5pm.</p>
+                <p>Studio hours: 10am to 6pm, Tue-Sat.</p>
                 <a href="tel:+1234567890" className="text-primary hover:underline">
                   +1 (234) 567-890
                 </a>
@@ -53,7 +53,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <h3>Location</h3>
-                <p>123 Structure St, Grid City, 12345</p>
+                <p>456 Beauty Ave, Suite 100, Style City, 12345</p>
                 <a href="#" className="text-primary hover:underline">
                   View on map
                 </a>

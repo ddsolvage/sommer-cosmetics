@@ -13,11 +13,11 @@ export default function ThanksPage() {
             <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10">
                 <CheckCircle className="h-10 w-10 text-primary" />
             </div>
-            <CardTitle as="h1" className="mt-4">Thank You!</CardTitle>
+            <CardTitle as="h1" className="mt-4">Application Received</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-left">
             <CardDescription>
-              Your submission has been received. We appreciate you reaching out and will get back to you as soon as possible.
+              Thank you for your interest. Your application has been received and is now under review. We will contact you personally within 3-5 business days to discuss the next steps.
             </CardDescription>
             <Button asChild>
               <Link href="/">Return to Home</Link>

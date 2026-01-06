@@ -15,17 +15,17 @@ export default function Home() {
         <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div className="space-y-6">
             <h1>
-              Build Stable, Responsive Websites
+              Precision Beauty, Masterfully Delivered
             </h1>
             <p>
-              Leverage a powerful, mobile-first scaffold designed for clean scaling and predictability. Focus on your content, not on fighting layout quirks.
+              Our studio is a destination for refined beauty treatments. We specialize in meticulous lash, brow, and skin services where quality and client care are paramount.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg">
-                <Link href="/services">Our Services <ArrowRight className="ml-2" /></Link>
+                <Link href="/services">Explore Our Services <ArrowRight className="ml-2" /></Link>
               </Button>
               <Button asChild size="lg" variant="secondary">
-                <Link href="/contact">Contact Us</Link>
+                <Link href="/contact">Book an Appointment</Link>
               </Button>
             </div>
           </div>
@@ -60,15 +60,18 @@ export default function Home() {
             )}
           </div>
           <div className="order-1 md:order-2 space-y-4">
-            <h2>Predictable by Design</h2>
+            <h2>The Professional Academy</h2>
             <p>
-              With a foundation of CSS Grid for sections and strict layout rules, every component fits perfectly into place. Say goodbye to unpredictable rendering and hello to a stable, maintainable codebase.
+             Beyond our studio services, we host a professional training academy dedicated to elevating the next generation of beauty artisans. Our courses are for serious professionals committed to mastering their craft.
             </p>
             <ul className="space-y-2">
-              <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Mobile-first responsive design.</li>
-              <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Consistent sections across all pages.</li>
-              <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Strict breakpoints for controlled scaling.</li>
+              <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Advanced, hands-on curriculum.</li>
+              <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Certification for graduates.</li>
+              <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />Focus on technique and business skills.</li>
             </ul>
+             <Button asChild variant="link" className="px-0">
+                <Link href="/academy">Learn More About the Academy</Link>
+            </Button>
           </div>
         </div>
       </Section>

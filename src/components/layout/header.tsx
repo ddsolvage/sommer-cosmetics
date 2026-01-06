@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Menu, Mountain } from "lucide-react";
+import { Menu, Sparkles } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
@@ -28,8 +28,8 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center">
             <Link href="/" className="flex items-center space-x-2">
-              <Mountain className="h-6 w-6 text-primary" />
-              <span className="font-bold text-lg">Scaffold Pro</span>
+              <Sparkles className="h-6 w-6 text-primary" />
+              <span className="font-bold text-lg">Aura Beauty</span>
             </Link>
           </div>
           <div className="hidden md:block">
@@ -61,8 +61,8 @@ export function Header() {
               <SheetContent side="right">
                 <div className="flex flex-col space-y-6 pt-6">
                   <Link href="/" className="flex items-center space-x-2">
-                    <Mountain className="h-6 w-6 text-primary" />
-                    <span className="font-bold text-lg">Scaffold Pro</span>
+                    <Sparkles className="h-6 w-6 text-primary" />
+                    <span className="font-bold text-lg">Aura Beauty</span>
                   </Link>
                   <nav className="flex flex-col space-y-2">
                     {navLinks.map((link) => (
