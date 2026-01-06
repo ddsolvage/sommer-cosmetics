@@ -27,6 +27,25 @@ const programs = [
     }
 ];
 
+const trustItems = [
+    {
+        title: "Ratenzahlung",
+        description: "via PayPal & Klarna"
+    },
+    {
+        title: "Zertifikat",
+        description: "Offizielle Urkunde"
+    },
+    {
+        title: "Business Coaching",
+        description: "Marketing-Grundlagen inklusive"
+    },
+    {
+        title: "Starter-Set",
+        description: "Hochwertige Produkte"
+    }
+]
+
 export default function AcademyPage() {
     const featureImage = PlaceHolderImages.find(p => p.id === "academy_hero");
     return (
@@ -34,15 +53,13 @@ export default function AcademyPage() {
             <Section className="bg-secondary">
                 <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
                     <div className="space-y-6">
-                        <h1>
-                            SOMMER Academy
+                        <h1 className="text-foreground/90">
+                            Exzellenz ist eine Haltung.
                         </h1>
-                        <p className="text-xl font-light">
-                           Professionelle Ausbildung für eine erfolgreiche Karriere. Wir bilden die nächste Generation von Beauty-Expertinnen aus.
+                        <p className="text-xl font-light max-w-prose">
+                           Wir bilden die nächste Generation von Beauty-Expertinnen aus. Professionell, präzise und praxisnah.
                         </p>
-                        <p>
-                            Unsere Schulungen sind darauf ausgelegt, Ihnen präzise Techniken und fundiertes unternehmerisches Wissen zu vermitteln. Wir legen Wert auf kleine Gruppen und intensive Betreuung.
-                        </p>
+                        
                         <Button asChild size="lg">
                             <Link href="/academy/apply">Bewerbung starten</Link>
                         </Button>
@@ -65,7 +82,7 @@ export default function AcademyPage() {
             <Section>
                 <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
                     <h2>Unsere Schulungsprogramme</h2>
-                    <p>Wählen Sie das Programm, das zu Ihren Karrierezielen passt. Jede Schulung ist intensiv und praxisorientiert.</p>
+                    <p>Wählen Sie das Programm, das zu Ihren Karrierezielen passt. Jede Schulung ist darauf ausgelegt, technische Perfektion und unternehmerisches Denken zu vermitteln.</p>
                 </div>
                 <div className="grid lg:grid-cols-3 gap-8 items-start">
                     {programs.map(p => (
@@ -99,7 +116,7 @@ export default function AcademyPage() {
                 <div className="grid md:grid-cols-2 gap-16 lg:gap-24 items-start">
                     <div className="space-y-10">
                         <h2>Für wen sind unsere Schulungen?</h2>
-                        <ul className="space-y-8">
+                        <ul className="space-y-8 text-left">
                             <li>
                                 <p className="font-semibold text-foreground mb-1">Anfängerinnen</p>
                                 <p>Die den Grundstein für eine erfolgreiche Karriere legen und höchste Standards anstreben.</p>
@@ -116,7 +133,7 @@ export default function AcademyPage() {
                     </div>
                      <div className="space-y-10">
                         <h2 className="text-foreground">So läuft die Bewerbung ab</h2>
-                        <div className="space-y-8">
+                        <div className="space-y-8 text-left">
                             <div className="flex items-start gap-6">
                                 <div className="text-xl font-semibold text-primary w-8 text-center shrink-0">1.</div>
                                 <div>
@@ -142,8 +159,17 @@ export default function AcademyPage() {
                     </div>
                 </div>
             </Section>
+
+            <Section className="border-t">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 text-center">
+                    {trustItems.map((item) => (
+                        <div key={item.title}>
+                            <p className="font-medium text-sm text-foreground">{item.title}</p>
+                            <p className="text-sm text-muted-foreground">{item.description}</p>
+                        </div>
+                    ))}
+                </div>
+            </Section>
         </>
     );
 }
-
-    
