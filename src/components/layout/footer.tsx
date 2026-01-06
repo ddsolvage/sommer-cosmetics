@@ -50,7 +50,7 @@ export function Footer() {
                     <h3 className="text-sm font-semibold tracking-wider uppercase">Rechtliches</h3>
                      <ul className="space-y-3">
                         {legalLinks.map((link) => (
-                            <li key={link.href}>
+                            <li key={link.label}>
                             <Link href={link.href} className="text-base text-muted-foreground hover:text-primary transition-colors">
                                 {link.label}
                             </Link>
