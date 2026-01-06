@@ -1,6 +1,6 @@
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, CheckCircle } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -96,37 +96,47 @@ export default function AcademyPage() {
             </Section>
 
             <Section className="bg-secondary">
-                <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
-                    <div>
+                <div className="grid md:grid-cols-2 gap-16 lg:gap-24 items-start">
+                    <div className="space-y-10">
                         <h2>Für wen sind unsere Schulungen?</h2>
-                        <p className="mb-8 text-lg">Unsere Programme richten sich an engagierte Personen, die eine professionelle Karriere anstreben oder ihre Fähigkeiten auf das nächste Level bringen möchten.</p>
-                        <ul className="space-y-4">
-                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" /><b>Anfängerinnen</b>, die den Grundstein für eine erfolgreiche Karriere legen wollen.</li>
-                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" /><b>Selbstständige Stylistinnen</b>, die ihr Service-Portfolio erweitern möchten.</li>
-                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" /><b>Studio-Inhaberinnen</b>, die ihr Team auf den höchsten Qualitätsstandard bringen wollen.</li>
+                        <ul className="space-y-8">
+                            <li>
+                                <p className="font-semibold text-foreground mb-1">Anfängerinnen</p>
+                                <p>Die den Grundstein für eine erfolgreiche Karriere legen wollen und höchste Standards von Anfang an lernen möchten.</p>
+                            </li>
+                            <li>
+                                <p className="font-semibold text-foreground mb-1">Selbstständige Stylistinnen</p>
+                                <p>Die ihr Service-Portfolio erweitern oder ihre Techniken auf ein neues Qualitätslevel heben möchten.</p>
+                            </li>
+                            <li>
+                                <p className="font-semibold text-foreground mb-1">Studio-Inhaberinnen</p>
+                                <p>Die ihr Team auf den höchsten Qualitätsstandard bringen und die neuesten Techniken im Studio anbieten wollen.</p>
+                            </li>
                         </ul>
                     </div>
-                     <div className="space-y-8">
+                     <div className="space-y-10">
                         <h2>So läuft die Bewerbung ab</h2>
-                        <div className="flex items-start gap-6">
-                            <div className="flex-shrink-0 text-primary font-bold font-headline text-5xl">1</div>
-                            <div>
-                                <h3 className="text-xl font-semibold">Online-Bewerbung</h3>
-                                <p>Füllen Sie das Bewerbungsformular sorgfältig aus. Wir möchten mehr über Sie und Ihre Ziele erfahren.</p>
+                        <div className="space-y-8">
+                            <div className="flex items-start gap-6">
+                                <div className="text-xl font-semibold text-primary/60 w-8 text-center shrink-0">1.</div>
+                                <div>
+                                    <p className="font-semibold text-foreground mb-1">Online-Bewerbung</p>
+                                    <p>Füllen Sie das Bewerbungsformular sorgfältig aus. Wir möchten mehr über Sie und Ihre Ziele erfahren.</p>
+                                </div>
                             </div>
-                        </div>
-                         <div className="flex items-start gap-6">
-                            <div className="flex-shrink-0 text-primary font-bold font-headline text-5xl">2</div>
-                            <div>
-                                <h3 className="text-xl font-semibold">Prüfung & Rückmeldung</h3>
-                                <p>Wir prüfen Ihre Bewerbung und melden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen.</p>
+                            <div className="flex items-start gap-6">
+                                <div className="text-xl font-semibold text-primary/60 w-8 text-center shrink-0">2.</div>
+                                <div>
+                                    <p className="font-semibold text-foreground mb-1">Prüfung & Rückmeldung</p>
+                                    <p>Wir prüfen Ihre Bewerbung und melden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen.</p>
+                                </div>
                             </div>
-                        </div>
-                         <div className="flex items-start gap-6">
-                            <div className="flex-shrink-0 text-primary font-bold font-headline text-5xl">3</div>
-                            <div>
-                                <h3 className="text-xl font-semibold">Beratungsgespräch</h3>
-                                <p>In einem kurzen Gespräch klären wir offene Fragen und stellen sicher, dass die Schulung zu Ihnen passt.</p>
+                            <div className="flex items-start gap-6">
+                                <div className="text-xl font-semibold text-primary/60 w-8 text-center shrink-0">3.</div>
+                                <div>
+                                    <p className="font-semibold text-foreground mb-1">Beratungsgespräch</p>
+                                    <p>In einem kurzen Gespräch klären wir offene Fragen und stellen sicher, dass die Schulung zu Ihnen passt.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
