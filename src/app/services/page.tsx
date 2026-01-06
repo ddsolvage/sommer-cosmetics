@@ -1,10 +1,9 @@
 import { Section } from "@/components/layout/section";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { Separator } from "@/components/ui/separator";
 
 const treatments = {
   wimpern: {
@@ -33,7 +32,7 @@ const treatments = {
   skin: {
     title: "Skin",
     description: "Unsere Gesichtsbehandlungen sind darauf ausgerichtet, Ihre Hautgesundheit gezielt zu verbessern und für einen strahlenden Teint zu sorgen.",
-    image: PlaceHolderImages.find(p => p.id === "service3"),
+    image: PlaceHolderImages.find(p => p.id === "service3,"),
     services: [
       { name: "Microneedling", desc: "Zur Anregung der Kollagenproduktion und Hautverjüngung." },
       { name: "Aquafacial / Hydrofacial", desc: "Tiefenreinigung und Hydratation für einen sofortigen Glow." },
@@ -46,56 +45,58 @@ const treatments = {
 export default function ServicesPage() {
   return (
     <>
-      <Section>
-        <div className="space-y-4">
+      <Section className="pt-24 pb-16">
+        <div className="space-y-4 text-center">
           <h1>Behandlungen</h1>
-          <p className="max-w-2xl">
+          <p className="max-w-2xl mx-auto">
             Unsere Behandlungen sind geprägt von Präzision, Qualität und einer individuellen Beratung, um für Sie das bestmögliche Ergebnis zu erzielen.
           </p>
         </div>
       </Section>
       
       <Section id="wimpern">
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-            <div>
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
+            <div className="space-y-8">
                 <h2>{treatments.wimpern.title}</h2>
-                <p className="mb-6">{treatments.wimpern.description}</p>
-                <ul className="space-y-4 mb-8">
+                <p className="text-lg">{treatments.wimpern.description}</p>
+                <Separator />
+                <ul className="space-y-6">
                     {treatments.wimpern.services.map(s => (
                         <li key={s.name}>
-                            <h3 className="text-lg font-semibold">{s.name}</h3>
+                            <h3 className="text-xl font-medium">{s.name}</h3>
                             <p>{s.desc}</p>
                         </li>
                     ))}
                 </ul>
-                <div className="flex flex-col sm:flex-row gap-4">
+                <div className="flex flex-col sm:flex-row gap-4 pt-4">
                     <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
                     <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
                 </div>
             </div>
-            <div className="aspect-[4/3]">
-                {treatments.wimpern.image && <Image src={treatments.wimpern.image.imageUrl} alt={treatments.wimpern.image.description} width={800} height={600} className="rounded-lg object-cover w-full h-full" data-ai-hint={treatments.wimpern.image.imageHint} />}
+            <div className="aspect-[4/3] order-first md:order-last">
+                {treatments.wimpern.image && <Image src={treatments.wimpern.image.imageUrl} alt={treatments.wimpern.image.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={treatments.wimpern.image.imageHint} />}
             </div>
         </div>
       </Section>
       
       <Section id="brows" className="bg-secondary">
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-            <div className="order-2 md:order-1 aspect-[4/3]">
-                {treatments.brows.image && <Image src={treatments.brows.image.imageUrl} alt={treatments.brows.image.description} width={800} height={600} className="rounded-lg object-cover w-full h-full" data-ai-hint={treatments.brows.image.imageHint} />}
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
+            <div className="aspect-[4/3]">
+                {treatments.brows.image && <Image src={treatments.brows.image.imageUrl} alt={treatments.brows.image.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={treatments.brows.image.imageHint} />}
             </div>
-            <div className="order-1 md:order-2">
+            <div className="space-y-8">
                 <h2>{treatments.brows.title}</h2>
-                <p className="mb-6">{treatments.brows.description}</p>
-                <ul className="space-y-4 mb-8">
+                <p className="text-lg">{treatments.brows.description}</p>
+                 <Separator />
+                <ul className="space-y-6">
                     {treatments.brows.services.map(s => (
                         <li key={s.name}>
-                            <h3 className="text-lg font-semibold">{s.name}</h3>
+                            <h3 className="text-xl font-medium">{s.name}</h3>
                             <p>{s.desc}</p>
                         </li>
                     ))}
                 </ul>
-                <div className="flex flex-col sm:flex-row gap-4">
+                <div className="flex flex-col sm:flex-row gap-4 pt-4">
                     <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
                     <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
                 </div>
@@ -104,25 +105,26 @@ export default function ServicesPage() {
       </Section>
 
       <Section id="skin">
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-            <div>
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
+             <div className="space-y-8">
                 <h2>{treatments.skin.title}</h2>
-                <p className="mb-6">{treatments.skin.description}</p>
-                <ul className="space-y-4 mb-8">
+                <p className="text-lg">{treatments.skin.description}</p>
+                 <Separator />
+                <ul className="space-y-6">
                     {treatments.skin.services.map(s => (
                         <li key={s.name}>
-                            <h3 className="text-lg font-semibold">{s.name}</h3>
+                            <h3 className="text-xl font-medium">{s.name}</h3>
                             <p>{s.desc}</p>
                         </li>
                     ))}
                 </ul>
-                <div className="flex flex-col sm:flex-row gap-4">
+                <div className="flex flex-col sm:flex-row gap-4 pt-4">
                     <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
                     <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
                 </div>
             </div>
-            <div className="aspect-[4/3]">
-                {treatments.skin.image && <Image src={treatments.skin.image.imageUrl} alt={treatments.skin.image.description} width={800} height={600} className="rounded-lg object-cover w-full h-full" data-ai-hint={treatments.skin.image.imageHint} />}
+            <div className="aspect-[4/3] order-first md:order-last">
+                {treatments.skin.image && <Image src={treatments.skin.image.imageUrl} alt={treatments.skin.image.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={treatments.skin.image.imageHint} />}
             </div>
         </div>
       </Section>

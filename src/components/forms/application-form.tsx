@@ -24,7 +24,7 @@ const initialState = {
 function SubmitButton() {
   const { pending } = useFormStatus();
   return (
-    <Button type="submit" className="w-full" disabled={pending}>
+    <Button type="submit" className="w-full" size="lg" disabled={pending}>
       {pending ? "Wird gesendet..." : "Bewerbung absenden"}
     </Button>
   );
@@ -46,14 +46,14 @@ export function ApplicationForm() {
 
   return (
     <Section>
-      <Card className="max-w-2xl mx-auto">
-        <CardHeader>
+      <Card className="max-w-2xl mx-auto border-0 shadow-none bg-transparent">
+        <CardHeader className="text-center">
           <CardTitle as="h1">Academy Bewerbung</CardTitle>
-          <CardDescription>
+          <CardDescription className="max-w-prose mx-auto">
             Bitte füllen Sie das Formular aus, um sich für unsere professionellen Schulungen zu bewerben. Wir prüfen jede Bewerbung sorgfältig, um sicherzustellen, dass unsere intensiven Programme zu Ihnen und Ihren Zielen passen.
           </CardDescription>
         </CardHeader>
-        <CardContent>
+        <CardContent className="p-0 sm:p-6 sm:border sm:bg-card sm:rounded-lg">
           <form action={formAction} className="space-y-6">
             <div className="grid sm:grid-cols-2 gap-4">
                 <div className="space-y-2">

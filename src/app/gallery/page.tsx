@@ -23,27 +23,27 @@ export default function GalleryPage() {
 
   return (
     <>
-      <Section>
-        <div className="space-y-4">
+      <Section className="pt-24 pb-16">
+        <div className="space-y-4 text-center">
           <h1>Galerie</h1>
-          <p className="max-w-2xl">
+          <p className="max-w-2xl mx-auto">
             Ein Einblick in die Ergebnisse unserer Behandlungen und Eindrücke aus den Schulungen unserer Academy.
           </p>
         </div>
       </Section>
       <Section>
          <Tabs defaultValue="behandlungen" className="w-full">
-            <div className="flex justify-center mb-8">
+            <div className="flex justify-center mb-12">
                 <TabsList>
                     <TabsTrigger value="behandlungen">Behandlungen</TabsTrigger>
                     <TabsTrigger value="academy">Academy</TabsTrigger>
                 </TabsList>
             </div>
             <TabsContent value="behandlungen">
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-4">
                 {behandlungenImages.map((image, index) => (
                     image && (
-                    <Card key={index} className="overflow-hidden">
+                    <Card key={index} className="overflow-hidden border-0 rounded-none shadow-none bg-transparent">
                         <div className="aspect-[1/1]">
                         <Image
                             src={image.imageUrl}
@@ -60,10 +60,10 @@ export default function GalleryPage() {
                 </div>
             </TabsContent>
             <TabsContent value="academy">
-                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-4">
                 {academyImages.map((image, index) => (
                     image && (
-                    <Card key={index} className="overflow-hidden">
+                    <Card key={index} className="overflow-hidden border-0 rounded-none shadow-none bg-transparent">
                         <div className="aspect-[4/3]">
                         <Image
                             src={image.imageUrl}

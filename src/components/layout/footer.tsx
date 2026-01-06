@@ -14,12 +14,12 @@ export function Footer() {
     <footer className="bg-secondary text-secondary-foreground">
       <div className="max-w-screen-xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8">
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
-          <div className="space-y-8 xl:col-span-1">
+          <div className="space-y-4 xl:col-span-1">
             <Link href="/" className="flex items-center space-x-2">
-              <Sparkles className="h-8 w-8 text-primary" />
-              <span className="font-bold text-2xl">SOMMER Cosmetics</span>
+              <Sparkles className="h-7 w-7 text-primary" />
+              <span className="font-bold font-headline text-3xl tracking-tight">SOMMER</span>
             </Link>
-            <p className="text-sm">
+            <p className="text-sm text-muted-foreground max-w-xs">
               Premium Behandlungen & professionelle Schulungen.
             </p>
           </div>
@@ -30,7 +30,7 @@ export function Footer() {
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(0, 3).map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="text-base hover:text-primary">
+                      <Link href={link.href} className="text-base text-muted-foreground hover:text-primary">
                         {link.label}
                       </Link>
                     </li>
@@ -42,7 +42,7 @@ export function Footer() {
                 <ul className="mt-4 space-y-4">
                   {navLinks.slice(3).map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="text-base hover:text-primary">
+                      <Link href={link.href} className="text-base text-muted-foreground hover:text-primary">
                         {link.label}
                       </Link>
                     </li>
@@ -55,10 +55,10 @@ export function Footer() {
                 <h3 className="text-sm font-semibold tracking-wider uppercase">Rechtliches</h3>
                 <ul className="mt-4 space-y-4">
                   <li>
-                    <Link href="#" className="text-base hover:text-primary">Impressum</Link>
+                    <Link href="#" className="text-base text-muted-foreground hover:text-primary">Impressum</Link>
                   </li>
                   <li>
-                    <Link href="#" className="text-base hover:text-primary">Datenschutz</Link>
+                    <Link href="#" className="text-base text-muted-foreground hover:text-primary">Datenschutz</Link>
                   </li>
                 </ul>
               </div>
@@ -66,7 +66,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-12 border-t border-border pt-8">
-          <p className="text-base text-center">&copy; {new Date().getFullYear()} SOMMER Cosmetics. Alle Rechte vorbehalten.</p>
+          <p className="text-base text-muted-foreground text-center">&copy; {new Date().getFullYear()} SOMMER Cosmetics. Alle Rechte vorbehalten.</p>
         </div>
       </div>
     </footer>

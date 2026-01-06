@@ -26,7 +26,7 @@ export default function Home() {
 
   return (
     <>
-      <Section className="relative">
+      <Section className="relative min-h-[70vh] flex items-center">
         <div className="absolute inset-0">
           {heroImage && (
             <Image
@@ -38,19 +38,19 @@ export default function Home() {
               priority
             />
           )}
-          <div className="absolute inset-0 bg-background/50 backdrop-blur-sm"></div>
+          <div className="absolute inset-0 bg-background/70"></div>
         </div>
-        <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center min-h-[60vh] md:min-h-[70vh]">
+        <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div className="space-y-6 text-center md:text-left">
             <h1 className="text-foreground">
               SOMMER Cosmetics
             </h1>
-            <p className="text-xl md:text-2xl text-foreground/80">
+            <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
               Premium Behandlungen für Wimpern, Augenbrauen und Haut.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
               <Button asChild size="lg">
-                <Link href="/contact">Termin anfragen <ArrowRight className="ml-2" /></Link>
+                <Link href="/contact">Termin anfragen</Link>
               </Button>
               <Button asChild size="lg" variant="secondary">
                 <Link href="/academy">Academy entdecken</Link>
@@ -64,64 +64,64 @@ export default function Home() {
          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div className="flex flex-col items-center gap-2">
                 <CheckCircle className="h-8 w-8 text-primary" />
-                <span className="font-medium">Zertifizierte Techniken</span>
+                <span className="font-medium text-sm">Zertifizierte Techniken</span>
             </div>
              <div className="flex flex-col items-center gap-2">
                 <CheckCircle className="h-8 w-8 text-primary" />
-                <span className="font-medium">Präzise Arbeit</span>
+                <span className="font-medium text-sm">Präzise Arbeit</span>
             </div>
              <div className="flex flex-col items-center gap-2">
                 <CheckCircle className="h-8 w-8 text-primary" />
-                <span className="font-medium">Höchste Hygienestandards</span>
+                <span className="font-medium text-sm">Höchste Hygienestandards</span>
             </div>
              <div className="flex flex-col items-center gap-2">
                 <CheckCircle className="h-8 w-8 text-primary" />
-                <span className="font-medium">Persönliche Beratung</span>
+                <span className="font-medium text-sm">Persönliche Beratung</span>
             </div>
         </div>
       </Section>
 
       <Section>
-        <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
+        <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
             <h2>Behandlungen</h2>
             <p>Entdecken Sie unsere spezialisierten Behandlungen, die auf Präzision, Qualität und Ästhetik ausgerichtet sind.</p>
         </div>
         <div className="grid md:grid-cols-3 gap-8">
             <Link href="/services" className="group">
-                <Card className="overflow-hidden">
+                <Card className="overflow-hidden bg-transparent border-none shadow-none rounded-none">
                     {treatmentImages.wimpern && (
                         <div className="aspect-[4/3] overflow-hidden">
                         <Image src={treatmentImages.wimpern.imageUrl} alt={treatmentImages.wimpern.description} width={600} height={450} className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" data-ai-hint={treatmentImages.wimpern.imageHint} />
                         </div>
                     )}
-                    <div className="p-6">
-                        <h3 className="mb-2">Wimpern</h3>
+                    <div className="p-6 text-center">
+                        <h3 className="mb-2 text-2xl">Wimpern</h3>
                         <p>Perfekt applizierte Wimpernverlängerungen und -liftings für einen ausdrucksstarken Blick.</p>
                     </div>
                 </Card>
             </Link>
             <Link href="/services" className="group">
-                <Card className="overflow-hidden">
+                <Card className="overflow-hidden bg-transparent border-none shadow-none rounded-none">
                      {treatmentImages.brows && (
                         <div className="aspect-[4/3] overflow-hidden">
                         <Image src={treatmentImages.brows.imageUrl} alt={treatmentImages.brows.description} width={600} height={450} className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" data-ai-hint={treatmentImages.brows.imageHint} />
                         </div>
                     )}
-                    <div className="p-6">
-                        <h3 className="mb-2">Brows</h3>
+                    <div className="p-6 text-center">
+                        <h3 className="mb-2 text-2xl">Brows</h3>
                         <p>Professionelles Brow-Styling, von Shaping bis Lamination, für perfekt definierte Augenbrauen.</p>
                     </div>
                 </Card>
             </Link>
             <Link href="/services" className="group">
-                <Card className="overflow-hidden">
+                <Card className="overflow-hidden bg-transparent border-none shadow-none rounded-none">
                      {treatmentImages.skin && (
                         <div className="aspect-[4/3] overflow-hidden">
                         <Image src={treatmentImages.skin.imageUrl} alt={treatmentImages.skin.description} width={600} height={450} className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" data-ai-hint={treatmentImages.skin.imageHint} />
                         </div>
                     )}
-                    <div className="p-6">
-                        <h3 className="mb-2">Skin</h3>
+                    <div className="p-6 text-center">
+                        <h3 className="mb-2 text-2xl">Skin</h3>
                         <p>Individuelle Hautbehandlungen, die auf die spezifischen Bedürfnisse Ihrer Haut abgestimmt sind.</p>
                     </div>
                 </Card>
@@ -134,32 +134,32 @@ export default function Home() {
             <h2>Galerie</h2>
             <p>Ein Einblick in die Qualität und Präzision unserer Arbeit im Studio und in unseren Schulungen.</p>
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4">
             {galleryImages.map((image) => (
-                image && <div key={image.id} className="aspect-square">
-                    <Image src={image.imageUrl} alt={image.description} width={300} height={300} className="rounded-lg object-cover w-full h-full" data-ai-hint={image.imageHint} />
+                image && <div key={image.id} className="aspect-square overflow-hidden">
+                    <Image src={image.imageUrl} alt={image.description} width={300} height={300} className="object-cover w-full h-full" data-ai-hint={image.imageHint} />
                 </div>
             ))}
         </div>
          <div className="text-center mt-12">
-            <Button asChild variant="link" size="lg">
+            <Button asChild variant="link" size="lg" className="text-foreground">
                 <Link href="/gallery">Alle Arbeiten ansehen <ArrowRight className="ml-2" /></Link>
             </Button>
         </div>
       </Section>
 
       <Section>
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
             <div className="order-2 md:order-1">
                 {PlaceHolderImages.find(p => p.id === "academy_teaser") && (
-                    <div className="aspect-[4/3]">
-                        <Image src={PlaceHolderImages.find(p => p.id === "academy_teaser")!.imageUrl} alt={PlaceHolderImages.find(p => p.id === "academy_teaser")!.description} width={800} height={600} className="rounded-lg object-cover w-full h-full shadow-lg" data-ai-hint={PlaceHolderImages.find(p => p.id === "academy_teaser")!.imageHint} />
+                    <div className="aspect-[4/3] overflow-hidden">
+                        <Image src={PlaceHolderImages.find(p => p.id === "academy_teaser")!.imageUrl} alt={PlaceHolderImages.find(p => p.id === "academy_teaser")!.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={PlaceHolderImages.find(p => p.id === "academy_teaser")!.imageHint} />
                     </div>
                 )}
             </div>
-            <div className="order-1 md:order-2 space-y-4">
+            <div className="order-1 md:order-2 space-y-6">
                 <h2>SOMMER Academy</h2>
-                <p>
+                <p className="text-lg">
                     Professionelle Schulungen für angehende & fortgeschrittene Stylistinnen. Wir vermitteln praxisnahes Wissen und Techniken auf höchstem Niveau für eine erfolgreiche Karriere.
                 </p>
                 <Button asChild size="lg">
@@ -169,8 +169,8 @@ export default function Home() {
         </div>
       </Section>
 
-       <Section className="bg-primary/5 border-t">
-        <div className="text-center space-y-6">
+       <Section className="bg-secondary/50">
+        <div className="text-center space-y-6 max-w-xl mx-auto">
             <h2>Kontakt</h2>
             <p className="max-w-2xl mx-auto">Haben Sie Fragen oder möchten Sie einen Termin vereinbaren? Wir sind für Sie da.</p>
             <div className="flex flex-col sm:flex-row gap-8 justify-center items-center">

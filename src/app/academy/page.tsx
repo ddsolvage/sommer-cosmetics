@@ -31,20 +31,20 @@ export default function AcademyPage() {
     const featureImage = PlaceHolderImages.find(p => p.id === "academy_hero");
     return (
         <>
-            <Section>
-                <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <Section className="bg-secondary">
+                <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
                     <div className="space-y-6">
                         <h1>
                             SOMMER Academy
                         </h1>
-                        <p className="text-xl">
+                        <p className="text-xl font-light">
                            Professionelle Schulungen für eine erfolgreiche Karriere in der Beauty-Branche. Wir bilden die nächste Generation von Expertinnen aus.
                         </p>
                         <p>
                             Unsere Schulungen sind darauf ausgelegt, Ihnen nicht nur präzise Techniken, sondern auch das nötige unternehmerische Wissen zu vermitteln. Wir legen Wert auf kleine Gruppen, intensive Betreuung und praxisnahe Übungen an Modellen.
                         </p>
                         <Button asChild size="lg">
-                            <Link href="/academy/apply">Bewerbung starten <ArrowRight className="ml-2" /></Link>
+                            <Link href="/academy/apply">Bewerbung starten</Link>
                         </Button>
                     </div>
                      <div className="aspect-[4/3]">
@@ -54,7 +54,7 @@ export default function AcademyPage() {
                             alt={featureImage.description}
                             width={800}
                             height={600}
-                            className="rounded-lg object-cover shadow-lg w-full h-full"
+                            className="object-cover w-full h-full"
                             data-ai-hint={featureImage.imageHint}
                         />
                         )}
@@ -62,14 +62,14 @@ export default function AcademyPage() {
                 </div>
             </Section>
 
-            <Section className="bg-secondary">
-                <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
+            <Section>
+                <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
                     <h2>Unsere Schulungsprogramme</h2>
                     <p>Wählen Sie das Programm, das zu Ihren Karrierezielen passt. Jede Schulung ist intensiv und praxisorientiert.</p>
                 </div>
                 <div className="grid lg:grid-cols-3 gap-8 items-start">
                     {programs.map(p => (
-                        <Card key={p.title} className="flex flex-col h-full">
+                        <Card key={p.title} className="flex flex-col h-full bg-transparent shadow-none border">
                             <CardHeader>
                                 <CardTitle as="h3">{p.title}</CardTitle>
                                 <p className="font-semibold text-primary">{p.duration}</p>
@@ -79,14 +79,14 @@ export default function AcademyPage() {
                                 <ul className="space-y-3">
                                     {p.includes.map(item => (
                                         <li key={item} className="flex items-start">
-                                            <CheckCircle className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" />
+                                            <CheckCircle className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" />
                                             <span>{item}</span>
                                         </li>
                                     ))}
                                 </ul>
                             </CardContent>
                              <div className="p-6 pt-0">
-                                <Button asChild className="w-full mt-4">
+                                <Button asChild className="w-full mt-4" variant="secondary">
                                     <Link href="/academy/apply">Jetzt bewerben</Link>
                                 </Button>
                             </div>
@@ -95,35 +95,35 @@ export default function AcademyPage() {
                 </div>
             </Section>
 
-            <Section>
-                <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <Section className="bg-secondary">
+                <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
                     <div>
                         <h2>Für wen sind unsere Schulungen?</h2>
-                        <p className="mb-6">Unsere Programme richten sich an engagierte Personen, die eine professionelle Karriere anstreben oder ihre Fähigkeiten auf das nächste Level bringen möchten.</p>
+                        <p className="mb-8 text-lg">Unsere Programme richten sich an engagierte Personen, die eine professionelle Karriere anstreben oder ihre Fähigkeiten auf das nächste Level bringen möchten.</p>
                         <ul className="space-y-4">
-                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" /><b>Anfängerinnen</b>, die den Grundstein für eine erfolgreiche Karriere legen wollen.</li>
-                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" /><b>Selbstständige Stylistinnen</b>, die ihr Service-Portfolio erweitern möchten.</li>
-                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-2 mt-1 shrink-0" /><b>Studio-Inhaberinnen</b>, die ihr Team auf den höchsten Qualitätsstandard bringen wollen.</li>
+                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" /><b>Anfängerinnen</b>, die den Grundstein für eine erfolgreiche Karriere legen wollen.</li>
+                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" /><b>Selbstständige Stylistinnen</b>, die ihr Service-Portfolio erweitern möchten.</li>
+                            <li className="flex items-start"><ArrowRight className="h-5 w-5 text-primary mr-3 mt-1 shrink-0" /><b>Studio-Inhaberinnen</b>, die ihr Team auf den höchsten Qualitätsstandard bringen wollen.</li>
                         </ul>
                     </div>
                      <div className="space-y-8">
                         <h2>So läuft die Bewerbung ab</h2>
-                        <div className="flex items-start gap-4">
-                            <div className="flex-shrink-0 text-primary font-bold text-3xl">1</div>
+                        <div className="flex items-start gap-6">
+                            <div className="flex-shrink-0 text-primary font-bold font-headline text-5xl">1</div>
                             <div>
                                 <h3 className="text-xl font-semibold">Online-Bewerbung</h3>
                                 <p>Füllen Sie das Bewerbungsformular sorgfältig aus. Wir möchten mehr über Sie und Ihre Ziele erfahren.</p>
                             </div>
                         </div>
-                         <div className="flex items-start gap-4">
-                            <div className="flex-shrink-0 text-primary font-bold text-3xl">2</div>
+                         <div className="flex items-start gap-6">
+                            <div className="flex-shrink-0 text-primary font-bold font-headline text-5xl">2</div>
                             <div>
                                 <h3 className="text-xl font-semibold">Prüfung & Rückmeldung</h3>
                                 <p>Wir prüfen Ihre Bewerbung und melden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen.</p>
                             </div>
                         </div>
-                         <div className="flex items-start gap-4">
-                            <div className="flex-shrink-0 text-primary font-bold text-3xl">3</div>
+                         <div className="flex items-start gap-6">
+                            <div className="flex-shrink-0 text-primary font-bold font-headline text-5xl">3</div>
                             <div>
                                 <h3 className="text-xl font-semibold">Beratungsgespräch</h3>
                                 <p>In einem kurzen Gespräch klären wir offene Fragen und stellen sicher, dass die Schulung zu Ihnen passt.</p>
@@ -131,7 +131,7 @@ export default function AcademyPage() {
                         </div>
                     </div>
                 </div>
-            </Section>
+            </section>
         </>
     );
 }

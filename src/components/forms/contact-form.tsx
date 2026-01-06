@@ -18,7 +18,7 @@ const initialState = {
 function SubmitButton() {
   const { pending } = useFormStatus();
   return (
-    <Button type="submit" className="w-full" disabled={pending}>
+    <Button type="submit" className="w-full" size="lg" disabled={pending}>
       {pending ? "Wird gesendet..." : "Nachricht senden"}
     </Button>
   );
@@ -39,7 +39,7 @@ export function ContactForm() {
   }, [state, toast]);
 
   return (
-    <Card className="w-full">
+    <Card className="w-full bg-secondary border-secondary-foreground/10">
       <CardHeader>
         <CardTitle as="h2">Termin anfragen</CardTitle>
         <CardDescription>
