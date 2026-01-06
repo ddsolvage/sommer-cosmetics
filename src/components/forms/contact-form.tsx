@@ -39,7 +39,7 @@ export function ContactForm() {
   }, [state, toast]);
 
   return (
-    <Card className="w-full bg-secondary border-secondary-foreground/10">
+    <Card className="w-full bg-secondary border-0">
       <CardHeader>
         <CardTitle as="h2">Termin anfragen</CardTitle>
         <CardDescription>

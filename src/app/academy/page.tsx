@@ -115,24 +115,24 @@ export default function AcademyPage() {
                         </ul>
                     </div>
                      <div className="space-y-10">
-                        <h2>So läuft die Bewerbung ab</h2>
+                        <h2 className="text-foreground">So läuft die Bewerbung ab</h2>
                         <div className="space-y-8">
                             <div className="flex items-start gap-6">
-                                <div className="text-xl font-semibold text-primary/60 w-8 text-center shrink-0">1.</div>
+                                <div className="text-xl font-semibold text-primary w-8 text-center shrink-0">1.</div>
                                 <div>
                                     <p className="font-semibold text-foreground mb-1">Online-Bewerbung</p>
                                     <p>Füllen Sie das Bewerbungsformular sorgfältig aus. Wir möchten mehr über Sie und Ihre Ziele erfahren.</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-6">
-                                <div className="text-xl font-semibold text-primary/60 w-8 text-center shrink-0">2.</div>
+                                <div className="text-xl font-semibold text-primary w-8 text-center shrink-0">2.</div>
                                 <div>
                                     <p className="font-semibold text-foreground mb-1">Prüfung & Rückmeldung</p>
                                     <p>Wir prüfen Ihre Bewerbung und melden uns innerhalb von 3-5 Werktagen persönlich bei Ihnen.</p>
                                 </div>
                             </div>
                             <div className="flex items-start gap-6">
-                                <div className="text-xl font-semibold text-primary/60 w-8 text-center shrink-0">3.</div>
+                                <div className="text-xl font-semibold text-primary w-8 text-center shrink-0">3.</div>
                                 <div>
                                     <p className="font-semibold text-foreground mb-1">Beratungsgespräch</p>
                                     <p>In einem kurzen Gespräch klären wir offene Fragen und stellen sicher, dass die Schulung zu Ihnen passt.</p>

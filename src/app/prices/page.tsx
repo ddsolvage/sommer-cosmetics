@@ -70,7 +70,7 @@ export default function PricesPage() {
                 </Button>
             </div>
             <div className="space-y-8 sticky top-24">
-                <Card className="bg-secondary border-secondary-foreground/10">
+                <Card className="bg-secondary border-0">
                     <CardHeader>
                         <CardTitle as="h2">Academy</CardTitle>
                         <CardDescription>Investieren Sie in Ihre berufliche Zukunft mit unseren professionellen Schulungen.</CardDescription>
@@ -94,7 +94,7 @@ export default function PricesPage() {
 
 function PriceTable({ data }: { data: { service: string; price: string }[] }) {
     return (
-        <div className="border rounded-lg">
+        <div className="border rounded-lg overflow-hidden">
         <Table>
             <TableBody>
                 {data.map(item => (

@@ -53,7 +53,7 @@ export function ApplicationForm() {
             Bitte füllen Sie das Formular aus, um sich für unsere professionellen Schulungen zu bewerben. Wir prüfen jede Bewerbung sorgfältig, um sicherzustellen, dass unsere intensiven Programme zu Ihnen und Ihren Zielen passen.
           </CardDescription>
         </CardHeader>
-        <CardContent className="p-0 sm:p-6 sm:border sm:bg-card sm:rounded-lg">
+        <CardContent className="p-0 sm:p-6 sm:border-0 sm:bg-transparent">
           <form action={formAction} className="space-y-6">
             <div className="grid sm:grid-cols-2 gap-4">
                 <div className="space-y-2">
