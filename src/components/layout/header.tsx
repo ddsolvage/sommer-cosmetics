@@ -1,0 +1,92 @@
+"use client";
+
+import Link from "next/link";
+import { Menu, Mountain } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
+
+const navLinks = [
+  { href: "/", label: "Home" },
+  { href: "/services", label: "Services" },
+  { href: "/prices", label: "Prices" },
+  { href: "/academy", label: "Academy" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/contact", label: "Contact" },
+];
+
+export function Header() {
+  const pathname = usePathname();
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  return (
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex h-16 items-center justify-between">
+          <div className="flex items-center">
+            <Link href="/" className="flex items-center space-x-2">
+              <Mountain className="h-6 w-6 text-primary" />
+              <span className="font-bold text-lg">Scaffold Pro</span>
+            </Link>
+          </div>
+          <div className="hidden md:block">
+            <nav className="ml-10 flex items-baseline space-x-4">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={cn(
+                    "px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-primary",
+                    pathname === link.href
+                      ? "text-primary"
+                      : "text-foreground/70"
+                  )}
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
+          <div className="md:hidden">
+            <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Open main menu</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right">
+                <div className="flex flex-col space-y-6 pt-6">
+                  <Link href="/" className="flex items-center space-x-2">
+                    <Mountain className="h-6 w-6 text-primary" />
+                    <span className="font-bold text-lg">Scaffold Pro</span>
+                  </Link>
+                  <nav className="flex flex-col space-y-2">
+                    {navLinks.map((link) => (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className={cn(
+                          "px-3 py-2 rounded-md text-base font-medium transition-colors hover:text-primary",
+                          pathname === link.href
+                            ? "text-primary bg-accent/50"
+                            : "text-foreground/70"
+                        )}
+                      >
+                        {link.label}
+                      </Link>
+                    ))}
+                  </nav>
+                </div>
+              </SheetContent>
+            </Sheet>
+          </div>
+        </div>
+      </div>
+    </header>
+  );
+}
