@@ -24,14 +24,14 @@ export default function AcademyPage() {
                         <Link href="/academy/apply">Apply Now <ArrowRight className="ml-2" /></Link>
                     </Button>
                 </div>
-                 <div className="aspect-w-4 aspect-h-3">
+                 <div className="aspect-[4/3]">
                     {featureImage && (
                     <Image
                         src={featureImage.imageUrl}
                         alt={featureImage.description}
                         width={800}
                         height={600}
-                        className="rounded-lg object-cover shadow-lg"
+                        className="rounded-lg object-cover shadow-lg w-full h-full"
                         data-ai-hint={featureImage.imageHint}
                     />
                     )}

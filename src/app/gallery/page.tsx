@@ -28,7 +28,7 @@ export default function GalleryPage() {
           {galleryImages.map((image, index) => (
             image && (
               <Card key={index} className="overflow-hidden">
-                <div className="aspect-w-3 aspect-h-2">
+                <div className="aspect-[3/2]">
                   <Image
                     src={image.imageUrl}
                     alt={image.description}

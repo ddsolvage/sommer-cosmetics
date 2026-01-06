@@ -29,14 +29,14 @@ export default function Home() {
               </Button>
             </div>
           </div>
-          <div className="aspect-w-16 aspect-h-9">
+          <div className="aspect-[16/9]">
             {heroImage && (
               <Image
                 src={heroImage.imageUrl}
                 alt={heroImage.description}
                 width={1280}
                 height={720}
-                className="rounded-lg object-cover shadow-lg"
+                className="rounded-lg object-cover shadow-lg w-full h-full"
                 data-ai-hint={heroImage.imageHint}
                 priority
               />
@@ -47,14 +47,14 @@ export default function Home() {
 
       <Section className="bg-secondary">
         <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
-          <div className="order-2 md:order-1">
+          <div className="order-2 md:order-1 aspect-[4/3]">
              {featureImage && (
               <Image
                 src={featureImage.imageUrl}
                 alt={featureImage.description}
                 width={800}
                 height={600}
-                className="rounded-lg object-cover shadow-lg"
+                className="rounded-lg object-cover shadow-lg w-full h-full"
                 data-ai-hint={featureImage.imageHint}
               />
             )}

@@ -48,13 +48,13 @@ export default function ServicesPage() {
               </CardHeader>
               <CardContent className="flex-grow space-y-4">
                 {service.image && (
-                  <div className="aspect-w-4 aspect-h-3">
+                  <div className="aspect-[4/3]">
                     <Image
                       src={service.image.imageUrl}
                       alt={service.image.description}
                       width={600}
                       height={450}
-                      className="rounded-md object-cover"
+                      className="rounded-md object-cover w-full h-full"
                       data-ai-hint={service.image.imageHint}
                     />
                   </div>
