@@ -70,7 +70,7 @@ export default function Home() {
                     <div className="flex items-center gap-4">
                         <GoogleIcon className="w-8 h-8" />
                         <div>
-                            <p className="font-semibold">Hervorragend auf Google</p>
+                            <p className="font-semibold text-white">Hervorragend auf Google</p>
                             <div className="flex items-center gap-2 text-sm">
                                 <span>5.0</span>
                                 <div className="flex">
