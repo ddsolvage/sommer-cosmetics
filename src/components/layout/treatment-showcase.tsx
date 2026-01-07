@@ -72,12 +72,6 @@ const treatmentData = {
   },
 };
 
-const trustBadges = [
-    { title: "Zertifiziert", icon: Award },
-    { title: "Hygiene", icon: CheckCircle },
-    { title: "Premium Produkte", icon: Gem }
-]
-
 export function TreatmentShowcase() {
   const [activeTreatment, setActiveTreatment] = useState<Treatment>('wimpern');
   const treatments = Object.keys(treatmentData) as Treatment[];
@@ -184,7 +178,7 @@ export function TreatmentShowcase() {
 
                         <div className="flex flex-col sm:flex-row gap-3 pt-4">
                             <Button asChild size="lg" className="w-full sm:w-auto"><Link href="/contact">Termin anfragen</Link></Button>
-                            <Button asChild size="lg" variant="secondary" className="w-full sm:w-auto"><Link href="/prices">Preise ansehen</Link></Button>
+                            <Button asChild size="lg" variant="outline" className="w-full sm:w-auto border-[#534d46] text-[#534d46] hover:bg-[#534d46]/10 hover:text-[#534d46]"><Link href="/prices">Preise ansehen</Link></Button>
                         </div>
                     </motion.div>
                 </AnimatePresence>
