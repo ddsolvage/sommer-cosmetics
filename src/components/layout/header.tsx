@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -44,8 +45,9 @@ export function Header() {
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
-            <Link href="/" className="flex items-center space-x-2">
-              <span className="font-bold font-headline text-2xl tracking-tight">SOMMER</span>
+            <Link href="/" className="flex items-baseline space-x-2">
+                <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
+                <span className="font-headline italic text-xl tracking-tight">Cosmetics</span>
             </Link>
           </div>
           <div className="hidden md:block">
@@ -77,8 +79,9 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="right">
                 <div className="flex flex-col space-y-6 pt-6">
-                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center space-x-2">
-                    <span className="font-bold font-headline text-2xl tracking-tight">SOMMER</span>
+                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-baseline space-x-2">
+                    <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
+                     <span className="font-headline italic text-xl tracking-tight">Cosmetics</span>
                   </Link>
                   <nav className="flex flex-col space-y-2">
                     {navLinks.map((link) => (
