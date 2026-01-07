@@ -51,10 +51,10 @@ export default function Home() {
                 Studio für spezialisierte Kosmetik & professionelle Ausbildung.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-start">
-                <Button asChild size="lg">
+                <Button asChild size="lg" className="transition-transform duration-300 hover:scale-105">
                     <Link href="/contact">Termin anfragen</Link>
                 </Button>
-                <Button asChild size="lg" variant="secondary">
+                <Button asChild size="lg" variant="secondary" className="transition-transform duration-300 hover:scale-105">
                     <Link href="/academy">Academy entdecken</Link>
                 </Button>
                 </div>
