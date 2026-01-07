@@ -47,7 +47,7 @@ export function Header() {
           <div className="flex items-center">
             <Link href="/" className="flex items-baseline space-x-2">
                 <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
-                <span className="font-headline italic text-xl tracking-tight">Cosmetics</span>
+                <span className="font-headline italic text-2xl tracking-tight">Cosmetics</span>
             </Link>
           </div>
           <div className="hidden md:block">
@@ -81,7 +81,7 @@ export function Header() {
                 <div className="flex flex-col space-y-6 pt-6">
                   <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-baseline space-x-2">
                     <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
-                     <span className="font-headline italic text-xl tracking-tight">Cosmetics</span>
+                     <span className="font-headline italic text-2xl tracking-tight">Cosmetics</span>
                   </Link>
                   <nav className="flex flex-col space-y-2">
                     {navLinks.map((link) => (
