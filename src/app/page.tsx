@@ -36,11 +36,11 @@ export default function Home() {
           <div className="absolute inset-0 bg-black/30"></div>
         </div>
         <div className="relative z-10 w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="max-w-xl space-y-6 text-left">
-                <h1 className="text-foreground/90">
+            <div className="max-w-xl space-y-6 text-left animate-fade-in-up">
+                <h1 className="text-white">
                 Schönheit ist eine Haltung.
                 </h1>
-                <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
+                <p className="text-xl md:text-2xl text-white/90 font-light max-w-prose">
                 Studio für spezialisierte Kosmetik & professionelle Ausbildung.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-start">
