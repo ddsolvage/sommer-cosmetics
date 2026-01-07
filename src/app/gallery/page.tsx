@@ -5,21 +5,21 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 export default function GalleryPage() {
-  const behandlungenImages = [
-    PlaceHolderImages.find(p => p.id === "gallery1"),
-    PlaceHolderImages.find(p => p.id === "gallery2"),
-    PlaceHolderImages.find(p => p.id === "gallery3"),
-    PlaceHolderImages.find(p => p.id === "gallery4"),
-    PlaceHolderImages.find(p => p.id === "gallery5"),
-    PlaceHolderImages.find(p => p.id === "gallery6"),
-  ].filter(Boolean);
+  const behandlungenImages = PlaceHolderImages.filter(p => [
+    "gallery1",
+    "gallery2",
+    "gallery3",
+    "gallery4",
+    "gallery5",
+    "gallery6",
+  ].includes(p.id));
 
-  const academyImages = [
-    PlaceHolderImages.find(p => p.id === "academy1"),
-    PlaceHolderImages.find(p => p.id === "academy2"),
-    PlaceHolderImages.find(p => p.id === "academy3"),
-    PlaceHolderImages.find(p => p.id === "academy4"),
-  ].filter(Boolean);
+  const academyImages = PlaceHolderImages.filter(p => [
+    "academy1",
+    "academy2",
+    "academy3",
+    "academy4",
+  ].includes(p.id));
 
   return (
     <>
@@ -84,5 +84,3 @@ export default function GalleryPage() {
     </>
   );
 }
-
-    
