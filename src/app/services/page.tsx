@@ -6,6 +6,8 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { ArrowRight } from "lucide-react";
 
 const treatments = {
   wimpern: {
@@ -13,11 +15,9 @@ const treatments = {
     description: "Unsere Wimpernbehandlungen werden mit höchster Präzision und den besten Materialien durchgeführt, um einen langanhaltenden und natürlichen Look zu gewährleisten.",
     image: PlaceHolderImages.find(p => p.id === "service1"),
     services: [
-      { name: "Klassische Wimpernverlängerung - Neuanlage", desc: "Für einen dezenten, natürlichen Look." },
-      { name: "Volumentechnik - Neuanlage", desc: "Für mehr Dichte und einen dramatischen Augenaufschlag." },
-      { name: "Hybrid-Technik - Neuanlage", desc: "Eine Mischung aus klassischer und Volumentechnik." },
+      { name: "Klassische Wimpernverlängerung", desc: "Für einen dezenten, natürlichen Look." },
+      { name: "Volumen- & Hybrid-Technik", desc: "Für mehr Dichte und einen dramatischen Augenaufschlag." },
       { name: "Wimpernlifting (Lashlifting)", desc: "Verleiht den Naturwimpern einen starken Schwung nach oben." },
-      { name: "Auffülltermine", desc: "Regelmäßiges Auffüllen zur Erhaltung der Dichte." },
     ]
   },
   brows: {
@@ -28,7 +28,6 @@ const treatments = {
       { name: "Browlifting / Lamination", desc: "Bringt die Augenbrauen in eine perfekte Form und fixiert sie." },
       { name: "Augenbrauen formen & färben", desc: "Klassisches Zupfen und Färben für eine klare Kontur." },
       { name: "Henna Brows", desc: "Färbt sowohl die Härchen als auch die Haut für ein volleres Ergebnis." },
-      { name: "Brow Styling", desc: "Professionelle Formgebung und Beratung für Ihre Augenbrauen." },
     ]
   },
   skin: {
@@ -39,7 +38,6 @@ const treatments = {
       { name: "Microneedling", desc: "Zur Anregung der Kollagenproduktion und Hautverjüngung." },
       { name: "Aquafacial / Hydrofacial", desc: "Tiefenreinigung und Hydratation für einen sofortigen Glow." },
       { name: "Klassische Gesichtsbehandlung", desc: "Reinigung, Peeling, Maske – auf Ihren Hauttyp abgestimmt." },
-      { name: "Chemische Peelings", desc: "Zur Behandlung von Akne, Pigmentflecken und feinen Linien." },
     ]
   },
 };
@@ -56,82 +54,49 @@ export default function ServicesPage() {
         </div>
       </Section>
       
-      <Section id="wimpern">
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
-            <div className="space-y-8">
-                <h2>{treatments.wimpern.title}</h2>
-                <p className="text-lg">{treatments.wimpern.description}</p>
-                <Separator />
-                <ul className="space-y-6">
-                    {treatments.wimpern.services.map(s => (
+      <Section>
+        <div className="grid lg:grid-cols-3 gap-8 items-start">
+            {Object.values(treatments).map(treatment => (
+              <Card key={treatment.title} className="flex flex-col h-full overflow-hidden bg-secondary/30 border-0">
+                  {treatment.image && (
+                    <div className="aspect-[4/3] overflow-hidden">
+                      <Image 
+                        src={treatment.image.imageUrl} 
+                        alt={treatment.image.description} 
+                        width={600} 
+                        height={450} 
+                        className="object-cover w-full h-full"
+                        data-ai-hint={treatment.image.imageHint}
+                      />
+                    </div>
+                  )}
+                <CardHeader>
+                  <CardTitle as="h2">{treatment.title}</CardTitle>
+                  <CardDescription>{treatment.description}</CardDescription>
+                </CardHeader>
+                <CardContent className="flex-grow">
+                  <Separator className="mb-6"/>
+                  <ul className="space-y-5">
+                    {treatment.services.map(s => (
                         <li key={s.name}>
-                            <h3 className="text-xl font-medium">{s.name}</h3>
-                            <p>{s.desc}</p>
+                            <h3 className="text-base font-medium leading-snug">{s.name}</h3>
+                            <p className="text-sm">{s.desc}</p>
                         </li>
                     ))}
-                </ul>
-                <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                    <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
-                    <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
-                </div>
-            </div>
-            <div className="aspect-[4/3] order-first md:order-last">
-                {treatments.wimpern.image && <Image src={treatments.wimpern.image.imageUrl} alt={treatments.wimpern.image.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={treatments.wimpern.image.imageHint} />}
-            </div>
-        </div>
-      </Section>
-      
-      <Section id="brows" className="bg-secondary">
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
-            <div className="aspect-[4/3]">
-                {treatments.brows.image && <Image src={treatments.brows.image.imageUrl} alt={treatments.brows.image.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={treatments.brows.image.imageHint} />}
-            </div>
-            <div className="space-y-8">
-                <h2>{treatments.brows.title}</h2>
-                <p className="text-lg">{treatments.brows.description}</p>
-                 <Separator />
-                <ul className="space-y-6">
-                    {treatments.brows.services.map(s => (
-                        <li key={s.name}>
-                            <h3 className="text-xl font-medium">{s.name}</h3>
-                            <p>{s.desc}</p>
-                        </li>
-                    ))}
-                </ul>
-                <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                    <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
-                    <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
-                </div>
-            </div>
-        </div>
-      </Section>
-
-      <Section id="skin">
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
-             <div className="space-y-8">
-                <h2>{treatments.skin.title}</h2>
-                <p className="text-lg">{treatments.skin.description}</p>
-                 <Separator />
-                <ul className="space-y-6">
-                    {treatments.skin.services.map(s => (
-                        <li key={s.name}>
-                            <h3 className="text-xl font-medium">{s.name}</h3>
-                            <p>{s.desc}</p>
-                        </li>
-                    ))}
-                </ul>
-                <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                    <Button asChild size="lg"><Link href="/prices">Preise ansehen</Link></Button>
-                    <Button asChild size="lg" variant="secondary"><Link href="/contact">Termin anfragen</Link></Button>
-                </div>
-            </div>
-            <div className="aspect-[4/3] order-first md:order-last">
-                {treatments.skin.image && <Image src={treatments.skin.image.imageUrl} alt={treatments.skin.image.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={treatments.skin.image.imageHint} />}
-            </div>
+                  </ul>
+                </CardContent>
+                <CardFooter className="flex-col items-start gap-4">
+                  <Button asChild size="lg" variant="secondary" className="w-full">
+                    <Link href="/prices">Preise ansehen <ArrowRight /></Link>
+                  </Button>
+                  <Button asChild size="lg" className="w-full">
+                    <Link href="/contact">Termin anfragen</Link>
+                  </Button>
+                </CardFooter>
+              </Card>
+            ))}
         </div>
       </Section>
     </>
   );
 }
-
-    
