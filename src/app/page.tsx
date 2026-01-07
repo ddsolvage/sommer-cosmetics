@@ -33,7 +33,7 @@ export default function Home() {
               priority
             />
           )}
-          <div className="absolute inset-0 bg-background/60"></div>
+          <div className="absolute inset-0 bg-black/30"></div>
         </div>
         <div className="relative z-10 w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-xl space-y-6 text-left">
