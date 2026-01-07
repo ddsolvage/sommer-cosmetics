@@ -30,7 +30,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative flex items-center h-screen !p-0 bg-dark-beige">
+      <section className="relative flex items-center h-screen !p-0 bg-black">
         <div className="absolute inset-0">
             <Image
               src="/sommer-hero.png"
