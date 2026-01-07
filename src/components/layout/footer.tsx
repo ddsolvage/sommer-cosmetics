@@ -26,7 +26,7 @@ const TikTokIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 export function Footer() {
   return (
-    <footer className="bg-[#9a8487] text-white">
+    <footer className="bg-[#534d46] text-white">
       <Section className="py-20">
         <div className="text-center">
             <div className="mb-12">
