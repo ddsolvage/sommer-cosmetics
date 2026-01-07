@@ -12,25 +12,37 @@ const treatmentData = {
   wimpern: {
     title: 'Wimpern',
     description: 'Präzise Wimpernverlängerungen für einen offenen, ausdrucksstarken Blick.',
+    story: 'Die Kunst der Betonung, die den Blick öffnet und Seele zeigt.',
     image: PlaceHolderImages.find(p => p.id === 'showcase_wimpern'),
   },
   brows: {
     title: 'Brows',
     description: 'Professionelles Brow-Styling, das Ihre Gesichtszüge harmonisch betont.',
+    story: 'Der perfekte Rahmen, der die natürliche Symmetrie des Gesichts ehrt.',
     image: PlaceHolderImages.find(p => p.id === 'showcase_brows'),
   },
   skin: {
     title: 'Skin',
     description: 'Individuelle Hautbehandlungen für ein ebenmäßiges, frisches Hautbild.',
+    story: 'Eine Hommage an die natürliche Leuchtkraft gesunder Haut.',
     image: PlaceHolderImages.find(p => p.id === 'showcase_skin'),
   },
 };
 
 export function TreatmentShowcase() {
   const [activeTreatment, setActiveTreatment] = useState<Treatment>('wimpern');
+  const treatments = Object.keys(treatmentData) as Treatment[];
 
   return (
-    <Section>
+    <Section className="relative overflow-hidden">
+      {/* Background Gradient */}
+      <div 
+        className="absolute inset-0 -z-10 bg-secondary" 
+        style={{
+          backgroundImage: 'radial-gradient(circle at 50% 50%, hsl(var(--background)), hsl(var(--secondary)))'
+        }}
+      ></div>
+
       <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
         <h2>Behandlungen</h2>
         <p>Spezialisierte Behandlungen, die auf Präzision, Qualität und eine ruhige Ästhetik ausgerichtet sind.</p>
@@ -38,9 +50,14 @@ export function TreatmentShowcase() {
 
       <div className="grid md:grid-cols-2 gap-12 lg:gap-24 items-center">
         {/* Smartphone Mockup */}
-        <div className="relative mx-auto w-[300px] h-[600px] bg-neutral-800 rounded-[40px] border-[14px] border-neutral-800 shadow-2xl">
+        <div className={cn(
+            "relative mx-auto w-[300px] h-[600px] bg-neutral-800 rounded-[40px] border-[14px] border-neutral-800 shadow-2xl transition-transform duration-500 ease-in-out",
+            activeTreatment === 'wimpern' && 'translate-y-0',
+            activeTreatment === 'brows' && 'translate-y-1',
+            activeTreatment === 'skin' && 'translate-y-2'
+        )}>
           <div className="absolute top-0 left-0 w-full h-full overflow-hidden rounded-[26px]">
-            {Object.keys(treatmentData).map(key => {
+            {treatments.map(key => {
               const treatment = treatmentData[key as Treatment];
               return (
                 treatment?.image && (
@@ -50,7 +67,7 @@ export function TreatmentShowcase() {
                     alt={treatment.image.description}
                     fill
                     className={cn(
-                      'object-cover transition-opacity duration-500',
+                      'object-cover transition-opacity duration-700',
                       activeTreatment === key ? 'opacity-100' : 'opacity-0'
                     )}
                     data-ai-hint={treatment.image.imageHint}
@@ -65,35 +82,39 @@ export function TreatmentShowcase() {
         </div>
 
         {/* Controls and Text */}
-        <div className="space-y-8 text-center md:text-left">
-          <div className="flex justify-center md:justify-start gap-2 border-b">
-            {(Object.keys(treatmentData) as Treatment[]).map(key => (
+        <div className="space-y-12 text-center md:text-left">
+          <div className="flex justify-center md:justify-start gap-4 border-b">
+            {treatments.map((key, index) => (
               <button
                 key={key}
                 onClick={() => setActiveTreatment(key)}
                 className={cn(
-                  'px-4 py-3 text-lg font-medium transition-colors border-b-2',
+                  'relative px-2 pb-4 text-lg font-medium transition-colors border-b-2',
                   activeTreatment === key
                     ? 'border-primary text-primary'
                     : 'border-transparent text-muted-foreground hover:text-foreground'
                 )}
               >
-                {treatmentData[key].title}
+                <span className="flex items-center gap-3">
+                  <span className="text-xs font-mono text-muted-foreground/80">0{index + 1}</span>
+                  {treatmentData[key].title}
+                </span>
               </button>
             ))}
           </div>
 
-          <div className="relative h-24">
-            {(Object.keys(treatmentData) as Treatment[]).map(key => (
+          <div className="relative min-h-[14rem] sm:min-h-[10rem]">
+            {treatments.map(key => (
               <div
                 key={key}
                 className={cn(
                   'absolute inset-0 transition-opacity duration-500 space-y-4',
-                  activeTreatment === key ? 'opacity-100' : 'opacity-0'
+                  activeTreatment === key ? 'opacity-100 transition-delay-200' : 'opacity-0'
                 )}
               >
                 <h3 className="text-2xl">{treatmentData[key].title}</h3>
                 <p className="text-lg max-w-prose mx-auto md:mx-0">{treatmentData[key].description}</p>
+                <p className="text-muted-foreground max-w-prose mx-auto md:mx-0 pt-2">{treatmentData[key].story}</p>
               </div>
             ))}
           </div>
