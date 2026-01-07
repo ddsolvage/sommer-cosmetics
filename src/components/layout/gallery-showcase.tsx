@@ -78,17 +78,11 @@ export function GalleryShowcase() {
   return (
     <>
       <Section className="bg-secondary">
-        <div className="space-y-4 text-center max-w-2xl mx-auto mb-12 lg:mb-16">
-          <h2 className="font-headliner">Galerie</h2>
-          <p>Ein Einblick in die Qualität und Präzision unserer Arbeit.</p>
-        </div>
-
         <div className="max-w-5xl mx-auto">
           {/* Hero Image */}
-          <div className="relative">
+          <div className="relative" onClick={() => openLightbox(selectedIndex)}>
             <motion.div
               className="relative aspect-[16/10] w-full overflow-hidden rounded-lg shadow-xl cursor-pointer"
-              onClick={() => openLightbox(selectedIndex)}
               whileHover={{ scale: 1.01 }}
               transition={{ duration: 0.2 }}
             >
@@ -115,8 +109,8 @@ export function GalleryShowcase() {
             
             {/* Navigation Buttons */}
             <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 flex justify-between px-4">
-                <Button variant="ghost" size="icon" onClick={() => navigate('prev')} className="bg-background/50 hover:bg-background/80 rounded-full h-10 w-10 text-foreground"><ArrowLeft /></Button>
-                <Button variant="ghost" size="icon" onClick={() => navigate('next')} className="bg-background/50 hover:bg-background/80 rounded-full h-10 w-10 text-foreground"><ArrowRight /></Button>
+                <Button variant="ghost" size="icon" onClick={(e) => { e.stopPropagation(); navigate('prev');}} className="bg-background/50 hover:bg-background/80 rounded-full h-10 w-10 text-foreground"><ArrowLeft /></Button>
+                <Button variant="ghost" size="icon" onClick={(e) => { e.stopPropagation(); navigate('next');}} className="bg-background/50 hover:bg-background/80 rounded-full h-10 w-10 text-foreground"><ArrowRight /></Button>
             </div>
 
 
