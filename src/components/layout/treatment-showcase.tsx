@@ -12,7 +12,7 @@ type Treatment = 'wimpern' | 'brows' | 'skin';
 const treatmentData = {
   wimpern: {
     title: 'Wimpern',
-    description: 'Präzise Wimpernverlängerungen für einen offenen, ausdrucksstarken Blick.',
+    description: 'Präzise Wimpernverlängerungen für einen ausdrucksstarken Blick.',
     story: 'Die Kunst der Betonung, die den Blick öffnet und Seele zeigt.',
     image: PlaceHolderImages.find(p => p.id === 'showcase_wimpern'),
   },
