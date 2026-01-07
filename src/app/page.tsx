@@ -102,7 +102,7 @@ export default function Home() {
                 )}
             </div>
             <div className="order-1 md:order-2 space-y-6">
-                <h2>SOMMER Academy</h2>
+                <h2><span className="font-headliner">SOMMER</span> Academy</h2>
                 <p className="text-lg">
                     Unsere Ausbildung ist für eine neue Generation von Expertinnen, die höchste Ansprüche an ihre Arbeit stellen. Wir vermitteln technische Perfektion und unternehmerisches Denken.
                 </p>
