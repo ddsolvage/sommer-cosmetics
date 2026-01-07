@@ -79,7 +79,7 @@ export default function ServicesPage() {
                   <ul className="space-y-5">
                     {treatment.services.map(s => (
                         <li key={s.name}>
-                            <h3 className="text-base font-medium leading-snug">{s.name}</h3>
+                            <h3 className="text-base font-semibold leading-snug">{s.name}</h3>
                             <p className="text-sm">{s.desc}</p>
                         </li>
                     ))}
