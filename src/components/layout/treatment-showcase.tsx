@@ -115,7 +115,7 @@ export function TreatmentShowcase() {
         {/* Right: Content Panel */}
         <div className="flex flex-col">
             <div className="mb-10">
-                <h2 className="font-headline font-medium tracking-tight !text-4xl text-foreground">Die Essenz Ihrer Schönheit.</h2>
+                <h2 className="font-headliner font-medium tracking-tight !text-4xl text-foreground">Die Essenz Ihrer Schönheit.</h2>
                 <p className="mt-3 text-lg max-w-prose text-muted-foreground/80 tracking-wide">Vollendete Rituale für Wimpern, Brauen und Haut.</p>
             </div>
             
