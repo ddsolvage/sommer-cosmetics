@@ -66,7 +66,7 @@ export default function Home() {
         </div>
         <div className="absolute bottom-12 left-1/2 -translate-x-1/2 w-full px-4 sm:px-6 lg:px-8">
              <div className="max-w-screen-md mx-auto p-4 rounded-lg border border-white/10 bg-black/20 backdrop-blur-md shadow-lg text-white">
-                <div className="flex flex-wrap sm:flex-nowrap justify-between items-center gap-y-2">
+                <div className="flex flex-wrap sm:flex-nowrap justify-center sm:justify-between items-center gap-y-2">
                     <div className="flex items-center gap-4">
                         <GoogleIcon className="w-8 h-8" />
                         <div>
