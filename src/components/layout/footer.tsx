@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Sparkles } from 'lucide-react';
 import { Section } from './section';
 
 const navLinks = [
@@ -20,8 +19,7 @@ export function Footer() {
     <footer className="bg-secondary text-secondary-foreground">
       <Section className="py-20">
         <div className="text-center">
-            <div className="flex justify-center items-center gap-3 mb-12">
-              <Sparkles className="h-7 w-7 text-primary" />
+            <div className="mb-12">
               <span className="font-bold font-headline text-3xl tracking-tight text-foreground">SOMMER</span>
             </div>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Menu, Sparkles } from "lucide-react";
+import { Menu } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
@@ -28,7 +28,6 @@ export function Header() {
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
             <Link href="/" className="flex items-center space-x-2">
-              <Sparkles className="h-6 w-6 text-primary" />
               <span className="font-bold font-headline text-2xl tracking-tight">SOMMER</span>
             </Link>
           </div>
@@ -61,7 +60,6 @@ export function Header() {
               <SheetContent side="right">
                 <div className="flex flex-col space-y-6 pt-6">
                   <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center space-x-2">
-                    <Sparkles className="h-6 w-6 text-primary" />
                     <span className="font-bold font-headline text-2xl tracking-tight">SOMMER</span>
                   </Link>
                   <nav className="flex flex-col space-y-2">
