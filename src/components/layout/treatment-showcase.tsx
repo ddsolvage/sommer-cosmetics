@@ -78,13 +78,6 @@ const trustBadges = [
     { title: "Premium Produkte", icon: Gem }
 ]
 
-const trustBarItems = [
-    { title: "Ratenzahlung", description: "via PayPal & Klarna" },
-    { title: "Zertifikat", description: "Offizielle Urkunde" },
-    { title: "Business Coaching", description: "Inklusive" },
-    { title: "Starter-Set", description: "Hochwertige Produkte" },
-]
-
 export function TreatmentShowcase() {
   const [activeTreatment, setActiveTreatment] = useState<Treatment>('wimpern');
   const treatments = Object.keys(treatmentData) as Treatment[];
@@ -206,16 +199,6 @@ export function TreatmentShowcase() {
             </div>
         </div>
       </div>
-    </Section>
-     <Section className="border-t border-b bg-secondary/30">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-8 text-center">
-            {trustBarItems.map((item) => (
-                <div key={item.title}>
-                    <p className="font-medium text-sm text-foreground">{item.title}</p>
-                    <p className="text-sm text-muted-foreground">{item.description}</p>
-                </div>
-            ))}
-        </div>
     </Section>
     </>
   );
