@@ -19,7 +19,6 @@ const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(p => p.id === "hero");
   const galleryImages = [
     PlaceHolderImages.find(p => p.id === "gallery1"),
     PlaceHolderImages.find(p => p.id === "gallery2"),
@@ -33,16 +32,13 @@ export default function Home() {
     <>
       <section className="relative flex items-center h-screen !p-0 bg-dark-beige">
         <div className="absolute inset-0">
-          {heroImage && (
             <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
+              src="/sommer-hero.png"
+              alt="Clean, elegant beauty studio interior with soft lighting"
               fill
               className="object-cover object-center"
-              data-ai-hint={heroImage.imageHint}
               priority
             />
-          )}
           <div className="absolute inset-0 bg-black/30"></div>
         </div>
         <div className="relative z-10 w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
