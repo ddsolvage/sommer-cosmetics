@@ -1,14 +1,12 @@
+'use client';
+
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Mail, Phone } from "lucide-react";
+import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck } from "lucide-react";
 import { Card } from "@/components/ui/card";
-import { TechniqueIcon } from "@/components/icons/technique-icon";
-import { PrecisionIcon } from "@/components/icons/precision-icon";
-import { HygieneIcon } from "@/components/icons/hygiene-icon";
-import { ConsultationIcon } from "@/components/icons/consultation-icon";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === "hero");
@@ -47,7 +45,7 @@ export default function Home() {
         <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div className="space-y-6 text-left">
             <h1 className="text-foreground">
-              Exzellenz ist eine Haltung.
+              Schönheit ist eine Haltung.
             </h1>
             <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
               Studio für spezialisierte Kosmetik & professionelle Ausbildung.
@@ -67,19 +65,19 @@ export default function Home() {
       <Section className="border-y">
          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 text-center">
             <div className="flex flex-col items-center gap-3">
-                <TechniqueIcon className="h-8 w-8 text-primary" />
+                <Award className="h-8 w-8 text-primary" />
                 <span className="font-medium text-sm">Zertifizierte Techniken</span>
             </div>
              <div className="flex flex-col items-center gap-3">
-                <PrecisionIcon className="h-8 w-8 text-primary" />
+                <Crosshair className="h-8 w-8 text-primary" />
                 <span className="font-medium text-sm">Präzise Arbeit</span>
             </div>
              <div className="flex flex-col items-center gap-3">
-                <HygieneIcon className="h-8 w-8 text-primary" />
+                <ShieldCheck className="h-8 w-8 text-primary" />
                 <span className="font-medium text-sm">Höchste Hygienestandards</span>
             </div>
              <div className="flex flex-col items-center gap-3">
-                <ConsultationIcon className="h-8 w-8 text-primary" />
+                <UserCheck className="h-8 w-8 text-primary" />
                 <span className="font-medium text-sm">Persönliche Beratung</span>
             </div>
         </div>
