@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink } from "lucide-react";
+import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap } from "lucide-react";
 import { TreatmentShowcase } from "@/components/layout/treatment-showcase";
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
