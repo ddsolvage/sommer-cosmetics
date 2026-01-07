@@ -33,7 +33,7 @@ const treatments = {
   skin: {
     title: "Skin",
     description: "Unsere Gesichtsbehandlungen sind darauf ausgerichtet, Ihre Hautgesundheit gezielt zu verbessern und für einen strahlenden Teint zu sorgen.",
-    image: PlaceHolderImages.find(p => p.id === "service3,"),
+    image: PlaceHolderImages.find(p => p.id === "service3"),
     services: [
       { name: "Microneedling", desc: "Zur Anregung der Kollagenproduktion und Hautverjüngung." },
       { name: "Aquafacial / Hydrofacial", desc: "Tiefenreinigung und Hydratation für einen sofortigen Glow." },
