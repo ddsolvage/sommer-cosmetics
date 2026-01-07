@@ -12,20 +12,15 @@ const navLinks = [
   { href: "/contact", label: "Kontakt" },
 ];
 
-const socialLinks = [
-    { href: "#", label: "Instagram", icon: Instagram },
-    { href: "#", label: "Facebook", icon: Facebook },
-    { href: "#", label: "TikTok", icon: null },
-];
-
 const legalLinks = [
     { href: "#", label: "Impressum" },
     { href: "#", label: "Datenschutz" },
 ];
 
 const TikTokIcon = (props: React.SVGProps<SVGSVGElement>) => (
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
-        <path d="M12.52.02C13.84 0 15.14.01 16.44 0a5 5 0 0 1 4.33 4.51c.02 1.3.01 2.6.01 3.91h-3.81v-4.01c0-1.42-.01-2.83.01-4.24H12.52v16.5h-3.83v-2.11c-.7.98-1.53 1.83-2.51 2.4-1.84 1.06-4.14.89-5.78-.49-1.39-1.16-2.09-2.88-2.1-4.73-.01-4.11.01-8.22.01-12.33h3.81v11.41c0 1.94.93 3.46 2.65 3.46 1.1 0 1.99-.54 2.45-1.3.2-.32.31-.69.31-1.06 0-3.32.01-6.64.01-9.96z"/>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.56 32.55" fill="currentColor" {...props}>
+        <path d="M28.56,15.26a6.8,6.8,0,0,1-1.1,3.82,6.6,6.6,0,0,1-3.13,2.6,6.4,6.4,0,0,1-3.69.7H19.29V16.09h4.15a1.8,1.8,0,0,0,1.2-.4,1.43,1.43,0,0,0,.5-1,1.52,1.52,0,0,0-.5-1.1,1.8,1.8,0,0,0-1.2-.4h-2.5V0h5.65c.4,0,.79,0,1.18.06a12.8,12.8,0,0,1,5.4,1.84,6.5,6.5,0,0,1,3.13,4.4,14.6,14.6,0,0,1,0,5.65,11.2,11.2,0,0,1-1,3.29Z"/>
+        <path d="M19.29,22.38V32.55h-5.6V6.11H11.6a4.8,4.8,0,0,1-1.46.22,10.6,10.6,0,0,1-2.94.3,6.5,6.5,0,0,1-5-2.22A6.8,6.8,0,0,1,.8,1,6.6,6.6,0,0,1,2.2,0H7.85V16.15A11.3,11.3,0,0,0,11,19.29a9.8,9.8,0,0,0,4.86,2.27,5.5,5.5,0,0,0,3.43.82Z"/>
     </svg>
 )
 
