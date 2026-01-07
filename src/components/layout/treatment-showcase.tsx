@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -74,8 +75,8 @@ export function TreatmentShowcase() {
             })}
 
             {/* Mobile Text Overlay */}
-            <div className="md:hidden absolute inset-4 bottom-4 p-4 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md text-white flex items-end">
-              <div className="relative w-full h-full">
+            <div className="md:hidden absolute bottom-4 left-4 right-4 p-4 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md text-white">
+              <div className="relative min-h-[4.5rem]">
                 {treatments.map(key => (
                   <div
                     key={key}
