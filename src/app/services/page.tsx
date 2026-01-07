@@ -1,3 +1,5 @@
+'use client';
+
 import { Section } from "@/components/layout/section";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";

@@ -1,3 +1,5 @@
+'use client';
+
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import { CheckCircle } from "lucide-react";
@@ -173,3 +175,5 @@ export default function AcademyPage() {
         </>
     );
 }
+
+    
