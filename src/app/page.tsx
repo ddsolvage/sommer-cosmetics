@@ -28,7 +28,7 @@ export default function Home() {
 
   return (
     <>
-      <Section className="relative flex items-center">
+      <Section className="relative flex items-center min-h-screen !py-0">
         <div className="absolute inset-0">
           {heroImage && (
             <Image
