@@ -16,8 +16,9 @@ const navLinks = [
   { href: "/prices", label: "Preise" },
   { href: "/academy", label: "Academy" },
   { href: "/gallery", label: "Galerie" },
-  { href: "/contact", label: "Kontakt" },
 ];
+
+const contactLink = { href: "/contact", label: "Termin buchen" };
 
 export function Header() {
   const pathname = usePathname();
@@ -53,8 +54,8 @@ export function Header() {
                 <span className={cn("font-headline italic text-2xl tracking-tight")}>Cosmetics</span>
             </Link>
           </div>
-          <div className="hidden md:block">
-            <nav className="ml-10 flex items-baseline space-x-2">
+          <div className="hidden md:flex items-center gap-2">
+            <nav className="flex items-baseline space-x-2">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
@@ -71,6 +72,9 @@ export function Header() {
                 </Link>
               ))}
             </nav>
+            <Button asChild size="sm" variant={isTransparentHeader ? 'secondary' : 'default'} className="ml-4">
+                <Link href={contactLink.href}>{contactLink.label}</Link>
+            </Button>
           </div>
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -103,6 +107,9 @@ export function Header() {
                       </Link>
                     ))}
                   </nav>
+                   <Button asChild size="lg" className="w-full">
+                        <Link href={contactLink.href} onClick={() => setIsMobileMenuOpen(false)}>{contactLink.label}</Link>
+                    </Button>
                 </div>
               </SheetContent>
             </Sheet>
