@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck } from "lucide-react";
-import { Card } from "@/components/ui/card";
+import { TreatmentShowcase } from "@/components/layout/treatment-showcase";
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === "hero");
@@ -18,13 +18,6 @@ export default function Home() {
     PlaceHolderImages.find(p => p.id === "gallery5"),
     PlaceHolderImages.find(p => p.id === "gallery6"),
   ].filter(Boolean);
-
-  const treatmentImages = {
-    wimpern: PlaceHolderImages.find(p => p.id === "service1"),
-    brows: PlaceHolderImages.find(p => p.id === "service2"),
-    skin: PlaceHolderImages.find(p => p.id === "service3"),
-  };
-
 
   return (
     <>
@@ -84,54 +77,7 @@ export default function Home() {
         </div>
       </section>
 
-
-      <Section>
-        <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
-            <h2>Behandlungen</h2>
-            <p>Spezialisierte Behandlungen, die auf Präzision, Qualität und eine ruhige Ästhetik ausgerichtet sind.</p>
-        </div>
-        <div className="grid md:grid-cols-3 gap-8">
-            <Link href="/services" className="group">
-                <Card className="overflow-hidden bg-transparent border-none shadow-none rounded-none">
-                    {treatmentImages.wimpern && (
-                        <div className="aspect-[4/3] overflow-hidden">
-                        <Image src={treatmentImages.wimpern.imageUrl} alt={treatmentImages.wimpern.description} width={600} height={450} className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" data-ai-hint={treatmentImages.wimpern.imageHint} />
-                        </div>
-                    )}
-                    <div className="p-6 text-center">
-                        <h3 className="mb-2 text-2xl">Wimpern</h3>
-                        <p>Wimpernverlängerungen und -liftings für einen ausdrucksstarken, definierten Blick.</p>
-                    </div>
-                </Card>
-            </Link>
-            <Link href="/services" className="group">
-                <Card className="overflow-hidden bg-transparent border-none shadow-none rounded-none">
-                     {treatmentImages.brows && (
-                        <div className="aspect-[4/3] overflow-hidden">
-                        <Image src={treatmentImages.brows.imageUrl} alt={treatmentImages.brows.description} width={600} height={450} className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" data-ai-hint={treatmentImages.brows.imageHint} />
-                        </div>
-                    )}
-                    <div className="p-6 text-center">
-                        <h3 className="mb-2 text-2xl">Brows</h3>
-                        <p>Professionelles Brow-Styling für eine Form, die Ihre Gesichtszüge unterstreicht.</p>
-                    </div>
-                </Card>
-            </Link>
-            <Link href="/services" className="group">
-                <Card className="overflow-hidden bg-transparent border-none shadow-none rounded-none">
-                     {treatmentImages.skin && (
-                        <div className="aspect-[4/3] overflow-hidden">
-                        <Image src={treatmentImages.skin.imageUrl} alt={treatmentImages.skin.description} width={600} height={450} className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" data-ai-hint={treatmentImages.skin.imageHint} />
-                        </div>
-                    )}
-                    <div className="p-6 text-center">
-                        <h3 className="mb-2 text-2xl">Skin</h3>
-                        <p>Individuelle Hautbehandlungen, die auf die spezifischen Bedürfnisse Ihrer Haut abgestimmt sind.</p>
-                    </div>
-                </Card>
-            </Link>
-        </div>
-      </Section>
+      <TreatmentShowcase />
 
       <Section className="bg-secondary">
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
@@ -193,5 +139,3 @@ export default function Home() {
     </>
   );
 }
-
-    

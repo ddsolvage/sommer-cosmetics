@@ -95,6 +95,24 @@
       "description": "A close-up of a professional training kit",
       "imageUrl": "https://images.unsplash.com/photo-1579722822515-1562ad83b940?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cmFpbmluZyUyMGtpdHxlbnwwfHx8fDE3Njc3MTIzNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "training kit"
+    },
+    {
+      "id": "showcase_wimpern",
+      "description": "A close-up of a woman's face focusing on her eyes with enhanced eyelashes.",
+      "imageUrl": "https://images.unsplash.com/photo-1551184451-76b762941ad6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMGV5ZXN8ZW58MHx8fHwxNzY3Nzk0Mjc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman eyes"
+    },
+    {
+      "id": "showcase_brows",
+      "description": "A close-up of a woman's face focusing on her well-defined eyebrows.",
+      "imageUrl": "https://images.unsplash.com/photo-1633029187199-5c6f435f06d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMGV5ZWJyb3dzfGVufDB8fHx8MTc2Nzc5NDI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman eyebrows"
+    },
+    {
+      "id": "showcase_skin",
+      "description": "A close-up of a woman's face with clear, glowing skin.",
+      "imageUrl": "https://images.unsplash.com/photo-1581182815808-b6eb627a8798?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNraW58ZW58MHx8fHwxNzY3Nzk0Mjc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman skin"
     }
   ]
 }
