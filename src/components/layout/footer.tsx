@@ -26,24 +26,24 @@ const TikTokIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 export function Footer() {
   return (
-    <footer className="bg-[#534d46] text-white">
+    <footer className="bg-[#f3e7e2] text-foreground">
       <Section className="py-20">
         <div className="text-center">
             <div className="mb-12">
-                <span className="font-bold font-headliner text-3xl tracking-tight text-white">SOMMER</span>
-                <span className="font-headline italic text-3xl tracking-tight text-white"> Cosmetics</span>
+                <span className="font-bold font-headliner text-3xl tracking-tight text-foreground">SOMMER</span>
+                <span className="font-headline italic text-3xl tracking-tight text-foreground"> Cosmetics</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
                 <div className="space-y-4">
                     <div className='inline-block'>
-                        <h3 className="text-sm font-semibold tracking-wider uppercase text-white/70">Studio</h3>
-                        <div className='h-px w-1/2 bg-white/50 mx-auto mt-2'></div>
+                        <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Studio</h3>
+                        <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
                         {navLinks.map((link) => (
                             <li key={link.href}>
-                            <Link href={link.href} className="text-base text-white/80 hover:text-white transition-colors">
+                            <Link href={link.href} className="text-base text-muted-foreground hover:text-foreground transition-colors">
                                 {link.label}
                             </Link>
                             </li>
@@ -52,35 +52,35 @@ export function Footer() {
                 </div>
                  <div className="space-y-4">
                     <div className='inline-block'>
-                        <h3 className="text-sm font-semibold tracking-wider uppercase text-white/70">Kontakt</h3>
-                        <div className='h-px w-1/2 bg-white/50 mx-auto mt-2'></div>
+                        <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Kontakt</h3>
+                        <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
-                        <li><a href="mailto:info@sommer-cosmetics.de" className="text-base text-white/80 hover:text-white transition-colors">info@sommer-cosmetics.de</a></li>
-                        <li><a href="tel:+49123456789" className="text-base text-white/80 hover:text-white transition-colors">+49 123 456789</a></li>
-                        <li><span className="text-base text-white/80">Musterstraße 1, 12345 Musterstadt</span></li>
+                        <li><a href="mailto:info@sommer-cosmetics.de" className="text-base text-muted-foreground hover:text-foreground transition-colors">info@sommer-cosmetics.de</a></li>
+                        <li><a href="tel:+49123456789" className="text-base text-muted-foreground hover:text-foreground transition-colors">+49 123 456789</a></li>
+                        <li><span className="text-base text-muted-foreground">Musterstraße 1, 12345 Musterstadt</span></li>
                     </ul>
                 </div>
                  <div className="space-y-4">
                     <div className='inline-block'>
-                        <h3 className="text-sm font-semibold tracking-wider uppercase text-white/70">Folge uns</h3>
-                        <div className='h-px w-1/2 bg-white/50 mx-auto mt-2'></div>
+                        <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Folge uns</h3>
+                        <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
                     </div>
                      <div className="flex justify-center gap-6 pt-4">
-                        <Link href="#" className="text-white/80 hover:text-white transition-colors"><Instagram className="h-6 w-6" /></Link>
-                        <Link href="#" className="text-white/80 hover:text-white transition-colors"><Facebook className="h-6 w-6" /></Link>
-                        <Link href="#" className="text-white/80 hover:text-white transition-colors"><TikTokIcon className="h-6 w-6" /></Link>
+                        <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors"><Instagram className="h-6 w-6" /></Link>
+                        <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors"><Facebook className="h-6 w-6" /></Link>
+                        <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors"><TikTokIcon className="h-6 w-6" /></Link>
                     </div>
                 </div>
             </div>
 
-            <div className="border-t border-white/20 pt-10">
-                <div className="flex justify-center items-center flex-wrap gap-x-4 gap-y-2 text-sm text-white/70">
+            <div className="border-t border-border pt-10">
+                <div className="flex justify-center items-center flex-wrap gap-x-4 gap-y-2 text-sm text-muted-foreground">
                     <span>&copy; {new Date().getFullYear()} SOMMER Cosmetics.</span>
                     <span className="hidden sm:inline">·</span>
                     {legalLinks.map((link, index) => (
                         <React.Fragment key={link.label}>
-                            <Link href={link.href} className="hover:text-white transition-colors">
+                            <Link href={link.href} className="hover:text-foreground transition-colors">
                                 {link.label}
                             </Link>
                             {index < legalLinks.length - 1 && <span className="hidden sm:inline">·</span>}
