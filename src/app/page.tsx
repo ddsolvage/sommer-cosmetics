@@ -28,7 +28,7 @@ export default function Home() {
 
   return (
     <>
-      <Section className="relative flex items-center min-h-screen !p-0">
+      <section className="relative flex items-center h-screen !p-0">
         <div className="absolute inset-0">
           {heroImage && (
             <Image
@@ -42,23 +42,23 @@ export default function Home() {
           )}
           <div className="absolute inset-0 bg-background/60"></div>
         </div>
-        <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="space-y-6 text-left">
-            <h1 className="text-foreground/90">
-              Schönheit ist eine Haltung.
-            </h1>
-            <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
-              Studio für spezialisierte Kosmetik & professionelle Ausbildung.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-start">
-              <Button asChild size="lg">
-                <Link href="/contact">Termin anfragen</Link>
-              </Button>
-              <Button asChild size="lg" variant="secondary">
-                <Link href="/academy">Academy entdecken</Link>
-              </Button>
+        <div className="relative z-10 w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-xl space-y-6 text-left">
+                <h1 className="text-foreground/90">
+                Schönheit ist eine Haltung.
+                </h1>
+                <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
+                Studio für spezialisierte Kosmetik & professionelle Ausbildung.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-start">
+                <Button asChild size="lg">
+                    <Link href="/contact">Termin anfragen</Link>
+                </Button>
+                <Button asChild size="lg" variant="secondary">
+                    <Link href="/academy">Academy entdecken</Link>
+                </Button>
+                </div>
             </div>
-          </div>
         </div>
         <div className="absolute bottom-12 left-1/2 -translate-x-1/2 w-full px-4 sm:px-6 lg:px-8">
             <div className="max-w-screen-md mx-auto p-4 rounded-lg border border-white/10 bg-white/10 backdrop-blur-md shadow-lg">
@@ -82,7 +82,7 @@ export default function Home() {
                 </div>
             </div>
         </div>
-      </Section>
+      </section>
 
 
       <Section>
@@ -193,3 +193,5 @@ export default function Home() {
     </>
   );
 }
+
+    
