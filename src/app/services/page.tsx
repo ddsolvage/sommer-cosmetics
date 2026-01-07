@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Heart, Leaf, ShieldCheck } from "lucide-react";
 
 const treatments = {
   wimpern: {
@@ -41,6 +41,24 @@ const treatments = {
     ]
   },
 };
+
+const qualityFeatures = [
+    {
+        icon: Leaf,
+        title: "Vegane Produkte",
+        description: "Wir setzen auf Wunsch ausschließlich auf vegane, tierversuchsfreie Kosmetik."
+    },
+    {
+        icon: ShieldCheck,
+        title: "Zertifizierte Kosmetik",
+        description: "Unsere Produkte sind dermatologisch getestet und zertifiziert."
+    },
+    {
+        icon: Heart,
+        title: "Hautschonend",
+        description: "Sanfte Formulierungen, die auch für empfindliche Haut geeignet sind."
+    }
+];
 
 export default function ServicesPage() {
   return (
@@ -95,6 +113,31 @@ export default function ServicesPage() {
                 </CardFooter>
               </Card>
             ))}
+        </div>
+      </Section>
+
+      <Section className="bg-secondary/30">
+        <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
+            <h2>Unser Qualitätsversprechen</h2>
+            <p>Für deine Haut nur das Beste. Darauf kannst du dich bei uns verlassen.</p>
+        </div>
+        <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            {qualityFeatures.map(feature => {
+                const Icon = feature.icon
+                return (
+                     <Card key={feature.title} className="text-center bg-background/50 border-0">
+                        <CardContent className="p-8">
+                            <div className="flex justify-center mb-4">
+                                <div className="flex items-center justify-center h-14 w-14 rounded-full bg-secondary">
+                                    <Icon className="h-7 w-7 text-primary" strokeWidth={1.5}/>
+                                </div>
+                            </div>
+                            <h3 className="font-semibold text-lg mb-2 text-foreground">{feature.title}</h3>
+                            <p className="text-sm">{feature.description}</p>
+                        </CardContent>
+                    </Card>
+                )
+            })}
         </div>
       </Section>
     </>
