@@ -117,14 +117,6 @@ export function TreatmentShowcase() {
                     </AnimatePresence>
                 </div>
             </div>
-             <div className="flex justify-center items-center gap-4 mt-6 pt-2">
-                {trustBadges.map(badge => (
-                    <div key={badge.title} className="flex items-center gap-2 text-xs text-muted-foreground">
-                        <badge.icon className="h-4 w-4" />
-                        <span>{badge.title}</span>
-                    </div>
-                ))}
-            </div>
         </div>
 
         {/* Right: Content Panel */}
