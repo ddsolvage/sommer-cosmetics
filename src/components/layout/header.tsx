@@ -36,18 +36,21 @@ export function Header() {
     };
   }, []);
 
+  const isHomePage = pathname === '/';
+  const isTransparentHeader = !hasScrolled && isHomePage;
 
   return (
     <header className={cn(
         "fixed top-0 z-50 w-full transition-colors duration-300",
-        hasScrolled ? "border-b border-border/50 bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60" : "bg-transparent"
+        hasScrolled ? "border-b border-border/50 bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60" : "bg-transparent",
+        isTransparentHeader ? 'text-white' : 'text-foreground'
     )}>
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
           <div className="flex items-center">
             <Link href="/" className="flex items-baseline space-x-2">
-                <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
-                <span className="font-headline italic text-2xl tracking-tight">Cosmetics</span>
+                <span className={cn("font-bold font-headliner text-2xl tracking-tight")}>SOMMER</span>
+                <span className={cn("font-headline italic text-2xl tracking-tight")}>Cosmetics</span>
             </Link>
           </div>
           <div className="hidden md:block">
@@ -59,9 +62,9 @@ export function Header() {
                   className={cn(
                     "px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-primary",
                     pathname === link.href
-                      ? "text-primary"
-                      : "text-foreground/70",
-                    !hasScrolled && pathname === "/" && "text-white/80 hover:text-white"
+                      ? (isTransparentHeader ? "text-white" : "text-primary")
+                      : (isTransparentHeader ? "text-white/80" : "text-foreground/70"),
+                    isTransparentHeader && "hover:text-white"
                   )}
                 >
                   {link.label}
@@ -72,14 +75,14 @@ export function Header() {
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className={cn(!hasScrolled && pathname === "/" && "text-white/80 hover:text-white hover:bg-white/10")}>
+                <Button variant="ghost" size="icon" className={cn(isTransparentHeader && "text-white/80 hover:text-white hover:bg-white/10")}>
                   <Menu className="h-6 w-6" />
                   <span className="sr-only">Menü öffnen</span>
                 </Button>
               </SheetTrigger>
               <SheetContent side="right">
                 <div className="flex flex-col space-y-6 pt-6">
-                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-baseline space-x-2">
+                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-baseline space-x-2 text-foreground">
                     <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
                      <span className="font-headline italic text-2xl tracking-tight">Cosmetics</span>
                   </Link>
