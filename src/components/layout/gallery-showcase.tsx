@@ -161,8 +161,7 @@ export function GalleryShowcase() {
           </div>
 
           {/* CTA */}
-          <div className="text-center mt-12 flex items-center justify-center gap-4">
-            <Button size="lg" variant="outline" onClick={() => openLightbox(selectedIndex)}>Galerie öffnen</Button>
+          <div className="text-center mt-12">
             <Button asChild variant="link" size="lg" className="text-foreground">
                 <Link href="/gallery">Mehr Ergebnisse <ArrowRight className="ml-2" /></Link>
             </Button>
