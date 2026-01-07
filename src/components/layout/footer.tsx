@@ -29,7 +29,7 @@ export function Footer() {
                 <div className="space-y-4">
                     <div className='inline-block'>
                         <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Studio</h3>
-                        <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
+                        <div className='h-px w-1/2 bg-muted-foreground/50 mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
                         {navLinks.map((link) => (
@@ -44,7 +44,7 @@ export function Footer() {
                  <div className="space-y-4">
                     <div className='inline-block'>
                         <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Kontakt</h3>
-                        <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
+                        <div className='h-px w-1/2 bg-muted-foreground/50 mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
                         <li><a href="mailto:info@sommer-cosmetics.de" className="text-base text-foreground/80 hover:text-primary transition-colors">info@sommer-cosmetics.de</a></li>
@@ -55,7 +55,7 @@ export function Footer() {
                  <div className="space-y-4">
                     <div className='inline-block'>
                         <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Rechtliches</h3>
-                        <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
+                        <div className='h-px w-1/2 bg-muted-foreground/50 mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
                         {legalLinks.map((link) => (
