@@ -1,4 +1,5 @@
 
+import React from 'react';
 import Link from 'next/link';
 import { Section } from './section';
 import { Instagram, Facebook } from 'lucide-react';
@@ -79,12 +80,16 @@ export function Footer() {
             </div>
 
             <div className="border-t border-white/20 pt-10">
-                 <p className="text-sm text-white/70">&copy; {new Date().getFullYear()} SOMMER Cosmetics. Alle Rechte vorbehalten.</p>
-                 <div className="flex justify-center gap-x-4 gap-y-2 mt-4 text-xs">
-                    {legalLinks.map((link) => (
-                        <Link key={link.label} href={link.href} className="text-white/70 hover:text-white transition-colors">
-                            {link.label}
-                        </Link>
+                <div className="flex justify-center items-center flex-wrap gap-x-4 gap-y-2 text-sm text-white/70">
+                    <span>&copy; {new Date().getFullYear()} SOMMER Cosmetics.</span>
+                    <span className="hidden sm:inline">·</span>
+                    {legalLinks.map((link, index) => (
+                        <React.Fragment key={link.label}>
+                            <Link href={link.href} className="hover:text-white transition-colors">
+                                {link.label}
+                            </Link>
+                            {index < legalLinks.length - 1 && <span className="hidden sm:inline">·</span>}
+                        </React.Fragment>
                     ))}
                  </div>
             </div>
