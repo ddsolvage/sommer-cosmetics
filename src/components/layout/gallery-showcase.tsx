@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
@@ -78,7 +79,7 @@ export function GalleryShowcase() {
     <>
       <Section className="bg-secondary">
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-12 lg:mb-16">
-          <h2>Galerie</h2>
+          <h2 className="font-headliner">Galerie</h2>
           <p>Ein Einblick in die Qualität und Präzision unserer Arbeit.</p>
         </div>
 
