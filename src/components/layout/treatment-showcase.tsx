@@ -51,10 +51,7 @@ export function TreatmentShowcase() {
       <div className="grid md:grid-cols-2 gap-12 lg:gap-24 items-center">
         {/* Smartphone Mockup */}
         <div className={cn(
-            "relative mx-auto w-[300px] h-[600px] bg-neutral-800 rounded-[40px] border-[14px] border-neutral-800 shadow-2xl transition-transform duration-500 ease-in-out",
-            activeTreatment === 'wimpern' && 'translate-y-0',
-            activeTreatment === 'brows' && 'translate-y-1',
-            activeTreatment === 'skin' && 'translate-y-2'
+            "relative mx-auto w-[300px] h-[600px] bg-neutral-800 rounded-[40px] border-[14px] border-neutral-800 shadow-2xl transition-transform duration-500 ease-in-out"
         )}>
           <div className="absolute top-0 left-0 w-full h-full overflow-hidden rounded-[26px]">
             {treatments.map(key => {
@@ -76,6 +73,23 @@ export function TreatmentShowcase() {
               );
             })}
           </div>
+
+          {/* Mobile Text Overlay */}
+          <div className="md:hidden absolute inset-x-4 bottom-4 p-4 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md text-white">
+             {treatments.map(key => (
+              <div
+                key={key}
+                className={cn(
+                  'absolute inset-0 p-4 transition-opacity duration-500 space-y-1',
+                  activeTreatment === key ? 'opacity-100' : 'opacity-0'
+                )}
+              >
+                <h3 className="text-lg font-bold">{treatmentData[key].title}</h3>
+                <p className="text-sm">{treatmentData[key].description}</p>
+              </div>
+            ))}
+          </div>
+
           <div className="absolute -left-1 top-24 h-24 w-1 bg-neutral-700 rounded-l-lg"></div>
           <div className="absolute -left-1 top-52 h-12 w-1 bg-neutral-700 rounded-l-lg"></div>
           <div className="absolute -right-1 top-36 h-24 w-1 bg-neutral-700 rounded-r-lg"></div>
@@ -103,7 +117,7 @@ export function TreatmentShowcase() {
             ))}
           </div>
 
-          <div className="relative min-h-[14rem] sm:min-h-[10rem]">
+          <div className="relative min-h-[14rem] sm:min-h-[10rem] hidden md:block">
             {treatments.map(key => (
               <div
                 key={key}
