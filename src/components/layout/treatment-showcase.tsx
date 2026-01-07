@@ -75,21 +75,21 @@ export function TreatmentShowcase() {
             })}
 
             {/* Mobile Text Overlay */}
-            <div className="md:hidden absolute bottom-4 left-4 right-4 p-4 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md text-white">
-              <div className="relative min-h-[4.5rem]">
+            <div className="md:hidden absolute bottom-4 left-4 right-4 p-4 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md text-white [padding-bottom:calc(1rem+env(safe-area-inset-bottom))]">
                 {treatments.map(key => (
                   <div
                     key={key}
                     className={cn(
-                      'absolute inset-0 transition-opacity duration-500 space-y-1',
+                      'absolute inset-0 p-4 transition-opacity duration-500 flex flex-col justify-end space-y-1',
                       activeTreatment === key ? 'opacity-100' : 'opacity-0'
                     )}
                   >
                     <h3 className="text-lg font-bold">{treatmentData[key].title}</h3>
-                    <p className="text-sm">{treatmentData[key].description}</p>
+                    <p className="text-sm text-white/80 overflow-hidden text-ellipsis [display:-webkit-box] [-webkit-line-clamp:3] [-webkit-box-orient:vertical]">
+                        {treatmentData[key].description}
+                    </p>
                   </div>
                 ))}
-              </div>
             </div>
           </div>
 
