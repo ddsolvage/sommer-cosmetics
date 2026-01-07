@@ -28,7 +28,7 @@ export default function Home() {
 
   return (
     <>
-      <Section className="relative flex items-center min-h-screen !py-0">
+      <Section className="relative flex items-center min-h-screen !p-0">
         <div className="absolute inset-0">
           {heroImage && (
             <Image
@@ -40,11 +40,11 @@ export default function Home() {
               priority
             />
           )}
-          <div className="absolute inset-0 bg-background/70"></div>
+          <div className="absolute inset-0 bg-background/60"></div>
         </div>
-        <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
+        <div className="relative z-10 grid md:grid-cols-2 gap-8 lg:gap-16 items-center w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-6 text-left">
-            <h1 className="text-foreground">
+            <h1 className="text-foreground/90">
               Schönheit ist eine Haltung.
             </h1>
             <p className="text-xl md:text-2xl text-foreground/80 font-light max-w-prose">
@@ -60,28 +60,30 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </Section>
-
-      <Section className="border-y">
-         <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 text-center">
-            <div className="flex flex-col items-center gap-3">
-                <Award className="h-8 w-8 text-primary" />
-                <span className="font-medium text-sm">Zertifizierte Techniken</span>
-            </div>
-             <div className="flex flex-col items-center gap-3">
-                <Crosshair className="h-8 w-8 text-primary" />
-                <span className="font-medium text-sm">Präzise Arbeit</span>
-            </div>
-             <div className="flex flex-col items-center gap-3">
-                <ShieldCheck className="h-8 w-8 text-primary" />
-                <span className="font-medium text-sm">Höchste Hygienestandards</span>
-            </div>
-             <div className="flex flex-col items-center gap-3">
-                <UserCheck className="h-8 w-8 text-primary" />
-                <span className="font-medium text-sm">Persönliche Beratung</span>
+        <div className="absolute bottom-12 left-1/2 -translate-x-1/2 w-full px-4 sm:px-6 lg:px-8">
+            <div className="max-w-screen-md mx-auto p-4 rounded-lg border border-white/10 bg-white/10 backdrop-blur-md shadow-lg">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 text-center">
+                    <div className="flex flex-col items-center gap-3 text-white">
+                        <Award className="h-8 w-8" />
+                        <span className="font-medium text-sm">Zertifizierte Techniken</span>
+                    </div>
+                    <div className="flex flex-col items-center gap-3 text-white">
+                        <Crosshair className="h-8 w-8" />
+                        <span className="font-medium text-sm">Präzise Arbeit</span>
+                    </div>
+                    <div className="flex flex-col items-center gap-3 text-white">
+                        <ShieldCheck className="h-8 w-8" />
+                        <span className="font-medium text-sm">Höchste Hygienestandards</span>
+                    </div>
+                    <div className="flex flex-col items-center gap-3 text-white">
+                        <UserCheck className="h-8 w-8" />
+                        <span className="font-medium text-sm">Persönliche Beratung</span>
+                    </div>
+                </div>
             </div>
         </div>
       </Section>
+
 
       <Section>
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-16">
