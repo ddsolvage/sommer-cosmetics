@@ -7,6 +7,7 @@ import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap } from "lucide-react";
 import { TreatmentShowcase } from "@/components/layout/treatment-showcase";
+import { GalleryShowcase } from "@/components/layout/gallery-showcase";
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px" {...props}>
@@ -89,24 +90,7 @@ export default function Home() {
 
       <TreatmentShowcase />
 
-      <Section className="bg-secondary">
-        <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
-            <h2>Galerie</h2>
-            <p>Ein Einblick in die Qualität und Präzision unserer Arbeit.</p>
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4">
-            {galleryImages.map((image) => (
-                image && <div key={image.id} className="aspect-square overflow-hidden">
-                    <Image src={image.imageUrl} alt={image.description} width={300} height={300} className="object-cover w-full h-full" data-ai-hint={image.imageHint} />
-                </div>
-            ))}
-        </div>
-         <div className="text-center mt-12">
-            <Button asChild variant="link" size="lg" className="text-foreground">
-                <Link href="/gallery">Alle Arbeiten ansehen <ArrowRight className="ml-2" /></Link>
-            </Button>
-        </div>
-      </Section>
+      <GalleryShowcase />
 
       <Section>
         <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
