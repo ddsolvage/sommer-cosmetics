@@ -21,7 +21,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative flex items-center h-screen !p-0">
+      <section className="relative flex items-center h-screen !p-0 bg-dark-beige">
         <div className="absolute inset-0">
           {heroImage && (
             <Image
