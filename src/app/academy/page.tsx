@@ -111,7 +111,7 @@ export default function AcademyPage() {
                                     <div key={benefit.title} className="flex flex-col items-center gap-3">
                                         <Icon className="h-7 w-7 text-white/80" strokeWidth={1.5}/>
                                         <div>
-                                            <h3 className="font-semibold text-white">{benefit.title}</h3>
+                                            <h3 className="font-headliner font-semibold text-base text-white">{benefit.title}</h3>
                                             <p className="text-sm text-white/60">{benefit.description}</p>
                                         </div>
                                     </div>
