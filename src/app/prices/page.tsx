@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Section } from "@/components/layout/section";
@@ -49,7 +50,7 @@ export default function PricesPage() {
             <div className="space-y-8">
                 <div className="space-y-12">
                     <div className="space-y-6">
-                        <h2 className="border-b pb-4">Behandlungen</h2>
+                        <h2 className="border-b pb-4 font-headliner">Behandlungen</h2>
                         <div>
                             <h3 className="mb-4 text-2xl">Wimpern</h3>
                             <PriceTable data={prices.wimpern} />
@@ -85,7 +86,7 @@ export default function PricesPage() {
                     </CardContent>
                 </Card>
                  <Button asChild size="lg" variant="secondary" className="w-full">
-                    <Link href="/academy/apply">Zur Academy-Bewerbung</Link>
+                    <Link href="/academy/bewerbung">Zur Academy-Bewerbung</Link>
                 </Button>
             </div>
         </div>
