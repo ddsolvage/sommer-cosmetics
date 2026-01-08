@@ -1,3 +1,4 @@
+
 "use server";
 
 import { redirect } from "next/navigation";
@@ -47,7 +48,7 @@ export async function submitApplication(prevState: FormState, formData: FormData
 
   console.log("Application submitted:", validatedFields.data);
 
-  redirect("/academy/thanks");
+  redirect("/academy/bewerbung-erhalten");
 }
 
 export async function submitContactForm(prevState: FormState, formData: FormData) {
