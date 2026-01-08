@@ -140,7 +140,7 @@ export default function Home() {
             ))}
         </div>
         <div className="text-center mt-12">
-            <Button asChild variant="secondary" size="lg">
+            <Button asChild size="lg" className="bg-[#534d46] text-primary-foreground hover:bg-[#534d46]/90">
                 <Link href="/services">Alle Behandlungen <ArrowRight /></Link>
             </Button>
         </div>
