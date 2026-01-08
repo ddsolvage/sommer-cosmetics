@@ -176,7 +176,7 @@ export default function Home() {
                         )
                     })}
                 </div>
-                <Button asChild size="lg" variant="secondary" className="mt-8">
+                <Button asChild size="lg" className="mt-8 bg-[#534d46] text-primary-foreground hover:bg-[#534d46]/90">
                     <Link href="/gallery">Mehr Ergebnisse ansehen</Link>
                 </Button>
             </div>
@@ -225,5 +225,3 @@ export default function Home() {
     </>
   );
 }
-
-    
