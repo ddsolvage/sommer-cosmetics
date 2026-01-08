@@ -5,9 +5,10 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap } from "lucide-react";
+import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap, Gem, Heart, Shield } from "lucide-react";
 import { GalleryShowcase } from "@/components/layout/gallery-showcase";
 import { TreatmentCard, TreatmentCardProps } from "@/components/layout/treatment-card";
+import { Card, CardContent } from "@/components/ui/card";
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px" {...props}>
@@ -49,6 +50,24 @@ export default function Home() {
       href: "/services",
     },
   ];
+  
+  const qualityFeatures = [
+    {
+        icon: Gem,
+        title: "Höchste Qualität",
+        description: "Wir setzen auf zertifizierte Produkte und stetige Weiterbildung für erstklassige Ergebnisse."
+    },
+    {
+        icon: Heart,
+        title: "Ehrliche Beratung",
+        description: "Transparenz und individuelle Betreuung stehen bei uns an erster Stelle – für dein Vertrauen."
+    },
+    {
+        icon: Shield,
+        title: "Sicher & Hygienisch",
+        description: "Wir garantieren höchste Hygienestandards für deine Sicherheit und dein Wohlbefinden."
+    }
+];
 
   return (
     <>
@@ -126,7 +145,43 @@ export default function Home() {
         </div>
       </Section>
 
-      <GalleryShowcase />
+      <Section className="bg-secondary/50">
+        <div className="grid md:grid-cols-2 gap-12 lg:gap-24 items-center">
+            <div className="w-full">
+                <GalleryShowcase />
+            </div>
+            <div className="space-y-8">
+                <h2>Schönheit, die bleibt.</h2>
+                <p className="text-lg">
+                    SOMMER Cosmetics steht für moderne Treatments ohne Schnickschnack. Wir arbeiten mit zertifizierten Produkten, klaren Abläufen und echter Herzlichkeit. Unser Anspruch: Ergebnisse, die man sieht – und eine Erfahrung, die man spürt.
+                </p>
+                 <div className="space-y-6">
+                    {qualityFeatures.map(feature => {
+                        const Icon = feature.icon
+                        return (
+                            <Card key={feature.title} className="bg-background/50 border-0 shadow-none">
+                                <CardContent className="p-6 flex items-start gap-6">
+                                    <div className="flex-shrink-0">
+                                        <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-secondary text-primary">
+                                            <Icon className="h-6 w-6" strokeWidth={1.5}/>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h3 className="font-semibold text-lg mb-1 text-foreground">{feature.title}</h3>
+                                        <p className="text-sm">{feature.description}</p>
+                                    </div>
+                                </CardContent>
+                            </Card>
+                        )
+                    })}
+                </div>
+                <Button asChild size="lg" variant="secondary" className="mt-8">
+                    <Link href="/gallery">Mehr über uns erfahren</Link>
+                </Button>
+            </div>
+        </div>
+      </Section>
+
 
       <Section>
         <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">

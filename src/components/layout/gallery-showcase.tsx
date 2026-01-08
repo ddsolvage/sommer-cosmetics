@@ -10,7 +10,6 @@ import useEmblaCarousel from 'embla-carousel-react';
 
 import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
 import { cn } from '@/lib/utils';
-import { Section } from './section';
 import { Button } from '../ui/button';
 
 type GalleryImage = ImagePlaceholder & {
@@ -34,6 +33,7 @@ export function GalleryShowcase() {
   const [emblaRef, emblaApi] = useEmblaCarousel({
     align: 'start',
     containScroll: 'trimSnaps',
+    loop: true,
   });
 
   const activeImage = galleryItems[selectedIndex];
@@ -42,11 +42,11 @@ export function GalleryShowcase() {
   const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
 
   const navigate = (direction: 'next' | 'prev') => {
-    const newIndex = direction === 'next'
-      ? (selectedIndex + 1) % galleryItems.length
-      : (selectedIndex - 1 + galleryItems.length) % galleryItems.length;
-    setSelectedIndex(newIndex);
-    emblaApi?.scrollTo(newIndex);
+    if (direction === 'next') {
+        scrollNext();
+    } else {
+        scrollPrev();
+    }
   };
   
   const openLightbox = (index: number) => {
@@ -73,38 +73,37 @@ export function GalleryShowcase() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [lightboxOpen, selectedIndex]);
+  }, [lightboxOpen, selectedIndex, navigate]);
 
   return (
     <>
-      <Section className="bg-secondary">
-        <div className="max-w-5xl mx-auto">
+      <div className="max-w-5xl mx-auto">
           {/* Hero Image */}
           <div className="relative" onClick={() => openLightbox(selectedIndex)}>
             <motion.div
-              className="relative aspect-[16/10] w-full overflow-hidden rounded-lg shadow-xl cursor-pointer"
+              className="relative aspect-[4/5] w-full overflow-hidden rounded-lg shadow-xl cursor-pointer"
               whileHover={{ scale: 1.01 }}
               transition={{ duration: 0.2 }}
             >
-              <AnimatePresence initial={false}>
-                <motion.div
-                  key={activeImage.id}
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.3, ease: 'easeInOut' }}
-                  className="absolute inset-0"
-                >
-                  <Image
-                    src={activeImage.imageUrl}
-                    alt={activeImage.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={activeImage.imageHint}
-                    priority={true}
-                  />
-                </motion.div>
-              </AnimatePresence>
+              <div className="overflow-hidden h-full" ref={emblaRef}>
+                <div className="flex h-full">
+                    {galleryItems.map((image, index) => (
+                    <div
+                        key={image.id}
+                        className="min-w-0 flex-[0_0_100%] h-full relative"
+                    >
+                        <Image
+                            src={image.imageUrl}
+                            alt={image.description}
+                            fill
+                            className="object-cover"
+                            data-ai-hint={image.imageHint}
+                            priority={index === 0}
+                        />
+                    </div>
+                    ))}
+                </div>
+              </div>
             </motion.div>
             
             {/* Navigation Buttons */}
@@ -120,49 +119,7 @@ export function GalleryShowcase() {
               <span className="font-mono text-muted-foreground">{String(selectedIndex + 1).padStart(2, '0')}/{String(galleryItems.length).padStart(2, '0')}</span>
             </div>
           </div>
-          
-          {/* Filmstrip */}
-          <div className="relative mt-8">
-            <div className="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-secondary to-transparent z-10 pointer-events-none"></div>
-            <div className="absolute inset-y-0 right-0 w-8 bg-gradient-to-l from-secondary to-transparent z-10 pointer-events-none"></div>
-
-            <div className="overflow-hidden" ref={emblaRef}>
-              <div className="flex -ml-4">
-                {galleryItems.map((image, index) => (
-                  <div
-                    key={image.id}
-                    className="pl-4 min-w-0 flex-[0_0_33.33%] sm:flex-[0_0_25%] lg:flex-[0_0_20%]"
-                    onClick={() => { setSelectedIndex(index); emblaApi?.scrollTo(index); }}
-                  >
-                    <motion.div
-                      className={cn(
-                        "relative aspect-square w-full rounded-md overflow-hidden cursor-pointer transition-all duration-200",
-                        index === selectedIndex ? 'ring-2 ring-primary ring-offset-2 ring-offset-secondary' : 'ring-0'
-                      )}
-                      whileHover={{ scale: 1.05 }}
-                    >
-                      <Image
-                        src={image.imageUrl}
-                        alt={image.description}
-                        fill
-                        className="object-cover"
-                        data-ai-hint={image.imageHint}
-                      />
-                    </motion.div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* CTA */}
-          <div className="text-center mt-12">
-            <Button asChild variant="link" size="lg" className="text-foreground">
-                <Link href="/gallery">Mehr Ergebnisse <ArrowRight className="ml-2" /></Link>
-            </Button>
-        </div>
-        </div>
-      </Section>
+      </div>
       
       {/* Lightbox */}
       <AnimatePresence>
