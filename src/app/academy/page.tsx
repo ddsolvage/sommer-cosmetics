@@ -58,7 +58,7 @@ export default function AcademyPage() {
     const ctaImage = PlaceHolderImages.find(p => p.id === "hero");
     return (
         <>
-            <Section className="bg-secondary">
+            <Section className="bg-secondary pt-24 sm:pt-32">
                 <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
                     <div className="space-y-6">
                         <h1 className="text-foreground/90">
