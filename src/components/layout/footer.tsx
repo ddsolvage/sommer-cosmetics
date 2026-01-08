@@ -37,7 +37,7 @@ export function Footer() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
                 <div className="space-y-4">
                     <div className='inline-block'>
-                        <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Studio</h3>
+                        <h3 className="font-headliner text-sm font-bold tracking-wider uppercase text-muted-foreground">Studio</h3>
                         <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
@@ -52,7 +52,7 @@ export function Footer() {
                 </div>
                  <div className="space-y-4">
                     <div className='inline-block'>
-                        <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Kontakt</h3>
+                        <h3 className="font-headliner text-sm font-bold tracking-wider uppercase text-muted-foreground">Kontakt</h3>
                         <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
@@ -63,7 +63,7 @@ export function Footer() {
                 </div>
                  <div className="space-y-4">
                     <div className='inline-block'>
-                        <h3 className="text-sm font-semibold tracking-wider uppercase text-muted-foreground">Folge uns</h3>
+                        <h3 className="font-headliner text-sm font-bold tracking-wider uppercase text-muted-foreground">Folge uns</h3>
                         <div className='h-px w-1/2 bg-border mx-auto mt-2'></div>
                     </div>
                      <div className="flex justify-center gap-6 pt-4">
