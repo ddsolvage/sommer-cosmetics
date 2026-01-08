@@ -160,10 +160,10 @@ export default function Home() {
                     {qualityFeatures.map(feature => {
                         const Icon = feature.icon
                         return (
-                            <Card key={feature.title} className="bg-[#f3e7e2] border-0 shadow-none">
+                            <Card key={feature.title} className="bg-[#faf7f5] border-0 shadow-none">
                                 <CardContent className="p-6 flex items-start gap-6">
                                     <div className="flex-shrink-0">
-                                        <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-background text-primary">
+                                        <div className="flex items-center justify-center h-12 w-12 rounded-lg bg-[#f3e7e2] text-primary">
                                             <Icon className="h-6 w-6" strokeWidth={1.5}/>
                                         </div>
                                     </div>
