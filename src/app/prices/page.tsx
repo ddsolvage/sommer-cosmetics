@@ -75,7 +75,7 @@ export default function PricesPage() {
             <div className="space-y-8 sticky top-24">
                 <Card className="bg-secondary border-0">
                     <CardHeader>
-                        <CardTitle as="h2">Academy</CardTitle>
+                        <CardTitle as="h2" className="font-headliner">Academy</CardTitle>
                         <CardDescription>Investition in Ihre berufliche Zukunft.</CardDescription>
                     </CardHeader>
                     <CardContent>
