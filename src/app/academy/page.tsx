@@ -3,7 +3,7 @@
 
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle, CreditCard, Award, Briefcase, Package } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -32,18 +32,22 @@ const programs = [
 
 const trustItems = [
     {
+        icon: CreditCard,
         title: "Ratenzahlung",
         description: "via PayPal & Klarna"
     },
     {
+        icon: Award,
         title: "Zertifikat",
         description: "Offizielle Urkunde"
     },
     {
+        icon: Briefcase,
         title: "Business Coaching",
         description: "Marketing-Grundlagen inklusive"
     },
     {
+        icon: Package,
         title: "Starter-Set",
         description: "Hochwertige Produkte"
     }
@@ -51,6 +55,7 @@ const trustItems = [
 
 export default function AcademyPage() {
     const featureImage = PlaceHolderImages.find(p => p.id === "academy_hero");
+    const ctaImage = PlaceHolderImages.find(p => p.id === "hero");
     return (
         <>
             <Section className="bg-secondary">
@@ -163,18 +168,49 @@ export default function AcademyPage() {
                 </div>
             </Section>
 
-            <Section className="border-t">
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 text-center">
-                    {trustItems.map((item) => (
-                        <div key={item.title}>
-                            <p className="font-medium text-sm text-foreground">{item.title}</p>
-                            <p className="text-sm text-muted-foreground">{item.description}</p>
+            <section className="relative !p-0">
+                {ctaImage && (
+                    <Image 
+                        src={ctaImage.imageUrl}
+                        alt={ctaImage.description}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={ctaImage.imageHint}
+                    />
+                )}
+                <div className="relative z-10 bg-black/40">
+                    <Section className="text-center text-white">
+                        <div className="max-w-2xl mx-auto flex flex-col items-center space-y-12">
+                             <div className="space-y-6">
+                                <h2 className="text-white">Bereit, durchzustarten?</h2>
+                                <p className="text-white/80 max-w-prose">
+                                    Investieren Sie in Ihre Zukunft und werden Sie zur gefragten Beauty-Expertin.
+                                </p>
+                                 <Button asChild size="lg" variant="secondary">
+                                    <Link href="/academy/apply">Jetzt bewerben</Link>
+                                </Button>
+                            </div>
+
+                            <div className="w-full max-w-4xl p-6 sm:p-8 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md">
+                                <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                                    {trustItems.map((item) => {
+                                        const Icon = item.icon;
+                                        return (
+                                            <div key={item.title} className="flex flex-col items-center gap-3 text-center">
+                                                <Icon className="h-7 w-7 text-white/80 mb-2"/>
+                                                <div>
+                                                    <p className="font-medium text-sm text-white">{item.title}</p>
+                                                    <p className="text-xs text-white/60">{item.description}</p>
+                                                </div>
+                                            </div>
+                                        )
+                                    })}
+                                </div>
+                            </div>
                         </div>
-                    ))}
+                    </Section>
                 </div>
-            </Section>
+            </section>
         </>
     );
 }
-
-    
