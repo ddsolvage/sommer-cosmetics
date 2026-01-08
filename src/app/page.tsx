@@ -176,7 +176,7 @@ export default function Home() {
                     })}
                 </div>
                 <Button asChild size="lg" variant="secondary" className="mt-8">
-                    <Link href="/gallery">Mehr über uns erfahren</Link>
+                    <Link href="/gallery">Mehr Ergebnisse ansehen</Link>
                 </Button>
             </div>
         </div>
