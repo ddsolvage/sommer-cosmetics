@@ -5,7 +5,9 @@ import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Award, Briefcase, CreditCard, Package } from "lucide-react";
+import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const programs = [
     {
@@ -25,7 +27,31 @@ const programs = [
     }
 ];
 
+const benefits = [
+    {
+        icon: CreditCard,
+        title: "Ratenzahlung",
+        description: "via PayPal & Klarna"
+    },
+    {
+        icon: Award,
+        title: "Zertifikat",
+        description: "Offizielle Urkunde"
+    },
+    {
+        icon: Briefcase,
+        title: "Business Coaching",
+        description: "Marketing-Grundlagen inklusive"
+    },
+    {
+        icon: Package,
+        title: "Starter-Set",
+        description: "Hochwertige Produkte"
+    }
+];
+
 export default function AcademyPage() {
+    const heroImage = PlaceHolderImages.find(p => p.id === 'academy_hero');
     return (
         <>
             <Section className="pt-32 pb-20 text-center">
@@ -54,6 +80,47 @@ export default function AcademyPage() {
                             </CardContent>
                         </Card>
                     ))}
+                </div>
+            </Section>
+            
+            <Section className="!p-0">
+                <div className="relative flex flex-col items-center justify-center text-center text-white py-24 sm:py-32">
+                    {heroImage && (
+                        <Image
+                            src={heroImage.imageUrl}
+                            alt={heroImage.description}
+                            fill
+                            className="object-cover"
+                            data-ai-hint={heroImage.imageHint}
+                        />
+                    )}
+                    <div className="absolute inset-0 bg-black/40"></div>
+                    <div className="relative z-10 flex flex-col items-center justify-center px-4 w-full">
+                        <h2 className="text-4xl md:text-5xl font-anspruch italic">Bereit, durchzustarten?</h2>
+                        <p className="mt-4 text-lg text-white/80 max-w-xl">
+                            Investieren Sie in Ihre Zukunft und werden Sie zur gefragten Beauty-Expertin.
+                        </p>
+                        <Button asChild size="lg" className="mt-8">
+                            <Link href="/academy/bewerbung">Jetzt bewerben</Link>
+                        </Button>
+
+                        <div className="mt-20 w-full p-6 sm:p-8 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md">
+                            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                                {benefits.map((benefit) => {
+                                    const Icon = benefit.icon;
+                                    return (
+                                        <div key={benefit.title} className="flex flex-col items-center gap-3">
+                                            <Icon className="h-7 w-7 text-white/80" strokeWidth={1.5}/>
+                                            <div>
+                                                <h3 className="font-semibold text-white">{benefit.title}</h3>
+                                                <p className="text-sm text-white/60">{benefit.description}</p>
+                                            </div>
+                                        </div>
+                                    )
+                                })}
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </Section>
         </>
