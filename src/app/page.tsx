@@ -6,7 +6,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap } from "lucide-react";
-import { TreatmentShowcase } from "@/components/layout/treatment-showcase";
 import { GalleryShowcase } from "@/components/layout/gallery-showcase";
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -87,8 +86,6 @@ export default function Home() {
             </div>
         </div>
       </section>
-
-      <TreatmentShowcase />
 
       <GalleryShowcase />
 
