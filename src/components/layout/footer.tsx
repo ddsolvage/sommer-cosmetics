@@ -38,7 +38,7 @@ export function Footer() {
                 <div className="space-y-4">
                     <div className='inline-block'>
                         <h3 className="font-headliner text-sm font-bold tracking-wider uppercase text-muted-foreground">Studio</h3>
-                        <div className='h-[2px] w-1/2 bg-border mx-auto mt-2'></div>
+                        <div className='h-[2px] w-1/2 bg-[#534d46] mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
                         {navLinks.map((link) => (
@@ -53,7 +53,7 @@ export function Footer() {
                  <div className="space-y-4">
                     <div className='inline-block'>
                         <h3 className="font-headliner text-sm font-bold tracking-wider uppercase text-muted-foreground">Kontakt</h3>
-                        <div className='h-[2px] w-1/2 bg-border mx-auto mt-2'></div>
+                        <div className='h-[2px] w-1/2 bg-[#534d46] mx-auto mt-2'></div>
                     </div>
                      <ul className="space-y-3 pt-2">
                         <li><a href="mailto:info@sommer-cosmetics.de" className="text-base text-muted-foreground hover:text-foreground transition-colors">info@sommer-cosmetics.de</a></li>
@@ -64,7 +64,7 @@ export function Footer() {
                  <div className="space-y-4">
                     <div className='inline-block'>
                         <h3 className="font-headliner text-sm font-bold tracking-wider uppercase text-muted-foreground">Folge uns</h3>
-                        <div className='h-[2px] w-1/2 bg-border mx-auto mt-2'></div>
+                        <div className='h-[2px] w-1/2 bg-[#534d46] mx-auto mt-2'></div>
                     </div>
                      <div className="flex justify-center gap-6 pt-4">
                         <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors"><Instagram className="h-6 w-6" /></Link>
