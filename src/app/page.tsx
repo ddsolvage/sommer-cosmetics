@@ -86,7 +86,7 @@ export default function Home() {
         <div className="relative z-10 w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-xl space-y-6 text-left animate-fade-in-up">
                 <h1 className="text-white">
-                  <span className="font-bold font-headliner">Schönheit beginnt mit </span>
+                  <span className="font-bold font-headliner">Schönheit beginnt mit </span> 
                   <span className="font-anspruch italic">Anspruch.</span>
                 </h1>
                 <p className="text-xl md:text-2xl text-white/90 font-light max-w-prose">
@@ -168,7 +168,7 @@ export default function Home() {
                                         </div>
                                     </div>
                                     <div>
-                                        <h3 className="font-semibold text-lg mb-1 text-foreground">{feature.title}</h3>
+                                        <h3 className="font-headliner font-semibold text-lg mb-1 text-foreground">{feature.title}</h3>
                                         <p className="text-sm">{feature.description}</p>
                                     </div>
                                 </CardContent>
