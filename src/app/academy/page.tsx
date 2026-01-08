@@ -180,10 +180,10 @@ export default function AcademyPage() {
                 )}
                 <div className="relative z-10 bg-black/40">
                     <Section className="text-center text-white">
-                        <div className="max-w-2xl mx-auto flex flex-col items-center space-y-12">
-                             <div className="space-y-6">
+                        <div className="max-w-screen-xl mx-auto flex flex-col items-center space-y-12">
+                             <div className="space-y-6 max-w-2xl">
                                 <h2 className="text-white">Bereit, durchzustarten?</h2>
-                                <p className="text-white/80 max-w-prose">
+                                <p className="text-white/80 max-w-prose mx-auto">
                                     Investieren Sie in Ihre Zukunft und werden Sie zur gefragten Beauty-Expertin.
                                 </p>
                                  <Button asChild size="lg" variant="secondary">
@@ -191,7 +191,7 @@ export default function AcademyPage() {
                                 </Button>
                             </div>
 
-                            <div className="w-full max-w-4xl p-6 sm:p-8 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md">
+                            <div className="w-full p-6 sm:p-8 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md">
                                 <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                                     {trustItems.map((item) => {
                                         const Icon = item.icon;
