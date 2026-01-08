@@ -113,6 +113,24 @@
       "description": "A close-up of a woman's face with clear, glowing skin.",
       "imageUrl": "https://images.unsplash.com/photo-1581182815808-b6eb627a8798?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNraW58ZW58MHx8fHwxNzY3Nzk0Mjc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman skin"
+    },
+    {
+      "id": "service1_card",
+      "description": "A detailed shot of a lash application process",
+      "imageUrl": "https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXNoJTIwYXBwbGljYXRpb258ZW58MHx8fHwxNzY3NzEyMzU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lash application"
+    },
+    {
+      "id": "service2_card",
+      "description": "A person applying brow tint with precision",
+      "imageUrl": "https://images.unsplash.com/photo-1644903751036-adeda377f28d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicm93JTIwbGFtaW5hdGlvbnxlbnwwfHx8fDE3Njc3MTIzNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brow lamination"
+    },
+    {
+      "id": "service3_card",
+      "description": "A relaxing facial treatment in progress",
+      "imageUrl": "https://images.unsplash.com/photo-1643684391140-c5056cfd3436?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYWNpYWwlMjB0cmVhdG1lbnR8ZW58MHx8fHwxNzY3NjkzMDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "facial treatment"
     }
   ]
 }

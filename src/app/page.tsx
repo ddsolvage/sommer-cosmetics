@@ -7,6 +7,7 @@ import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap } from "lucide-react";
 import { GalleryShowcase } from "@/components/layout/gallery-showcase";
+import { TreatmentCard, TreatmentCardProps } from "@/components/layout/treatment-card";
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px" {...props}>
@@ -27,6 +28,27 @@ export default function Home() {
     PlaceHolderImages.find(p => p.id === "gallery5"),
     PlaceHolderImages.find(p => p.id === "gallery6"),
   ].filter(Boolean);
+
+   const treatments: TreatmentCardProps[] = [
+    {
+      title: "Wimpern",
+      description: "Präzise Verlängerungen und formvollendete Liftings für einen ausdrucksstarken Blick.",
+      image: PlaceHolderImages.find(p => p.id === "service1_card")!,
+      href: "/services",
+    },
+    {
+      title: "Brows",
+      description: "Perfekt geformte Augenbrauen, die Ihrem Gesicht Kontur und Definition verleihen.",
+      image: PlaceHolderImages.find(p => p.id === "service2_card")!,
+      href: "/services",
+    },
+    {
+      title: "Skin",
+      description: "Innovative Behandlungen für eine gesunde, strahlende und verjüngte Haut.",
+      image: PlaceHolderImages.find(p => p.id === "service3_card")!,
+      href: "/services",
+    },
+  ];
 
   return (
     <>
@@ -86,6 +108,23 @@ export default function Home() {
             </div>
         </div>
       </section>
+
+      <Section>
+        <div className="text-center space-y-4 max-w-2xl mx-auto">
+            <h2>Unsere Behandlungen</h2>
+            <p>Entdecken Sie unsere kuratierten Treatments für Gesicht und Augen, ausgeführt mit Präzision und Sorgfalt für ein perfektes Ergebnis.</p>
+        </div>
+        <div className="grid md:grid-cols-3 gap-8 mt-12">
+            {treatments.map((treatment) => (
+                <TreatmentCard key={treatment.title} {...treatment} />
+            ))}
+        </div>
+        <div className="text-center mt-12">
+            <Button asChild variant="secondary" size="lg">
+                <Link href="/services">Alle Behandlungen <ArrowRight /></Link>
+            </Button>
+        </div>
+      </Section>
 
       <GalleryShowcase />
 
