@@ -87,7 +87,7 @@ export default function Home() {
             <div className="max-w-xl space-y-6 text-left animate-fade-in-up">
                 <h1 className="text-white">
                   <span className="font-bold font-headliner">Schönheit beginnt mit </span>
-                  <span className="font-headline italic">Anspruch.</span>
+                  <span className="font-anspruch italic">Anspruch.</span>
                 </h1>
                 <p className="text-xl md:text-2xl text-white/90 font-light max-w-prose">
                 Studio für spezialisierte Kosmetik & professionelle Ausbildung.

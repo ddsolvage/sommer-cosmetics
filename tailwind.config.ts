@@ -11,8 +11,9 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['Cormorant Garamond', 'serif'],
+        headline: ['Great Vibes', 'cursive'],
         headliner: ['Montserrat', 'sans-serif'],
+        anspruch: ['Cormorant Garamond', 'serif'],
         code: ['monospace'],
       },
       colors: {
