@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Section } from "@/components/layout/section";
@@ -90,7 +91,7 @@ export default function AcademyPage() {
                     {programs.map(p => (
                         <Card key={p.title} className="flex flex-col h-full bg-transparent shadow-none border">
                             <CardHeader>
-                                <CardTitle as="h3">{p.title}</CardTitle>
+                                <CardTitle as="h3" className="font-headliner !text-2xl">{p.title}</CardTitle>
                                 <p className="font-semibold text-primary">{p.duration}</p>
                             </CardHeader>
                             <CardContent className="flex-grow">
