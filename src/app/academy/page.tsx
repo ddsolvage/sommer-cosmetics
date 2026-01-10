@@ -56,7 +56,9 @@ export default function AcademyPage() {
         <>
             <Section className="pt-24 sm:pt-32 pb-20 text-center">
                 <div className="max-w-3xl mx-auto">
-                    <h1 className="text-4xl sm:text-5xl md:text-6xl font-headliner tracking-tight">SOMMER Academy</h1>
+                    <h1 className="text-4xl sm:text-5xl md:text-6xl tracking-tight">
+                        <span className="font-headliner">SOMMER</span> <span className="font-anspruch italic">Academy</span>
+                    </h1>
                     <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
                         Professionelle Schulungen mit höchsten Standards – persönlich betreut, praxisnah und zertifiziert.
                     </p>
