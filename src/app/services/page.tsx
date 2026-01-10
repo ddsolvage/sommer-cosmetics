@@ -68,9 +68,6 @@ export default function ServicesPage() {
       <Section className="pt-24 sm:pt-32 pb-16">
         <div className="space-y-4 text-center">
           <h1 className="font-anspruch">Behandlungen</h1>
-          <p className="max-w-2xl mx-auto">
-            Geprägt von Präzision, Qualität und einer individuellen Beratung, um für Sie das bestmögliche Ergebnis zu erzielen.
-          </p>
         </div>
       </Section>
 
