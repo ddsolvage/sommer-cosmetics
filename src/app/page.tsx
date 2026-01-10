@@ -37,11 +37,6 @@ const testimonials = [
     name: "Julia R.",
     stars: 5,
   },
-   {
-    quote: "Ich habe hier meine Ausbildung gemacht und bin mehr als zufrieden. Super intensive Betreuung und extrem viel Praxiswissen. Fühle mich jetzt top vorbereitet.",
-    name: "Anna L.",
-    stars: 5,
-  }
 ];
 
 export default function Home() {
@@ -236,8 +231,7 @@ export default function Home() {
             <p>Echte Bewertungen von zufriedenen Kundinnen, die uns ihr Vertrauen geschenkt haben.</p>
         </div>
         
-        {/* Mobile Grid */}
-        <div className="grid md:hidden gap-6">
+        <div className="grid md:grid-cols-3 gap-6">
              {testimonials.map((testimonial, index) => (
                 <Card key={index} className="flex flex-col h-full justify-between bg-secondary/30 border-0">
                     <CardHeader>
@@ -259,44 +253,6 @@ export default function Home() {
                 </Card>
             ))}
         </div>
-
-        {/* Desktop Carousel */}
-        <Carousel
-            opts={{
-                align: "start",
-                loop: true,
-            }}
-            className="w-full hidden md:block"
-        >
-            <CarouselContent>
-                {testimonials.map((testimonial, index) => (
-                    <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                        <div className="p-1 h-full">
-                            <Card className="flex flex-col h-full justify-between bg-secondary/30 border-0">
-                                <CardHeader>
-                                    <Quote className="h-8 w-8 text-primary/50 mb-4" />
-                                    <CardTitle as="p" className="text-base font-normal !leading-relaxed text-foreground/80">
-                                        {testimonial.quote}
-                                    </CardTitle>
-                                </CardHeader>
-                                <CardContent>
-                                    <div className="flex items-center justify-between">
-                                        <p className="font-semibold text-foreground">{testimonial.name}</p>
-                                        <div className="flex">
-                                            {[...Array(testimonial.stars)].map((_, i) => (
-                                                <Star key={i} className="h-5 w-5 text-primary fill-primary" />
-                                            ))}
-                                        </div>
-                                    </div>
-                                </CardContent>
-                            </Card>
-                        </div>
-                    </CarouselItem>
-                ))}
-            </CarouselContent>
-            <CarouselPrevious className="hidden sm:inline-flex" />
-            <CarouselNext className="hidden sm:inline-flex" />
-        </Carousel>
 
         <div className="text-center mt-12">
             <Button asChild variant="secondary">
@@ -327,5 +283,3 @@ export default function Home() {
     </>
   );
 }
-
-    
