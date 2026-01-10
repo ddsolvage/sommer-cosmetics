@@ -6,10 +6,11 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap, Gem, Heart, Shield } from "lucide-react";
+import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap, Gem, Heart, Shield, Quote } from "lucide-react";
 import { GalleryShowcase } from "@/components/layout/gallery-showcase";
 import { TreatmentCard, TreatmentCardProps } from "@/components/layout/treatment-card";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px" {...props}>
@@ -20,6 +21,28 @@ const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
     </svg>
 );
 
+const testimonials = [
+  {
+    quote: "Ich war von Anfang an begeistert. Die Beratung war super ehrlich und das Ergebnis ist einfach perfekt. Ich komme definitiv wieder!",
+    name: "Laura M.",
+    stars: 5,
+  },
+  {
+    quote: "Eine absolut professionelle Arbeit in einer wunderschönen Atmosphäre. Man fühlt sich sofort wohl und bestens aufgehoben. Absolut empfehlenswert!",
+    name: "Sophie K.",
+    stars: 5,
+  },
+  {
+    quote: "Die beste Wimpernverlängerung, die ich je hatte! Super präzise Arbeit und die Haltbarkeit ist unschlagbar. Vielen Dank!",
+    name: "Julia R.",
+    stars: 5,
+  },
+   {
+    quote: "Ich habe hier meine Ausbildung gemacht und bin mehr als zufrieden. Super intensive Betreuung und extrem viel Praxiswissen. Fühle mich jetzt top vorbereitet.",
+    name: "Anna L.",
+    stars: 5,
+  }
+];
 
 export default function Home() {
   const galleryImages = [
@@ -103,7 +126,7 @@ export default function Home() {
             </div>
         </div>
         <div className="absolute bottom-12 left-1/2 -translate-x-1/2 w-full px-4 sm:px-6 lg:px-8">
-             <div className="max-w-screen-md mx-auto p-4 rounded-lg border border-white/10 bg-black/20 backdrop-blur-md shadow-lg text-white">
+             <div className="max-w-screen-md mx-auto p-4 rounded-full border border-white/10 bg-black/20 backdrop-blur-md shadow-lg text-white">
                 <div className="flex flex-wrap sm:flex-nowrap justify-center sm:justify-between items-center gap-y-2">
                     <div className="flex items-center gap-4">
                         <GoogleIcon className="w-8 h-8" />
@@ -205,6 +228,49 @@ export default function Home() {
                 </Button>
             </div>
         </div>
+      </Section>
+
+      <Section>
+        <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
+            <h2>Was meine Kundinnen sagen</h2>
+            <p>Echte Bewertungen von zufriedenen Kundinnen, die uns ihr Vertrauen geschenkt haben.</p>
+        </div>
+        <Carousel
+            opts={{
+                align: "start",
+                loop: true,
+            }}
+            className="w-full"
+        >
+            <CarouselContent>
+                {testimonials.map((testimonial, index) => (
+                    <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                        <div className="p-1 h-full">
+                            <Card className="flex flex-col h-full justify-between bg-secondary/30 border-0">
+                                <CardHeader>
+                                    <Quote className="h-8 w-8 text-primary/50 mb-4" />
+                                    <CardTitle as="p" className="text-base font-normal !leading-relaxed text-foreground/80">
+                                        {testimonial.quote}
+                                    </CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <div className="flex items-center justify-between">
+                                        <p className="font-semibold text-foreground">{testimonial.name}</p>
+                                        <div className="flex">
+                                            {[...Array(testimonial.stars)].map((_, i) => (
+                                                <Star key={i} className="h-5 w-5 text-primary fill-primary" />
+                                            ))}
+                                        </div>
+                                    </div>
+                                </CardContent>
+                            </Card>
+                        </div>
+                    </CarouselItem>
+                ))}
+            </CarouselContent>
+            <CarouselPrevious className="hidden sm:inline-flex" />
+            <CarouselNext className="hidden sm:inline-flex" />
+        </Carousel>
       </Section>
 
        <Section className="bg-secondary/50">
