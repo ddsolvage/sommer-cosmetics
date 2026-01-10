@@ -48,20 +48,20 @@ export function Header() {
     )}>
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
-          <div className="flex items-center">
+          <div className="flex-1 flex justify-start">
             <Link href="/" className="flex items-baseline space-x-2">
                 <span className={cn("font-bold font-headliner text-2xl tracking-tight")}>SOMMER</span>
                 <span className={cn("font-anspruch italic text-2xl tracking-tight")}>Cosmetics</span>
             </Link>
           </div>
-          <div className="hidden md:flex items-center gap-2">
-            <nav className="flex items-baseline space-x-2">
+          
+          <nav className="hidden md:flex flex-1 justify-center items-center gap-2">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-primary",
+                    "px-3 py-2 rounded-md text-sm font-medium transition-colors hover:text-primary relative",
                     pathname === link.href
                       ? (isTransparentHeader ? "text-white" : "text-primary")
                       : (isTransparentHeader ? "text-white/80" : "text-foreground/70"),
@@ -69,13 +69,22 @@ export function Header() {
                   )}
                 >
                   {link.label}
+                  {pathname === link.href && (
+                     <span className={cn(
+                        "absolute bottom-0 left-1/2 -translate-x-1/2 h-[2px] w-4/5 rounded-full",
+                        isTransparentHeader ? "bg-white" : "bg-primary"
+                    )}></span>
+                  )}
                 </Link>
               ))}
-            </nav>
+          </nav>
+          
+          <div className="hidden md:flex flex-1 justify-end">
             <Button asChild size="sm" variant={isTransparentHeader ? 'secondary' : 'default'} className="ml-4">
                 <Link href={contactLink.href}>{contactLink.label}</Link>
             </Button>
           </div>
+          
           <div className="md:hidden">
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
               <SheetTrigger asChild>
