@@ -97,7 +97,7 @@ export default function AcademyPage() {
                 )}
                 <div className="absolute inset-0 bg-black/40"></div>
                 <div className="relative z-10 flex flex-col items-center justify-center px-4 w-full max-w-screen-xl mx-auto">
-                    <h2 className="text-4xl md:text-5xl font-anspruch italic">Bereit, durchzustarten?</h2>
+                    
                     <p className="mt-4 text-lg text-white/80 max-w-xl">
                         Investieren Sie in Ihre Zukunft und werden Sie zur gefragten Beauty-Expertin.
                     </p>
