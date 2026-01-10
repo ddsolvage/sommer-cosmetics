@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function PerfektionstrainingPage() {
     return (
-        <Section className="pt-32">
+        <Section className="pt-24 sm:pt-32">
             <div className="max-w-3xl mx-auto space-y-16">
                 <div className="text-center space-y-4">
                     <h1 className="text-4xl sm:text-5xl font-headliner">Volumen & Perfektionstraining</h1>

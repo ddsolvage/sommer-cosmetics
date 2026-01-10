@@ -54,7 +54,7 @@ export default function AcademyPage() {
     const heroImage = PlaceHolderImages.find(p => p.id === 'academy_hero');
     return (
         <>
-            <Section className="pt-32 pb-20 text-center">
+            <Section className="pt-24 sm:pt-32 pb-20 text-center">
                 <div className="max-w-3xl mx-auto">
                     <h1 className="text-4xl sm:text-5xl md:text-6xl font-anspruch tracking-tight">Werde zertifizierte Wimpern-Stylistin</h1>
                     <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto">
