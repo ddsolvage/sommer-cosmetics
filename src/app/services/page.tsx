@@ -63,11 +63,25 @@ const qualityFeatures = [
 ];
 
 export default function ServicesPage() {
+  const heroImage = PlaceHolderImages.find(p => p.id === 'hero');
+
   return (
     <>
-      <Section className="pt-24 sm:pt-32 pb-16">
-        <div className="space-y-4 text-center">
-          <h1 className="font-anspruch">Behandlungen</h1>
+      <Section className="pt-24 sm:pt-32 pb-16 relative !py-40 flex items-center justify-center text-center">
+        {heroImage && (
+            <>
+                <Image
+                    src={heroImage.imageUrl}
+                    alt={heroImage.description}
+                    fill
+                    className="object-cover"
+                    data-ai-hint={heroImage.imageHint}
+                />
+                <div className="absolute inset-0 bg-black/40"></div>
+            </>
+        )}
+        <div className="space-y-4 text-center relative z-10">
+          <h1 className="font-anspruch text-white">Behandlungen</h1>
         </div>
       </Section>
 
