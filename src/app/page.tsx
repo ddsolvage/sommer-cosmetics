@@ -154,7 +154,7 @@ export default function Home() {
 
       <Section>
         <div className="text-center space-y-4 max-w-2xl mx-auto">
-            <h2>Unsere Behandlungen</h2>
+            <h2 className="font-anspruch">Unsere Behandlungen</h2>
             <p>Entdecken Sie unsere kuratierten Treatments für Gesicht und Augen, ausgeführt mit Präzision und Sorgfalt für ein perfektes Ergebnis.</p>
         </div>
         <div className="grid md:grid-cols-3 gap-8 mt-12">
@@ -300,3 +300,5 @@ export default function Home() {
     </>
   );
 }
+
+    
