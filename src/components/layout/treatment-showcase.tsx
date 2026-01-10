@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -147,7 +148,7 @@ export function TreatmentShowcase() {
                         className="w-full space-y-10"
                     >
                         <div>
-                            <h3 className="text-2xl font-medium tracking-tight text-foreground/90 mb-4">{activeData.signature}</h3>
+                            <h3 className="font-anspruch text-2xl font-medium tracking-tight text-foreground/90 mb-4">{activeData.signature}</h3>
                             <ul className="space-y-2.5">
                                 {activeData.results.map(item => (
                                     <li key={item} className="flex items-center gap-3">
