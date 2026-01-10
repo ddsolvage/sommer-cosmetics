@@ -282,7 +282,7 @@ export default function Home() {
 
        <Section className="bg-secondary/50">
         <div className="text-center space-y-6 max-w-xl mx-auto">
-            <h2>Kontakt</h2>
+            <h2 className="font-anspruch">Kontakt</h2>
             <p className="max-w-2xl mx-auto">Haben Sie Fragen oder möchten Sie einen Termin vereinbaren?</p>
             <div className="flex flex-col sm:flex-row gap-8 justify-center items-center">
                 <a href="mailto:info@sommer-cosmetics.de" className="flex items-center gap-2 text-lg hover:text-primary">
