@@ -82,45 +82,14 @@ export function TreatmentShowcase() {
   return (
     <>
     <Section>
-      <div className="grid md:grid-cols-2 lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-center">
-        {/* Left: Visual Panel */}
-        <div className="relative">
-            <div className="relative aspect-[3/4.5] rounded-lg">
-                <div className="absolute inset-0 bg-secondary rounded-lg transform -translate-x-2 -translate-y-2"></div>
-                <div className="absolute inset-0 rounded-lg overflow-hidden shadow-[10px_10px_30px_rgba(150,130,120,0.2),-10px_-10px_30px_rgba(255,255,255,0.7)] z-10">
-                    <AnimatePresence initial={false}>
-                        {activeImage && (
-                        <motion.div
-                            key={activeTreatment}
-                            initial={{ opacity: 0, scale: 1.05 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            exit={{ opacity: 0, scale: 1.05 }}
-                            transition={{ duration: 0.4, ease: 'easeInOut' }}
-                            className="absolute inset-0"
-                        >
-                            <Image
-                            src={activeImage.imageUrl}
-                            alt={activeImage.description}
-                            fill
-                            className="object-cover"
-                            data-ai-hint={activeImage.imageHint}
-                            />
-                             <div className="absolute inset-0 bg-black/5"></div>
-                        </motion.div>
-                        )}
-                    </AnimatePresence>
-                </div>
-            </div>
-        </div>
-
-        {/* Right: Content Panel */}
+      <div className="max-w-3xl mx-auto">
         <div className="flex flex-col">
-            <div className="mb-10">
+            <div className="mb-10 text-center">
                 <h2 className="font-headliner font-medium tracking-tight !text-4xl text-foreground">Die Essenz Ihrer Schönheit.</h2>
-                <p className="mt-3 text-lg max-w-prose text-muted-foreground/80 tracking-wide">Vollendete Rituale für Wimpern, Brauen und Haut.</p>
+                <p className="mt-3 text-lg max-w-prose text-muted-foreground/80 tracking-wide mx-auto">Vollendete Rituale für Wimpern, Brauen und Haut.</p>
             </div>
             
-            <div className="flex border-b">
+            <div className="flex border-b justify-center">
                 {treatments.map((key) => (
                     <button
                     key={key}
