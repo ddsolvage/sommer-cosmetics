@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Section } from "@/components/layout/section";
@@ -6,23 +7,26 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
+const behandlungenImageIds = [
+  "gallery1",
+  "gallery2",
+  "gallery3",
+  "gallery4",
+  "gallery5",
+  "gallery6",
+];
+
+const academyImageIds = [
+  "academy1",
+  "academy2",
+  "academy3",
+  "academy4",
+];
+
+const behandlungenImages = PlaceHolderImages.filter(p => behandlungenImageIds.includes(p.id));
+const academyImages = PlaceHolderImages.filter(p => academyImageIds.includes(p.id));
+
 export default function GalleryPage() {
-  const behandlungenImages = PlaceHolderImages.filter(p => [
-    "gallery1",
-    "gallery2",
-    "gallery3",
-    "gallery4",
-    "gallery5",
-    "gallery6",
-  ].includes(p.id));
-
-  const academyImages = PlaceHolderImages.filter(p => [
-    "academy1",
-    "academy2",
-    "academy3",
-    "academy4",
-  ].includes(p.id));
-
   return (
     <>
       <Section className="pt-24 sm:pt-32 pb-16">
