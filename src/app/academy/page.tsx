@@ -98,9 +98,7 @@ export default function AcademyPage() {
                 <div className="absolute inset-0 bg-black/40"></div>
                 <div className="relative z-10 flex flex-col items-center justify-center px-4 w-full max-w-screen-xl mx-auto">
                     
-                    <p className="mt-4 text-lg text-white/80 max-w-xl">
-                        Investieren Sie in Ihre Zukunft und werden Sie zur gefragten Beauty-Expertin.
-                    </p>
+                    
                     <Button asChild size="lg" className="mt-8">
                         <Link href="/academy/bewerbung">Jetzt bewerben</Link>
                     </Button>
