@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import Link from "next/link";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap, Gem, Heart, Shield, Quote } from "lucide-react";
+import { ArrowRight, Mail, Phone, Award, ShieldCheck, Crosshair, UserCheck, Star, ExternalLink, GraduationCap, Gem, Heart, Shield, Quote, Instagram } from "lucide-react";
 import { GalleryShowcase } from "@/components/layout/gallery-showcase";
 import { TreatmentCard, TreatmentCardProps } from "@/components/layout/treatment-card";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -271,6 +271,13 @@ export default function Home() {
             <CarouselPrevious className="hidden sm:inline-flex" />
             <CarouselNext className="hidden sm:inline-flex" />
         </Carousel>
+        <div className="text-center mt-12">
+            <Button asChild variant="secondary">
+                <Link href="#" target="_blank">
+                    <Instagram className="mr-2 h-4 w-4" /> Folge uns auf Instagram
+                </Link>
+            </Button>
+        </div>
       </Section>
 
        <Section className="bg-secondary/50">
