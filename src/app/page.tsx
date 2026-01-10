@@ -175,7 +175,7 @@ export default function Home() {
                 <GalleryShowcase />
             </div>
             <div className="space-y-8">
-                <h2 className="font-anspruch">Schönheit, die bleibt.</h2>
+                <h2 className="font-headliner">Schönheit, die bleibt.</h2>
                 <p className="text-lg">
                     SOMMER Cosmetics steht für moderne Treatments ohne Schnickschnack. Wir arbeiten mit zertifizierten Produkten, klaren Abläufen und echter Herzlichkeit. Unser Anspruch: Ergebnisse, die man sieht – und eine Erfahrung, die man spürt.
                 </p>
