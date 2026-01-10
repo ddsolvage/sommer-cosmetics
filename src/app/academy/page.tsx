@@ -99,9 +99,7 @@ export default function AcademyPage() {
                 <div className="relative z-10 flex flex-col items-center justify-center px-4 w-full max-w-screen-xl mx-auto">
                     
                     
-                    <Button asChild size="lg" className="mt-8">
-                        <Link href="/academy/bewerbung">Jetzt bewerben</Link>
-                    </Button>
+                    
 
                     <div className="mt-20 w-full p-6 sm:p-8 rounded-xl border border-white/10 bg-black/20 backdrop-blur-md">
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
