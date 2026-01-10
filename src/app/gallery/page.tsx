@@ -31,7 +31,7 @@ export default function GalleryPage() {
     <>
       <Section className="pt-24 sm:pt-32 pb-16">
         <div className="space-y-4 text-center">
-          <h1>Galerie</h1>
+          <h1 className="font-headliner">Galerie</h1>
           <p className="max-w-2xl mx-auto">
             Ein Einblick in die Ergebnisse unserer Behandlungen und Eindrücke aus der Academy.
           </p>
