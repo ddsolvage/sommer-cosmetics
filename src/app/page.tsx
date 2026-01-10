@@ -232,7 +232,7 @@ export default function Home() {
 
       <Section>
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
-            <h2 className="font-anspruch">Was meine Kundinnen sagen</h2>
+            <h2 className="font-headliner">Was meine Kundinnen sagen</h2>
             <p>Echte Bewertungen von zufriedenen Kundinnen, die uns ihr Vertrauen geschenkt haben.</p>
         </div>
         <Carousel
