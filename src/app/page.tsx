@@ -191,7 +191,7 @@ export default function Home() {
                                         </div>
                                     </div>
                                     <div>
-                                        <h3 className="font-headliner font-semibold text-lg mb-1 text-foreground">{feature.title}</h3>
+                                        <h3 className="font-headliner font-medium text-lg mb-1 text-foreground">{feature.title}</h3>
                                         <p className="text-sm">{feature.description}</p>
                                     </div>
                                 </CardContent>
@@ -235,12 +235,38 @@ export default function Home() {
             <h2 className="font-headliner">Was meine Kundinnen sagen</h2>
             <p>Echte Bewertungen von zufriedenen Kundinnen, die uns ihr Vertrauen geschenkt haben.</p>
         </div>
+        
+        {/* Mobile Grid */}
+        <div className="grid md:hidden gap-6">
+             {testimonials.map((testimonial, index) => (
+                <Card key={index} className="flex flex-col h-full justify-between bg-secondary/30 border-0">
+                    <CardHeader>
+                        <Quote className="h-8 w-8 text-primary/50 mb-4" />
+                        <CardTitle as="p" className="text-base font-normal !leading-relaxed text-foreground/80">
+                            {testimonial.quote}
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <div className="flex items-center justify-between">
+                            <p className="font-semibold text-foreground">{testimonial.name}</p>
+                            <div className="flex">
+                                {[...Array(testimonial.stars)].map((_, i) => (
+                                    <Star key={i} className="h-5 w-5 text-primary fill-primary" />
+                                ))}
+                            </div>
+                        </div>
+                    </CardContent>
+                </Card>
+            ))}
+        </div>
+
+        {/* Desktop Carousel */}
         <Carousel
             opts={{
                 align: "start",
                 loop: true,
             }}
-            className="w-full"
+            className="w-full hidden md:block"
         >
             <CarouselContent>
                 {testimonials.map((testimonial, index) => (
@@ -271,6 +297,7 @@ export default function Home() {
             <CarouselPrevious className="hidden sm:inline-flex" />
             <CarouselNext className="hidden sm:inline-flex" />
         </Carousel>
+
         <div className="text-center mt-12">
             <Button asChild variant="secondary">
                 <Link href="#" target="_blank">
@@ -282,7 +309,7 @@ export default function Home() {
 
        <Section className="bg-secondary/50">
         <div className="text-center space-y-6 max-w-xl mx-auto">
-            <h2 className="font-anspruch">Kontakt</h2>
+            <h2 className="font-headliner">Kontakt</h2>
             <p className="max-w-2xl mx-auto">Haben Sie Fragen oder möchten Sie einen Termin vereinbaren?</p>
             <div className="flex flex-col sm:flex-row gap-8 justify-center items-center">
                 <a href="mailto:info@sommer-cosmetics.de" className="flex items-center gap-2 text-lg hover:text-primary">
@@ -300,3 +327,5 @@ export default function Home() {
     </>
   );
 }
+
+    
