@@ -12,9 +12,9 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['Ephesis', 'cursive'],
+        headline: ['"Cormorant Garamond"', 'serif'],
         headliner: ['Montserrat', 'sans-serif'],
-        anspruch: ['Ephesis', 'cursive'],
+        anspruch: ['"Cormorant Garamond"', 'serif'],
         code: ['monospace'],
       },
       colors: {

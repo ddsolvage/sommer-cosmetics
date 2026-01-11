@@ -103,7 +103,7 @@ export default function Home() {
         </div>
         <div className="relative z-10 w-full max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-xl space-y-6 text-left animate-fade-in-up">
-                <h1 className="text-white">
+                <h1 className="text-white italic">
                   <span className="font-bold font-headliner">Schönheit beginnt mit </span> 
                   <span className="font-anspruch font-bold">Anspruch.</span>
                 </h1>
@@ -185,7 +185,7 @@ export default function Home() {
                 </div>
             </div>
             <div className="order-1 md:order-2 space-y-6 flex flex-col items-start">
-                <h2 className="flex items-center gap-4">
+                <h2 className="flex items-center gap-4 italic">
                   <span className="font-headliner">SOMMER</span> <span className="font-anspruch font-bold">Academy</span>
                 </h2>
                 <p className="text-lg">
@@ -260,3 +260,4 @@ export default function Home() {
     
 
     
+
