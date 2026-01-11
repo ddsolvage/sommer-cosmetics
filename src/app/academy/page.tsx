@@ -93,8 +93,8 @@ export default function AcademyFunnelPage() {
                     <div className="text-center max-w-2xl mx-auto">
                         <h2 className="font-headliner !text-4xl">Erkennst du dich hier wieder?</h2>
                     </div>
-                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 max-w-5xl mx-auto">
-                        {identificationPoints.map((point, index) => (
+                    <div className="grid sm:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto">
+                        {identificationPoints.slice(0, 4).map((point, index) => (
                            <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm">
                                <CardContent className="p-6 flex items-start gap-4">
                                    <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
@@ -102,6 +102,12 @@ export default function AcademyFunnelPage() {
                                </CardContent>
                            </Card>
                         ))}
+                         <Card className="sm:col-span-2 bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm">
+                           <CardContent className="p-6 flex items-start gap-4">
+                               <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
+                               <p className="text-base text-foreground/80 !max-w-full">{identificationPoints[4]}</p>
+                           </CardContent>
+                       </Card>
                     </div>
                  </FunnelBlock>
             </Section>
@@ -252,7 +258,7 @@ export default function AcademyFunnelPage() {
                              </CardContent>
                         </Card>
 
-                         <Card className="flex flex-col bg-secondary/50 border-0">
+                         <Card className="flex flex-col border-2 border-primary shadow-2xl">
                             <CardHeader>
                                 <CardTitle as="h3" className="font-headliner !text-2xl">Volumen & Perfektion</CardTitle>
                                 <CardDescription className="text-base !mt-2">Für Stylistinnen, die ihre Technik verfeinern, mehr verlangen und sich von der Masse abheben wollen.</CardDescription>
@@ -266,13 +272,13 @@ export default function AcademyFunnelPage() {
                                 </ul>
                             </CardContent>
                              <CardContent>
-                                <Button asChild size="lg" className="w-full" variant="secondary">
+                                <Button asChild size="lg" className="w-full">
                                     <Link href="/academy/perfektionstraining">Mehr zum Perfektionstraining <ArrowRight /></Link>
                                 </Button>
                              </CardContent>
                         </Card>
 
-                        <Card className="flex flex-col bg-secondary/50 border-0">
+                        <Card className="flex flex-col border-2 border-primary shadow-2xl">
                             <CardHeader>
                                 <CardTitle as="h3" className="font-headliner !text-2xl">Lash- & Browlifting</CardTitle>
                                 <CardDescription className="text-base !mt-2">Erweitere dein Service-Angebot um zwei der gefragtesten Beauty-Behandlungen an nur einem Tag.</CardDescription>
@@ -286,7 +292,7 @@ export default function AcademyFunnelPage() {
                                 </ul>
                             </CardContent>
                              <CardContent>
-                                <Button asChild size="lg" className="w-full" variant="secondary">
+                                <Button asChild size="lg" className="w-full">
                                     <Link href="/academy/lash-browlifting">Mehr zur Kombi-Schulung <ArrowRight /></Link>
                                 </Button>
                              </CardContent>
@@ -323,3 +329,4 @@ export default function AcademyFunnelPage() {
     
 
     
+
