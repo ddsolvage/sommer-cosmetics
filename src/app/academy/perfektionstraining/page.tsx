@@ -3,7 +3,7 @@
 
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check, Eye, MessageSquare, Sparkles, X } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -42,7 +42,7 @@ const timelineItems = [
 export default function PerfektionstrainingPage() {
     return (
         <>
-            <Section className="pt-20 mt-12 pb-20 text-center bg-secondary/30">
+            <Section className="py-20 mt-12 pb-20 text-center bg-secondary/30">
                 <FunnelBlock>
                     <h1 className="text-4xl sm:text-5xl font-headliner">Perfektionstraining für Wimpernstylistinnen</h1>
                     <p className="mt-4 text-lg max-w-2xl mx-auto text-muted-foreground">
@@ -110,17 +110,15 @@ export default function PerfektionstrainingPage() {
                             Im Perfektionstraining arbeiten wir gezielt an deinen individuellen Herausforderungen. Jeder Schritt ist darauf ausgelegt, dich auf das nächste Level zu heben.
                         </p>
                     </div>
-                    <div className="relative mt-16 max-w-3xl mx-auto">
-                        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border -translate-x-1/2 hidden md:block" aria-hidden="true"></div>
+                    <div className="mt-16 max-w-3xl mx-auto space-y-12">
                         {timelineItems.map((item, index) => {
                             const Icon = item.icon;
-                            const isEven = index % 2 === 0;
                             return (
-                                <div key={index} className="relative flex md:items-center gap-6 md:gap-12 mb-12 last:mb-0">
-                                    <div className={`flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center relative z-10 md:order-2`}>
+                                <div key={index} className="flex items-start gap-6">
+                                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
                                         <Icon className="w-6 h-6 text-primary" />
                                     </div>
-                                    <div className={`w-full md:w-1/2 text-left ${isEven ? 'md:order-1 md:text-right' : 'md:order-3 md:text-left'}`}>
+                                    <div>
                                         <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
                                         <p className="text-muted-foreground">{item.description}</p>
                                     </div>
