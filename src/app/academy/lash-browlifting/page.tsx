@@ -10,7 +10,7 @@ export default function LashBrowliftingPage() {
     return (
         <>
             {/* 1. Editorial Hero */}
-            <Section className="pt-32 pb-20 text-center bg-secondary/30">
+            <Section className="pt-20 mt-12 pb-20 text-center bg-secondary/30">
                 <h1 className="text-4xl sm:text-5xl font-headliner">Lash- & Browlifting Schulung</h1>
                 <p className="mt-4 text-lg max-w-2xl mx-auto text-muted-foreground">
                     Kompakte Intensivschulung für zwei stark nachgefragte Behandlungen – ideal als Zusatzleistung im Studio.
