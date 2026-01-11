@@ -104,15 +104,17 @@ export default function AcademyFunnelPage() {
                                </Card>
                             ))}
                         </div>
-                        <div className="grid sm:grid-cols-2 gap-6 w-full lg:w-2/3">
-                             {identificationPoints.slice(3, 5).map((point, index) => (
-                               <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm flex flex-col">
-                                   <CardContent className="p-6 flex items-start gap-4 flex-grow">
-                                       <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
-                                       <p className="text-base text-foreground/80 !max-w-full">{point}</p>
-                                   </CardContent>
-                               </Card>
-                            ))}
+                        <div className="flex justify-center w-full">
+                            <div className="grid sm:grid-cols-2 gap-6 w-full lg:w-2/3">
+                                {identificationPoints.slice(3, 5).map((point, index) => (
+                                <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm flex flex-col">
+                                    <CardContent className="p-6 flex items-start gap-4 flex-grow">
+                                        <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
+                                        <p className="text-base text-foreground/80 !max-w-full">{point}</p>
+                                    </CardContent>
+                                </Card>
+                                ))}
+                            </div>
                         </div>
                     </div>
                     <div className="text-center mt-16">
@@ -168,6 +170,12 @@ export default function AcademyFunnelPage() {
                                 </CardContent>
                             </Card>
                         ))}
+                    </div>
+                     <div className="text-center mt-16">
+                        <h3 className="font-headliner text-2xl sm:text-3xl text-primary/80">Bereit, deine eigene Erfolgsgeschichte zu schreiben?</h3>
+                        <Button asChild size="lg" className="mt-8">
+                            <Link href="/academy/bewerbung">Werde eine von ihnen</Link>
+                        </Button>
                     </div>
                 </FunnelBlock>
             </Section>
