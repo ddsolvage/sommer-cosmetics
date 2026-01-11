@@ -136,7 +136,7 @@ export default function ServicesPage() {
                                     <Icon className="h-7 w-7 text-primary" strokeWidth={1.5}/>
                                 </div>
                             </div>
-                            <h3 className="font-semibold text-lg mb-2 text-foreground">{feature.title}</h3>
+                            <h3 className="font-headliner font-semibold text-lg mb-2 text-foreground">{feature.title}</h3>
                             <p className="text-sm">{feature.description}</p>
                         </CardContent>
                     </Card>
