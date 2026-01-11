@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function GrundausbildungPage() {
     return (
-        <Section className="py-12 pt-20 mt-12">
+        <Section className="py-24 sm:py-32">
             <div className="max-w-3xl mx-auto space-y-16">
                 <div className="text-center space-y-4">
                     <h1 className="text-4xl sm:text-5xl font-headliner">Grundausbildung: 1:1 Technik</h1>
@@ -82,3 +82,5 @@ export default function GrundausbildungPage() {
         </Section>
     );
 }
+
+    

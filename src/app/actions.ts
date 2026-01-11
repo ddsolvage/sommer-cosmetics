@@ -72,3 +72,5 @@ export async function submitContactForm(prevState: FormState, formData: FormData
 
   redirect("/academy/thanks");
 }
+
+    
