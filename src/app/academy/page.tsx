@@ -6,7 +6,7 @@ import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowRight, Check, MessageSquareHeart, QuoteIcon, ThumbsDown, ThumbsUp } from "lucide-react";
+import { ArrowRight, Check, MessageSquareHeart, QuoteIcon, ThumbsDown, ThumbsUp, X } from "lucide-react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { motion } from "framer-motion";
@@ -199,19 +199,19 @@ export default function AcademyFunnelPage() {
                             </div>
                              <ul className="space-y-4">
                                 <li className="flex items-start gap-3">
-                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <X className="w-5 h-5 mt-1 text-destructive shrink-0"/>
                                     <span className="text-muted-foreground">du nur nach dem schnellsten und billigsten Zertifikat suchst.</span>
                                 </li>
                                 <li className="flex items-start gap-3">
-                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <X className="w-5 h-5 mt-1 text-destructive shrink-0"/>
                                     <span className="text-muted-foreground">du nicht bereit bist, intensiv zu üben und Feedback anzunehmen.</span>
                                 </li>
                                 <li className="flex items-start gap-3">
-                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <X className="w-5 h-5 mt-1 text-destructive shrink-0"/>
                                     <span className="text-muted-foreground">du denkst, dass man über Nacht erfolgreich wird.</span>
                                 </li>
                                 <li className="flex items-start gap-3">
-                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <X className="w-5 h-5 mt-1 text-destructive shrink-0"/>
                                     <span className="text-muted-foreground">du nur ein Hobby suchst und keine professionellen Ambitionen hast.</span>
                                 </li>
                             </ul>
