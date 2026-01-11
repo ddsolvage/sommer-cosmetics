@@ -140,15 +140,12 @@ export default function AcademyFunnelPage() {
                             </p>
                         </div>
                         <div className="aspect-square relative rounded-lg overflow-hidden shadow-xl">
-                            {founderImage && (
-                                <Image
-                                    src={founderImage.imageUrl}
-                                    alt="Gründerin von SOMMER Cosmetics"
-                                    fill
-                                    className="object-cover"
-                                    data-ai-hint={founderImage.imageHint}
-                                />
-                            )}
+                            <Image
+                                src="/sommer-academy.png"
+                                alt="Gründerin von SOMMER Cosmetics"
+                                fill
+                                className="object-cover"
+                            />
                         </div>
                     </div>
                 </FunnelBlock>
