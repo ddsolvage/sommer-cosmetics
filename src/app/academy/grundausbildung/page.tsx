@@ -77,35 +77,53 @@ export default function GrundausbildungPage() {
                         </p>
                     </div>
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
-                         <Card>
+                         <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner font-semibold">1:1 Technik von Grund auf</CardTitle>
                             </CardHeader>
+                            <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Erlerne die Basis für saubere, präzise und haltbare Wimpern-Applikationen.</p>
+                            </CardContent>
                         </Card>
-                        <Card>
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Materialkunde & Produktchemie</CardTitle>
                             </CardHeader>
+                             <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Verstehe, welche Produkte wie funktionieren, um beste Ergebnisse zu erzielen.</p>
+                            </CardContent>
                         </Card>
-                        <Card>
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Hygiene, Augenerkrankungen & Sicherheit</CardTitle>
                             </CardHeader>
+                             <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Lerne, Risiken zu erkennen und einen sicheren Arbeitsplatz zu garantieren.</p>
+                            </CardContent>
                         </Card>
-                        <Card>
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Praxis an Übungskopf & Modellen</CardTitle>
                             </CardHeader>
+                             <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Setze die Theorie unter professioneller Anleitung direkt in die Praxis um.</p>
+                            </CardContent>
                         </Card>
-                        <Card>
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Grundlagen zu Marketing & Kundengewinnung</CardTitle>
                             </CardHeader>
+                             <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Erfahre, wie du deine ersten Kundinnen gewinnst und Preise kalkulierst.</p>
+                            </CardContent>
                         </Card>
-                        <Card>
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Social Media & Bild-/Videogrundlagen</CardTitle>
                             </CardHeader>
+                             <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Lerne, deine Arbeit ansprechend zu präsentieren und online sichtbar zu werden.</p>
+                            </CardContent>
                         </Card>
                     </div>
                 </FunnelBlock>
