@@ -93,21 +93,27 @@ export default function AcademyFunnelPage() {
                     <div className="text-center max-w-2xl mx-auto">
                         <h2 className="font-headliner !text-4xl">Erkennst du dich hier wieder?</h2>
                     </div>
-                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 max-w-4xl mx-auto">
-                        {identificationPoints.slice(0, 4).map((point, index) => (
-                           <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm">
-                               <CardContent className="p-6 flex items-start gap-4">
-                                   <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
-                                   <p className="text-base text-foreground/80 !max-w-full">{point}</p>
-                               </CardContent>
-                           </Card>
-                        ))}
-                         <Card className="sm:col-span-2 lg:col-span-3 bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm">
-                           <CardContent className="p-6 flex items-start gap-4">
-                               <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
-                               <p className="text-base text-foreground/80 !max-w-full">{identificationPoints[4]}</p>
-                           </CardContent>
-                       </Card>
+                    <div className="flex flex-col items-center gap-6 mt-12 max-w-5xl mx-auto">
+                        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
+                            {identificationPoints.slice(0, 3).map((point, index) => (
+                               <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm flex flex-col">
+                                   <CardContent className="p-6 flex items-start gap-4 flex-grow">
+                                       <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
+                                       <p className="text-base text-foreground/80 !max-w-full">{point}</p>
+                                   </CardContent>
+                               </Card>
+                            ))}
+                        </div>
+                        <div className="grid sm:grid-cols-2 gap-6 w-full lg:w-2/3">
+                             {identificationPoints.slice(3, 5).map((point, index) => (
+                               <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm flex flex-col">
+                                   <CardContent className="p-6 flex items-start gap-4 flex-grow">
+                                       <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
+                                       <p className="text-base text-foreground/80 !max-w-full">{point}</p>
+                                   </CardContent>
+                               </Card>
+                            ))}
+                        </div>
                     </div>
                  </FunnelBlock>
             </Section>
@@ -331,5 +337,7 @@ export default function AcademyFunnelPage() {
     
 
 
+
+    
 
     
