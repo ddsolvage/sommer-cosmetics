@@ -79,32 +79,32 @@ export default function GrundausbildungPage() {
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
                          <Card>
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">1:1 Technik von Grund auf</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">1:1 Technik von Grund auf</CardTitle>
                             </CardHeader>
                         </Card>
                         <Card>
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Materialkunde & Produktchemie</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Materialkunde & Produktchemie</CardTitle>
                             </CardHeader>
                         </Card>
                         <Card>
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Hygiene, Augenerkrankungen & Sicherheit</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Hygiene, Augenerkrankungen & Sicherheit</CardTitle>
                             </CardHeader>
                         </Card>
                         <Card>
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Praxis an Übungskopf & Modellen</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Praxis an Übungskopf & Modellen</CardTitle>
                             </CardHeader>
                         </Card>
                         <Card>
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Grundlagen zu Marketing & Kundengewinnung</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Grundlagen zu Marketing & Kundengewinnung</CardTitle>
                             </CardHeader>
                         </Card>
                         <Card>
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Social Media & Bild-/Videogrundlagen</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Social Media & Bild-/Videogrundlagen</CardTitle>
                             </CardHeader>
                         </Card>
                     </div>
@@ -189,19 +189,19 @@ export default function GrundausbildungPage() {
                         <CardContent className="p-8">
                              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Starter-Set</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Starter-Set</h3>
                                     <p className="text-sm text-muted-foreground">Inklusive hochwertigem Set (Wert ca. 250€)</p>
                                 </div>
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Zertifikat</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Zertifikat</h3>
                                     <p className="text-sm text-muted-foreground">Nach erfolgreicher praktischer Arbeit</p>
                                 </div>
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Betreuung</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Betreuung</h3>
                                     <p className="text-sm text-muted-foreground">Persönliche Begleitung auch nach der Schulung</p>
                                 </div>
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Ratenzahlung</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Ratenzahlung</h3>
                                     <p className="text-sm text-muted-foreground">Bequem via PayPal oder Klarna möglich</p>
                                 </div>
                             </div>
