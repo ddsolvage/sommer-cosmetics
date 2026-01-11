@@ -119,7 +119,7 @@ export default function PerfektionstrainingPage() {
                                         <Icon className="w-6 h-6 text-primary" />
                                     </div>
                                     <div>
-                                        <h3 className="font-headliner font-semibold text-lg mb-2">{item.title}</h3>
+                                        <h3 className="font-headliner text-lg mb-2">{item.title}</h3>
                                         <p className="text-muted-foreground">{item.description}</p>
                                     </div>
                                 </div>
@@ -140,7 +140,7 @@ export default function PerfektionstrainingPage() {
                                 <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
                                     <Check className="w-5 h-5 text-primary"/>
                                 </div>
-                                <CardTitle as="h3" className="!text-xl text-foreground font-semibold">Geeignet, wenn du...</CardTitle>
+                                <CardTitle as="h3" className="font-headliner !text-xl text-foreground">Geeignet, wenn du...</CardTitle>
                             </CardHeader>
                             <CardContent className="p-0">
                                 <ul className="space-y-3 text-muted-foreground">
@@ -155,7 +155,7 @@ export default function PerfektionstrainingPage() {
                                 <div className="flex-shrink-0 w-10 h-10 rounded-full bg-destructive/10 flex items-center justify-center">
                                     <X className="w-5 h-5 text-destructive"/>
                                 </div>
-                                <CardTitle as="h3" className="!text-xl text-foreground font-semibold">Eher nicht, wenn du...</CardTitle>
+                                <CardTitle as="h3" className="font-headliner !text-xl text-foreground">Eher nicht, wenn du...</CardTitle>
                             </CardHeader>
                             <CardContent className="p-0">
                                 <ul className="space-y-3 text-muted-foreground">
