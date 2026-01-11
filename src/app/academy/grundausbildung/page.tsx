@@ -77,32 +77,32 @@ export default function GrundausbildungPage() {
                         </p>
                     </div>
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
-                         <Card className="bg-background/70 border-0 shadow-none">
+                         <Card>
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">1:1 Technik von Grund auf</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none">
+                        <Card>
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Materialkunde & Produktchemie</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none">
+                        <Card>
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Hygiene, Augenerkrankungen & Sicherheit</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none">
+                        <Card>
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Praxis an Übungskopf & Modellen</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none">
+                        <Card>
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Grundlagen zu Marketing & Kundengewinnung</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none">
+                        <Card>
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Social Media & Bild-/Videogrundlagen</CardTitle>
                             </CardHeader>

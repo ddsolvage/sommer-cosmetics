@@ -74,17 +74,17 @@ export default function LashBrowliftingPage() {
                         </p>
                     </div>
                     <div className="grid md:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
-                        <Card className="bg-background/70 border-0 shadow-none text-center">
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Theorie & Produktwissen</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none text-center">
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Live-Demonstration</CardTitle>
                             </CardHeader>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none text-center">
+                        <Card className="text-center">
                             <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Praxis am Modell</CardTitle>
                             </CardHeader>

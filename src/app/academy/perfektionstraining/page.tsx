@@ -74,7 +74,7 @@ export default function PerfektionstrainingPage() {
                         </p>
                     </div>
                     <div className="grid md:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
-                        <Card className="bg-background/70 border-0 shadow-none text-center">
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner">Analyse & Fehlerkorrektur</CardTitle>
                             </CardHeader>
@@ -82,7 +82,7 @@ export default function PerfektionstrainingPage() {
                                 <p className="text-sm max-w-xs mx-auto">Wir analysieren deine Arbeitsweise und korrigieren gezielt technische Fehler.</p>
                             </CardContent>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none text-center">
+                        <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-headliner">Haltbarkeit & Styling</CardTitle>
                             </CardHeader>
@@ -90,7 +90,7 @@ export default function PerfektionstrainingPage() {
                                 <p className="text-sm max-w-xs mx-auto">Vertiefe dein Wissen über Kleber, Applikation und Mappings für maximale Haltbarkeit.</p>
                             </CardContent>
                         </Card>
-                        <Card className="bg-background/70 border-0 shadow-none text-center">
+                        <Card className="text-center">
                             <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-headliner">Volumen- & Spezialtechniken</CardTitle>
                             </CardHeader>
