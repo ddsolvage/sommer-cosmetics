@@ -51,7 +51,7 @@ export default function GrundausbildungPage() {
                     <h2 className="text-3xl font-headliner mb-6 text-center">Für wen ist die Schulung?</h2>
                     <div className="grid md:grid-cols-2 gap-8">
                         <Card className="border-green-500/50 bg-green-500/5 p-6">
-                            <h3 className="flex items-center gap-2 font-semibold mb-3"><Check className="text-green-600"/> Geeignet für dich, wenn...</h3>
+                            <h3 className="flex items-center gap-2 font-headliner font-semibold mb-3"><Check className="text-green-600"/> Geeignet für dich, wenn...</h3>
                             <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                 <li>du Quereinsteigerin bist und alles von Grund auf lernen möchtest.</li>
                                 <li>du höchste Ansprüche an Qualität und Sicherheit stellst.</li>
@@ -59,7 +59,7 @@ export default function GrundausbildungPage() {
                             </ul>
                         </Card>
                          <Card className="border-red-500/50 bg-red-500/5 p-6">
-                            <h3 className="flex items-center gap-2 font-semibold mb-3"><X className="text-red-600"/> Nicht geeignet, wenn...</h3>
+                            <h3 className="flex items-center gap-2 font-headliner font-semibold mb-3"><X className="text-red-600"/> Nicht geeignet, wenn...</h3>
                             <ul className="list-disc list-inside text-muted-foreground space-y-1">
                                 <li>du eine schnelle Online-Zertifizierung suchst.</li>
                                 <li>du bereits Erfahrung in der Volumentechnik hast.</li>
