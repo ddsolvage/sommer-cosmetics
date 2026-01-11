@@ -326,7 +326,7 @@ export default function AcademyFunnelPage() {
                         <p className="text-muted-foreground mt-4 text-lg">
                            Eine Schulung bei uns ist mehr als nur ein Kurs – es ist der Startpunkt für deine neue Zukunft. Wir nehmen uns die Zeit, dich kennenzulernen, um sicherzustellen, dass unsere Academy der richtige Schritt für dich ist.
                         </p>
-                        <p className="mt-6 text-sm text-muted-foreground">
+                        <p className="mt-6 text-sm text-muted-foreground text-center mx-auto">
                             Der nächste Schritt ist eine kurze Bewerbung, damit wir dich und deine Ziele kennenlernen. Das ist für dich komplett unverbindlich.
                         </p>
                          <Button asChild size="lg" className="mt-8 animate-pulse-scale">
