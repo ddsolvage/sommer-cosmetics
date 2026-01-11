@@ -66,7 +66,7 @@ export default function ServicesPage() {
 
   return (
     <>
-      <Section className="pt-24 sm:pt-32 pb-16">
+      <Section className="pb-16 pt-20 mt-12">
         <div className="space-y-4 text-center">
           <h1 className="font-headliner">Behandlungen</h1>
           <p className="max-w-2xl mx-auto">
@@ -76,7 +76,7 @@ export default function ServicesPage() {
       </Section>
 
       
-      <Section>
+      <Section className="!pt-0">
         <div className="grid lg:grid-cols-3 gap-8 items-start">
             {Object.values(treatments).map(treatment => (
               <Card key={treatment.title} className="flex flex-col h-full overflow-hidden bg-secondary/30 border-0">
