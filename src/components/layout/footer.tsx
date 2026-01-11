@@ -22,7 +22,7 @@ export function Footer() {
     <footer className="bg-[#534d46] text-white">
       <Section className="py-20">
         <div className="text-center">
-            <div className="mb-12 flex items-center justify-center space-x-2 italic">
+            <div className="mb-12 flex items-center justify-center space-x-2">
                 <span className="font-bold font-headliner text-3xl tracking-tight text-white">SOMMER</span>
                 <span className="font-anspruch font-bold text-3xl tracking-tight text-white">Cosmetics</span>
             </div>
