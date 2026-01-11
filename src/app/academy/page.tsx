@@ -131,7 +131,7 @@ export default function AcademyFunnelPage() {
                 <FunnelBlock>
                     <div className="grid md:grid-cols-2 gap-12 lg:gap-24 items-center">
                         <div className="space-y-6">
-                            <h2 className="font-headliner !text-4xl">Ich bin nicht nur deine Lehrerin – ich bin deine Mentorin.</h2>
+                            <h2 className="font-headliner !text-4xl">Warum ich?</h2>
                             <p className="text-muted-foreground text-base">
                                 Hallo, ich bin die Gründerin von SOMMER Cosmetics. Ich kenne die Zweifel und Hürden auf dem Weg zum Erfolg nur zu gut. Aus meiner Erfahrung weiß ich: Eine Zertifizierung allein reicht nicht aus. Was du brauchst, ist eine persönliche Begleitung, die an dich glaubt und dir praxiserprobtes Wissen vermittelt – vom ersten Fächer bis zur ersten zahlenden Kundin.
                             </p>
