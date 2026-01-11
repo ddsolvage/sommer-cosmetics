@@ -105,7 +105,7 @@ export default function Home() {
             <div className="max-w-xl space-y-6 text-left animate-fade-in-up">
                 <h1 className="text-white">
                   <span className="font-bold font-headliner">Schönheit beginnt mit </span> 
-                  <span className="font-anspruch italic">Anspruch.</span>
+                  <span className="font-anspruch font-bold">Anspruch.</span>
                 </h1>
                 <p className="text-xl md:text-2xl text-white/90 font-light max-w-prose">
                 Studio für spezialisierte Kosmetik & professionelle Ausbildung.
@@ -213,7 +213,7 @@ export default function Home() {
             </div>
             <div className="order-1 md:order-2 space-y-6">
                 <h2>
-                  <span className="font-headliner">SOMMER</span> <span className="font-anspruch italic">Academy</span>
+                  <span className="font-headliner">SOMMER</span> <span className="font-anspruch font-bold">Academy</span>
                 </h2>
                 <p className="text-lg">
                     Unsere Ausbildung ist für eine neue Generation von Expertinnen, die höchste Ansprüche an ihre Arbeit stellen. Wir vermitteln technische Perfektion und unternehmerisches Denken.

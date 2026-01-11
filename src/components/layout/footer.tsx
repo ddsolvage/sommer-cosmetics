@@ -24,7 +24,7 @@ export function Footer() {
         <div className="text-center">
             <div className="mb-12">
                 <span className="font-bold font-headliner text-3xl tracking-tight text-foreground">SOMMER</span>
-                <span className="font-anspruch italic text-3xl tracking-tight text-foreground"> Cosmetics</span>
+                <span className="font-anspruch font-bold text-3xl tracking-tight text-foreground"> Cosmetics</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
