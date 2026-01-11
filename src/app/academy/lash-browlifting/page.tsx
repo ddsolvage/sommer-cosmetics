@@ -78,16 +78,25 @@ export default function LashBrowliftingPage() {
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Theorie & Produktwissen</CardTitle>
                             </CardHeader>
+                            <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Verstehe die Grundlagen und die Chemie hinter den Produkten für sichere Ergebnisse.</p>
+                            </CardContent>
                         </Card>
                         <Card className="text-center">
                             <CardHeader>
                                 <CardTitle as="h3" className="!text-xl font-semibold">Live-Demonstration</CardTitle>
                             </CardHeader>
+                            <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Beobachte die komplette Behandlung, um jeden Schritt im Detail zu sehen.</p>
+                            </CardContent>
                         </Card>
                         <Card className="text-center">
                             <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Praxis am Modell</CardTitle>
                             </CardHeader>
+                            <CardContent>
+                                <p className="text-sm max-w-xs mx-auto">Setze das Gelernte unter professioneller Anleitung direkt in die Praxis um.</p>
+                            </CardContent>
                         </Card>
                     </div>
                 </FunnelBlock>
