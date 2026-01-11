@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useActionState, useEffect } from "react";
@@ -41,7 +42,7 @@ export function ContactForm() {
   return (
     <Card className="w-full bg-secondary border-0">
       <CardHeader>
-        <CardTitle as="h2">Termin anfragen</CardTitle>
+        <CardTitle as="h2" className="font-headliner">Termin anfragen</CardTitle>
         <CardDescription>
           Für Terminanfragen oder sonstige Fragen, nutzen Sie bitte das Formular.
         </CardDescription>
