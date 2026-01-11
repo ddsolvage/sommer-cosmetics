@@ -43,7 +43,7 @@ export default function PerfektionstrainingPage() {
                 <div className="grid md:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
                     <Card className="bg-background/70 border-0 shadow-none text-center">
                         <CardHeader>
-                            <CardTitle as="h3" className="!text-xl font-semibold">Analyse & Fehlerkorrektur</CardTitle>
+                            <CardTitle as="h3" className="!text-xl font-headliner">Analyse & Fehlerkorrektur</CardTitle>
                         </CardHeader>
                         <CardContent>
                             <p className="text-sm max-w-xs mx-auto">Wir analysieren deine Arbeitsweise und korrigieren gezielt technische Fehler.</p>
@@ -51,7 +51,7 @@ export default function PerfektionstrainingPage() {
                     </Card>
                     <Card className="bg-background/70 border-0 shadow-none text-center">
                         <CardHeader>
-                            <CardTitle as="h3" className="!text-xl font-semibold">Haltbarkeit & Styling</CardTitle>
+                            <CardTitle as="h3" className="!text-xl font-headliner">Haltbarkeit & Styling</CardTitle>
                         </CardHeader>
                         <CardContent>
                              <p className="text-sm max-w-xs mx-auto">Vertiefe dein Wissen über Kleber, Applikation und Mappings für maximale Haltbarkeit.</p>
@@ -59,7 +59,7 @@ export default function PerfektionstrainingPage() {
                     </Card>
                      <Card className="bg-background/70 border-0 shadow-none text-center">
                         <CardHeader>
-                           <CardTitle as="h3" className="!text-xl font-semibold">Volumen- & Spezialtechniken</CardTitle>
+                           <CardTitle as="h3" className="!text-xl font-headliner">Volumen- & Spezialtechniken</CardTitle>
                         </CardHeader>
                         <CardContent>
                              <p className="text-sm max-w-xs mx-auto">Erlerne und verfeinere die Erstellung perfekter Volumenfächer und spezieller Looks.</p>
