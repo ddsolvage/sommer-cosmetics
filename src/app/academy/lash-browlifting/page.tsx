@@ -171,15 +171,15 @@ export default function LashBrowliftingPage() {
                         <CardContent className="p-8">
                              <div className="grid sm:grid-cols-3 gap-8 text-center">
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Dauer</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Dauer</h3>
                                     <p className="text-sm text-muted-foreground">1 intensiver Tag (ca. 8 Std.)</p>
                                 </div>
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Starter-Set</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Starter-Set</h3>
                                     <p className="text-sm text-muted-foreground">Umfangreiches Kombi-Set inklusive</p>
                                 </div>
                                 <div className="flex flex-col items-center gap-3">
-                                    <h3 className="font-semibold text-lg text-primary">Zertifikate</h3>
+                                    <h3 className="font-headliner text-lg text-primary">Zertifikate</h3>
                                     <p className="text-sm text-muted-foreground">Zwei Zertifikate (Lash- & Browlifting)</p>
                                 </div>
                             </div>
