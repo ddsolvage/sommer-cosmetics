@@ -120,31 +120,6 @@ export default function Home() {
                 </div>
             </div>
         </div>
-        <div className="absolute bottom-12 left-1/2 -translate-x-1/2 w-full px-4 sm:px-6 lg:px-8">
-             <div className="max-w-screen-md mx-auto p-4 rounded-full border border-white/10 bg-black/20 backdrop-blur-md shadow-lg text-white">
-                <div className="flex flex-wrap sm:flex-nowrap justify-center sm:justify-between items-center gap-y-2">
-                    <div className="flex items-center gap-4">
-                        <GoogleIcon className="w-8 h-8" />
-                        <div>
-                            <p className="font-semibold text-white">Hervorragend auf Google</p>
-                            <div className="flex items-center gap-2 text-sm">
-                                <span>5.0</span>
-                                <div className="flex">
-                                    {[...Array(5)].map((_, i) => (
-                                        <Star key={i} className="h-4 w-4 text-yellow-400 fill-yellow-400" />
-                                    ))}
-                                </div>
-                                <span className="text-white/70">• 100+ Bewertungen</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="#" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm hover:underline text-white/90">
-                        Alle Bewertungen ansehen
-                        <ExternalLink className="h-4 w-4" />
-                    </a>
-                </div>
-            </div>
-        </div>
       </section>
 
       <Section>
@@ -211,8 +186,8 @@ export default function Home() {
                     </div>
                 )}
             </div>
-            <div className="order-1 md:order-2 space-y-6">
-                <h2 className="flex items-center gap-2">
+            <div className="order-1 md:order-2 space-y-6 flex flex-col items-start">
+                <h2 className="flex items-center gap-4">
                   <span className="font-headliner">SOMMER</span> <span className="font-anspruch font-bold">Academy</span>
                 </h2>
                 <p className="text-lg">
