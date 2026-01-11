@@ -122,7 +122,7 @@ export default function ServicesPage() {
 
       <Section className="bg-secondary/30">
         <div className="space-y-4 text-center max-w-2xl mx-auto mb-12">
-            <h2>Unser Qualitätsversprechen</h2>
+            <h2 className="font-headliner">Unser Qualitätsversprechen</h2>
             <p>Für deine Haut nur das Beste. Darauf kannst du dich bei uns verlassen.</p>
         </div>
         <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
