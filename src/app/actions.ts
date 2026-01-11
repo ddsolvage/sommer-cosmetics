@@ -70,7 +70,7 @@ export async function submitContactForm(prevState: FormState, formData: FormData
 
   console.log("Contact form submitted:", validatedFields.data);
 
-  redirect("/academy/thanks");
+  redirect("/contact/thanks");
 }
 
     

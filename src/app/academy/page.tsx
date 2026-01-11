@@ -5,7 +5,7 @@ import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowDown, ArrowRight, Check, MessageSquareHeart, QuoteIcon, ThumbsDown, ThumbsUp } from "lucide-react";
+import { ArrowRight, Check, MessageSquareHeart, QuoteIcon, ThumbsDown, ThumbsUp } from "lucide-react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { motion } from "framer-motion";
@@ -191,13 +191,13 @@ export default function AcademyFunnelPage() {
                      <div className="text-center max-w-3xl mx-auto">
                         <h2 className="font-headliner !text-4xl">Wähle deinen Weg zum Erfolg</h2>
                         <p className="text-muted-foreground mt-4 text-base">
-                            Wir bieten zwei klare Pfade an – egal, ob du am Anfang stehst oder deine Fähigkeiten auf das nächste Level bringen willst.
+                            Wir bieten klare Pfade an, die auf deine Ziele zugeschnitten sind – egal, ob du am Anfang stehst oder deine Fähigkeiten auf das nächste Level bringen willst.
                         </p>
                     </div>
                     
-                    <div className="grid lg:grid-cols-2 gap-8 items-stretch mt-16 max-w-5xl mx-auto">
+                    <div className="grid lg:grid-cols-3 gap-8 items-stretch mt-16 max-w-6xl mx-auto">
                          <Card className="flex flex-col border-2 border-primary shadow-2xl relative overflow-hidden">
-                            <div className="absolute top-0 right-0 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-bl-lg">Beliebteste Wahl</div>
+                            <div className="absolute top-0 right-0 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-bl-lg">Für Anfänger</div>
                             <CardHeader className="pt-10">
                                 <CardTitle as="h3" className="font-headliner !text-2xl">Grundausbildung: 1:1 Technik</CardTitle>
                                 <CardDescription className="text-base !mt-2">Der perfekte Start in deine Karriere. Lerne alles, was du für einen sicheren und professionellen Start brauchst.</CardDescription>
@@ -233,6 +233,26 @@ export default function AcademyFunnelPage() {
                              <CardContent>
                                 <Button asChild size="lg" className="w-full" variant="secondary">
                                     <Link href="/academy/perfektionstraining">Mehr zum Perfektionstraining <ArrowRight /></Link>
+                                </Button>
+                             </CardContent>
+                        </Card>
+
+                        <Card className="flex flex-col bg-secondary/50 border-0">
+                            <CardHeader>
+                                <CardTitle as="h3" className="font-headliner !text-2xl">Lash- & Browlifting</CardTitle>
+                                <CardDescription className="text-base !mt-2">Erweitere dein Service-Angebot um zwei der gefragtesten Beauty-Behandlungen an nur einem Tag.</CardDescription>
+                            </CardHeader>
+                            <CardContent className="flex-grow space-y-4">
+                               <ul className="space-y-3">
+                                    <li className="flex items-center gap-3"><Check className="h-5 w-5 text-primary" /> Lashlifting Theorie & Praxis</li>
+                                    <li className="flex items-center gap-3"><Check className="h-5 w-5 text-primary" /> Browlifting Theorie & Praxis</li>
+                                    <li className="flex items-center gap-3"><Check className="h-5 w-5 text-primary" /> Produktwissen & Einwirkzeiten</li>
+                                    <li className="flex items-center gap-3"><Check className="h-5 w-5 text-primary" /> Kombi-Starter-Set & Zertifikat</li>
+                                </ul>
+                            </CardContent>
+                             <CardContent>
+                                <Button asChild size="lg" className="w-full" variant="secondary">
+                                    <Link href="/academy/lash-browlifting">Mehr zur Kombi-Schulung <ArrowRight /></Link>
                                 </Button>
                              </CardContent>
                         </Card>
