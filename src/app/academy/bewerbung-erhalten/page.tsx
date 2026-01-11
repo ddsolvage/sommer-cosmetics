@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function ThanksPage() {
   return (
-    <Section className="flex items-center justify-center min-h-[60vh] pt-24">
+    <Section className="flex items-center justify-center min-h-[60vh] py-12 pt-20 mt-12">
       <div className="flex justify-center py-12">
         <Card className="max-w-lg text-center bg-transparent border-0 shadow-none">
           <CardHeader>

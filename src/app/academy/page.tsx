@@ -28,7 +28,7 @@ const programs = [
 export default function AcademyPage() {
     return (
         <>
-            <Section className="pt-24 sm:pt-32 pb-20 text-center">
+            <Section className="py-12 pt-20 mt-12 text-center">
                 <div className="max-w-3xl mx-auto">
                     <h1 className="text-4xl sm:text-5xl md:text-6xl tracking-tight">
                         <span className="font-headliner">SOMMER</span> <span className="font-anspruch italic">Academy</span>

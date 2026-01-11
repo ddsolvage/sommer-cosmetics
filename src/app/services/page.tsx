@@ -66,7 +66,7 @@ export default function ServicesPage() {
 
   return (
     <>
-      <Section className="pb-16 pt-20 mt-12">
+      <Section className="py-12 pt-20 mt-12 pb-16">
         <div className="space-y-4 text-center">
           <h1 className="font-headliner">Behandlungen</h1>
           <p className="max-w-2xl mx-auto">

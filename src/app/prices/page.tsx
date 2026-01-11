@@ -36,7 +36,7 @@ const prices = {
 export default function PricesPage() {
   return (
     <>
-      <Section className="pt-24 sm:pt-32 pb-16">
+      <Section className="py-12 pt-20 mt-12 pb-16">
         <div className="space-y-4 text-center">
           <h1 className="font-headliner">Preise</h1>
           <p className="max-w-2xl mx-auto">
