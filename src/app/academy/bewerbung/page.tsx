@@ -85,10 +85,10 @@ export default function BewerbungPage() {
   const progress = ((currentStep + 1) / steps.length) * 100;
 
   return (
-    <Section className="py-24 sm:py-32">
+    <Section className="py-20 mt-12 sm:py-32">
       <Card className="max-w-2xl mx-auto border-0 shadow-none bg-transparent">
         <CardHeader className="text-center">
-          <CardTitle as="h1">Bewerbung für einen Schulungsplatz</CardTitle>
+          <CardTitle as="h1" className="font-headliner">Bewerbung für einen Schulungsplatz</CardTitle>
           <CardDescription className="max-w-prose mx-auto">
             Wir prüfen jede Bewerbung persönlich, um sicherzustellen, dass unsere Schulungen zu dir und deinen Zielen passen.
           </CardDescription>
@@ -214,5 +214,3 @@ export default function BewerbungPage() {
     </Section>
   );
 }
-
-    
