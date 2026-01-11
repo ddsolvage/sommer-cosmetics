@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import { Section } from "@/components/layout/section";
@@ -170,11 +171,23 @@ export default function AcademyFunnelPage() {
                                 </div>
                                 <h3 className="font-headliner text-2xl text-primary">Du bist hier goldrichtig, wenn...</h3>
                             </div>
-                            <ul className="space-y-3 text-muted-foreground list-disc list-inside">
-                                <li>du von einer Karriere als Beauty-Expertin träumst, aber nicht weißt, wo du anfangen sollst.</li>
-                                <li>du bereits Stylistin bist, aber das Gefühl hast, auf der Stelle zu treten.</li>
-                                <li>du Qualität und Sicherheit über schnelle, billige Zertifikate stellst.</li>
-                                <li>du eine Mentorin suchst, die dich auch nach der Schulung unterstützt.</li>
+                            <ul className="space-y-4">
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-primary shrink-0"/>
+                                    <span className="text-muted-foreground">du von einer Karriere als Beauty-Expertin träumst, aber nicht weißt, wo du anfangen sollst.</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-primary shrink-0"/>
+                                    <span className="text-muted-foreground">du bereits Stylistin bist, aber das Gefühl hast, auf der Stelle zu treten.</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-primary shrink-0"/>
+                                    <span className="text-muted-foreground">du Qualität und Sicherheit über schnelle, billige Zertifikate stellst.</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-primary shrink-0"/>
+                                    <span className="text-muted-foreground">du eine Mentorin suchst, die dich auch nach der Schulung unterstützt.</span>
+                                </li>
                             </ul>
                         </Card>
                         <Card className="border-destructive/20 bg-background/50 p-8 shadow-sm">
@@ -184,11 +197,23 @@ export default function AcademyFunnelPage() {
                                 </div>
                                 <h3 className="font-headliner text-2xl text-destructive">Das ist eher nichts für dich, wenn...</h3>
                             </div>
-                            <ul className="space-y-3 text-muted-foreground list-disc list-inside">
-                                <li>du nur nach dem schnellsten und billigsten Zertifikat suchst.</li>
-                                <li>du nicht bereit bist, intensiv zu üben und Feedback anzunehmen.</li>
-                                <li>du denkst, dass man über Nacht erfolgreich wird.</li>
-                                <li>du nur ein Hobby suchst und keine professionellen Ambitionen hast.</li>
+                             <ul className="space-y-4">
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <span className="text-muted-foreground">du nur nach dem schnellsten und billigsten Zertifikat suchst.</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <span className="text-muted-foreground">du nicht bereit bist, intensiv zu üben und Feedback anzunehmen.</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <span className="text-muted-foreground">du denkst, dass man über Nacht erfolgreich wird.</span>
+                                </li>
+                                <li className="flex items-start gap-3">
+                                    <Check className="w-5 h-5 mt-1 text-destructive shrink-0"/>
+                                    <span className="text-muted-foreground">du nur ein Hobby suchst und keine professionellen Ambitionen hast.</span>
+                                </li>
                             </ul>
                         </Card>
                     </div>
