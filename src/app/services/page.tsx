@@ -93,7 +93,7 @@ export default function ServicesPage() {
                     </div>
                   )}
                 <CardHeader>
-                  <CardTitle as="h2">{treatment.title}</CardTitle>
+                  <CardTitle as="h2" className="font-headline italic">{treatment.title}</CardTitle>
                   <CardDescription>{treatment.description}</CardDescription>
                 </CardHeader>
                 <CardContent className="flex-grow">
