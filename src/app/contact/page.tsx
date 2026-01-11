@@ -10,7 +10,7 @@ export default function ContactPage() {
     <>
       <Section className="py-12 pt-20 mt-12 pb-16">
         <div className="space-y-4 text-center">
-          <h1>Kontakt</h1>
+          <h1 className="font-headliner">Kontakt</h1>
           <p className="max-w-2xl mx-auto">
             Für Terminanfragen oder Fragen zu unseren Schulungen nutzen Sie bitte das Formular oder die untenstehenden Kontaktinformationen.
           </p>
