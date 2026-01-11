@@ -128,7 +128,7 @@ export default function GrundausbildungPage() {
                                         <Icon className="w-6 h-6 text-primary" />
                                     </div>
                                     <div>
-                                        <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
+                                        <h3 className="font-headliner font-semibold text-lg mb-2">{item.title}</h3>
                                         <p className="text-muted-foreground">{item.description}</p>
                                     </div>
                                 </div>
