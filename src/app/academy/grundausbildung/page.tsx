@@ -44,32 +44,32 @@ export default function GrundausbildungPage() {
                     </p>
                 </div>
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
-                    <Card className="bg-background/70">
+                    <Card className="bg-background/70 border-0 shadow-none">
                         <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">1:1 Technik von Grund auf</CardTitle>
                         </CardHeader>
                     </Card>
-                    <Card className="bg-background/70">
+                    <Card className="bg-background/70 border-0 shadow-none">
                         <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Materialkunde & Produktchemie</CardTitle>
                         </CardHeader>
                     </Card>
-                     <Card className="bg-background/70">
+                     <Card className="bg-background/70 border-0 shadow-none">
                         <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Hygiene, Augenerkrankungen & Sicherheit</CardTitle>
                         </CardHeader>
                     </Card>
-                    <Card className="bg-background/70">
+                    <Card className="bg-background/70 border-0 shadow-none">
                         <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Praxis an Übungskopf & Modellen</CardTitle>
                         </CardHeader>
                     </Card>
-                    <Card className="bg-background/70">
+                    <Card className="bg-background/70 border-0 shadow-none">
                         <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Grundlagen zu Marketing & Kundengewinnung</CardTitle>
                         </CardHeader>
                     </Card>
-                    <Card className="bg-background/70">
+                    <Card className="bg-background/70 border-0 shadow-none">
                         <CardHeader>
                             <CardTitle as="h3" className="!text-xl font-semibold">Social Media & Bild-/Videogrundlagen</CardTitle>
                         </CardHeader>
@@ -104,7 +104,7 @@ export default function GrundausbildungPage() {
                     <h2 className="font-headliner !text-4xl">Passen wir zueinander?</h2>
                 </div>
                 <div className="grid md:grid-cols-2 gap-8 mt-12 max-w-4xl mx-auto">
-                    <Card className="border-primary/20 bg-background/50 p-6">
+                    <Card className="border-primary/10 bg-transparent shadow-none p-6">
                         <CardHeader className="flex-row items-center gap-4 p-0 mb-4">
                             <Check className="w-8 h-8 text-primary/80"/>
                             <CardTitle as="h3" className="!text-xl text-foreground">Geeignet, wenn...</CardTitle>
@@ -117,7 +117,7 @@ export default function GrundausbildungPage() {
                             </ul>
                         </CardContent>
                     </Card>
-                     <Card className="border-destructive/20 bg-background/50 p-6">
+                     <Card className="border-destructive/10 bg-transparent shadow-none p-6">
                         <CardHeader className="flex-row items-center gap-4 p-0 mb-4">
                             <X className="w-8 h-8 text-destructive/80"/>
                             <CardTitle as="h3" className="!text-xl text-foreground">Nicht geeignet, wenn...</CardTitle>
@@ -138,34 +138,26 @@ export default function GrundausbildungPage() {
                     <h2 className="font-headliner !text-4xl">Rahmen & Organisation</h2>
                 </div>
                 <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12 text-center max-w-6xl mx-auto">
-                    <Card className="border-0 bg-transparent shadow-none">
-                        <CardContent className="p-0 flex flex-col items-center">
-                            <Info className="w-10 h-10 text-primary mb-3"/>
-                            <h3 className="font-semibold text-lg">Starter-Set</h3>
-                            <p className="text-sm">Inkl. hochwertigem Starterset (ca. 250 € Wert)</p>
-                        </CardContent>
-                    </Card>
-                     <Card className="border-0 bg-transparent shadow-none">
-                        <CardContent className="p-0 flex flex-col items-center">
-                            <GraduationCap className="w-10 h-10 text-primary mb-3"/>
-                            <h3 className="font-semibold text-lg">Zertifikat</h3>
-                            <p className="text-sm">Zertifikat nach erfolgreicher Teilnahme</p>
-                        </CardContent>
-                    </Card>
-                     <Card className="border-0 bg-transparent shadow-none">
-                        <CardContent className="p-0 flex flex-col items-center">
-                            <Group className="w-10 h-10 text-primary mb-3"/>
-                            <h3 className="font-semibold text-lg">Betreuung</h3>
-                            <p className="text-sm">Persönliche Betreuung auch nach der Schulung</p>
-                        </CardContent>
-                    </Card>
-                     <Card className="border-0 bg-transparent shadow-none">
-                        <CardContent className="p-0 flex flex-col items-center">
-                            <Clock className="w-10 h-10 text-primary mb-3"/>
-                            <h3 className="font-semibold text-lg">Ratenzahlung</h3>
-                            <p className="text-sm">Zahlung via PayPal / Klarna möglich</p>
-                        </CardContent>
-                    </Card>
+                    <div className="flex flex-col items-center gap-3">
+                        <Info className="w-10 h-10 text-primary"/>
+                        <h3 className="font-semibold text-lg">Starter-Set</h3>
+                        <p className="text-sm">Inkl. hochwertigem Starterset (ca. 250 € Wert)</p>
+                    </div>
+                     <div className="flex flex-col items-center gap-3">
+                        <GraduationCap className="w-10 h-10 text-primary"/>
+                        <h3 className="font-semibold text-lg">Zertifikat</h3>
+                        <p className="text-sm">Zertifikat nach erfolgreicher Teilnahme</p>
+                    </div>
+                     <div className="flex flex-col items-center gap-3">
+                        <Group className="w-10 h-10 text-primary"/>
+                        <h3 className="font-semibold text-lg">Betreuung</h3>
+                        <p className="text-sm">Persönliche Betreuung auch nach der Schulung</p>
+                    </div>
+                     <div className="flex flex-col items-center gap-3">
+                        <Clock className="w-10 h-10 text-primary"/>
+                        <h3 className="font-semibold text-lg">Ratenzahlung</h3>
+                        <p className="text-sm">Zahlung via PayPal / Klarna möglich</p>
+                    </div>
                 </div>
             </Section>
             
