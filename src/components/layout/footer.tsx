@@ -22,9 +22,9 @@ export function Footer() {
     <footer className="bg-[#f3e7e2] text-foreground">
       <Section className="py-20">
         <div className="text-center">
-            <div className="mb-12">
+            <div className="mb-12 flex items-center justify-center space-x-2">
                 <span className="font-bold font-headliner text-3xl tracking-tight text-foreground">SOMMER</span>
-                <span className="font-anspruch font-bold text-3xl tracking-tight text-foreground"> Cosmetics</span>
+                <span className="font-anspruch font-bold text-3xl tracking-tight text-foreground">Cosmetics</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">

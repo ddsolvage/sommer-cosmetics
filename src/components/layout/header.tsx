@@ -49,7 +49,7 @@ export function Header() {
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-20 items-center justify-between">
           <div className="flex-1 flex justify-start">
-            <Link href="/" className="flex items-baseline space-x-2">
+            <Link href="/" className="flex items-center space-x-2">
                 <span className={cn("font-bold font-headliner text-2xl tracking-tight")}>SOMMER</span>
                 <span className={cn("font-anspruch font-bold text-2xl tracking-tight")}>Cosmetics</span>
             </Link>
@@ -95,7 +95,7 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="right">
                 <div className="flex flex-col space-y-6 pt-6">
-                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-baseline space-x-2 text-foreground">
+                  <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center space-x-2 text-foreground">
                     <span className="font-bold font-headliner text-2xl tracking-tight">SOMMER</span>
                      <span className="font-anspruch font-bold text-2xl tracking-tight">Cosmetics</span>
                   </Link>
