@@ -68,7 +68,10 @@ export default function ServicesPage() {
     <>
       <Section className="pt-24 sm:pt-32 pb-16">
         <div className="space-y-4 text-center">
-          <h1>Behandlungen</h1>
+          <h1 className="font-headliner">Behandlungen</h1>
+          <p className="max-w-2xl mx-auto">
+            Entdecken Sie unsere kuratierten Behandlungen, die darauf ausgelegt sind, Ihre natürliche Schönheit zu unterstreichen und Ihr Wohlbefinden zu steigern.
+          </p>
         </div>
       </Section>
 
