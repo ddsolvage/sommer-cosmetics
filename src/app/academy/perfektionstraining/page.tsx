@@ -34,13 +34,13 @@ export default function PerfektionstrainingPage() {
                     <div className="grid sm:grid-cols-2 gap-8 text-center">
                         <Card className="bg-transparent border-0 shadow-none">
                             <CardContent className="p-0">
-                                <h3 className="text-xl font-semibold mb-2">Fokus auf Perfektion</h3>
+                                <h3 className="text-xl font-headliner font-semibold mb-2">Fokus auf Perfektion</h3>
                                 <p>Wir feilen gemeinsam an Details, die den Unterschied machen.</p>
                             </CardContent>
                         </Card>
                         <Card className="bg-transparent border-0 shadow-none">
                             <CardContent className="p-0">
-                                <h3 className="text-xl font-semibold mb-2">Individuelle Analyse</h3>
+                                <h3 className="text-xl font-headliner font-semibold mb-2">Individuelle Analyse</h3>
                                 <p>Wir analysieren deine bisherige Arbeit und setzen gezielt an deinen Schwächen an.</p>
                             </CardContent>
                         </Card>
@@ -82,5 +82,3 @@ export default function PerfektionstrainingPage() {
         </Section>
     );
 }
-
-    
