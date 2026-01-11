@@ -115,6 +115,15 @@ export default function AcademyFunnelPage() {
                             ))}
                         </div>
                     </div>
+                    <div className="text-center mt-16">
+                        <h3 className="font-headliner text-2xl sm:text-3xl text-primary/80">Dann ist der erste Schritt bereits getan.</h3>
+                        <p className="mt-4 max-w-xl mx-auto text-base">
+                            Der Wunsch nach Veränderung ist der stärkste Antrieb. Wenn du bereit bist, den nächsten Schritt zu gehen, sind wir da, um dich zu begleiten.
+                        </p>
+                        <Button asChild size="lg" className="mt-8">
+                            <Link href="/academy/bewerbung">Bewirb dich auf einen Platz</Link>
+                        </Button>
+                    </div>
                  </FunnelBlock>
             </Section>
 
