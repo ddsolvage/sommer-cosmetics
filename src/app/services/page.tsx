@@ -9,7 +9,6 @@ import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight, Heart, Leaf, ShieldCheck } from "lucide-react";
-import { TreatmentShowcase } from "@/components/layout/treatment-showcase";
 
 const treatments = {
   wimpern: {
@@ -73,7 +72,6 @@ export default function ServicesPage() {
         </div>
       </Section>
 
-      <TreatmentShowcase />
       
       <Section>
         <div className="grid lg:grid-cols-3 gap-8 items-start">
