@@ -92,21 +92,15 @@ export default function AcademyFunnelPage() {
                     <div className="text-center max-w-2xl mx-auto">
                         <h2 className="font-headliner !text-4xl">Erkennst du dich hier wieder?</h2>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto">
-                        {identificationPoints.slice(0, 4).map((point, index) => (
-                           <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50">
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12 max-w-5xl mx-auto">
+                        {identificationPoints.map((point, index) => (
+                           <Card key={index} className="bg-background/70 shadow-lg rounded-lg border-white/50 backdrop-blur-sm">
                                <CardContent className="p-6 flex items-start gap-4">
                                    <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
                                    <p className="text-base text-foreground/80 !max-w-full">{point}</p>
                                </CardContent>
                            </Card>
                         ))}
-                         <Card className="sm:col-span-2 bg-background/70 shadow-lg rounded-lg border-white/50">
-                            <CardContent className="p-6 flex items-start gap-4">
-                                <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
-                                <p className="text-base text-foreground/80 !max-w-full">{identificationPoints[4]}</p>
-                            </CardContent>
-                        </Card>
                     </div>
                  </FunnelBlock>
             </Section>
@@ -169,8 +163,13 @@ export default function AcademyFunnelPage() {
                         </p>
                     </div>
                     <div className="grid md:grid-cols-2 gap-8 mt-16 max-w-5xl mx-auto">
-                        <Card className="border-green-500/50 bg-green-500/5 p-8">
-                            <h3 className="flex items-center gap-3 font-headliner text-2xl mb-4 text-green-700"><ThumbsUp /> Du bist hier goldrichtig, wenn...</h3>
+                        <Card className="border-primary/20 bg-background/50 p-8 shadow-sm">
+                             <div className="flex items-center gap-4 mb-6">
+                                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                                    <ThumbsUp className="w-6 h-6 text-primary" />
+                                </div>
+                                <h3 className="font-headliner text-2xl text-primary">Du bist hier goldrichtig, wenn...</h3>
+                            </div>
                             <ul className="space-y-3 text-muted-foreground list-disc list-inside">
                                 <li>du von einer Karriere als Beauty-Expertin träumst, aber nicht weißt, wo du anfangen sollst.</li>
                                 <li>du bereits Stylistin bist, aber das Gefühl hast, auf der Stelle zu treten.</li>
@@ -178,8 +177,13 @@ export default function AcademyFunnelPage() {
                                 <li>du eine Mentorin suchst, die dich auch nach der Schulung unterstützt.</li>
                             </ul>
                         </Card>
-                        <Card className="border-red-500/50 bg-red-500/5 p-8">
-                            <h3 className="flex items-center gap-3 font-headliner text-2xl mb-4 text-red-700"><ThumbsDown /> Das ist eher nichts für dich, wenn...</h3>
+                        <Card className="border-destructive/20 bg-background/50 p-8 shadow-sm">
+                             <div className="flex items-center gap-4 mb-6">
+                                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-destructive/10 flex items-center justify-center">
+                                    <ThumbsDown className="w-6 h-6 text-destructive" />
+                                </div>
+                                <h3 className="font-headliner text-2xl text-destructive">Das ist eher nichts für dich, wenn...</h3>
+                            </div>
                             <ul className="space-y-3 text-muted-foreground list-disc list-inside">
                                 <li>du nur nach dem schnellsten und billigsten Zertifikat suchst.</li>
                                 <li>du nicht bereit bist, intensiv zu üben und Feedback anzunehmen.</li>
@@ -288,6 +292,8 @@ export default function AcademyFunnelPage() {
         </div>
     );
 }
+
+    
 
     
 
