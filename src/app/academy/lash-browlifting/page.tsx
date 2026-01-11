@@ -76,7 +76,7 @@ export default function LashBrowliftingPage() {
                     <div className="grid md:grid-cols-3 gap-8 mt-12 max-w-5xl mx-auto">
                         <Card className="text-center">
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Theorie & Produktwissen</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Theorie & Produktwissen</CardTitle>
                             </CardHeader>
                             <CardContent>
                                 <p className="text-sm max-w-xs mx-auto">Verstehe die Grundlagen und die Chemie hinter den Produkten für sichere Ergebnisse.</p>
@@ -84,7 +84,7 @@ export default function LashBrowliftingPage() {
                         </Card>
                         <Card className="text-center">
                             <CardHeader>
-                                <CardTitle as="h3" className="!text-xl font-semibold">Live-Demonstration</CardTitle>
+                                <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Live-Demonstration</CardTitle>
                             </CardHeader>
                             <CardContent>
                                 <p className="text-sm max-w-xs mx-auto">Beobachte die komplette Behandlung, um jeden Schritt im Detail zu sehen.</p>
@@ -92,7 +92,7 @@ export default function LashBrowliftingPage() {
                         </Card>
                         <Card className="text-center">
                             <CardHeader>
-                            <CardTitle as="h3" className="!text-xl font-semibold">Praxis am Modell</CardTitle>
+                            <CardTitle as="h3" className="!text-xl font-headliner font-semibold">Praxis am Modell</CardTitle>
                             </CardHeader>
                             <CardContent>
                                 <p className="text-sm max-w-xs mx-auto">Setze das Gelernte unter professioneller Anleitung direkt in die Praxis um.</p>
