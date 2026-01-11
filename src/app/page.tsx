@@ -212,7 +212,7 @@ export default function Home() {
                 )}
             </div>
             <div className="order-1 md:order-2 space-y-6">
-                <h2>
+                <h2 className="flex items-center gap-2">
                   <span className="font-headliner">SOMMER</span> <span className="font-anspruch font-bold">Academy</span>
                 </h2>
                 <p className="text-lg">
