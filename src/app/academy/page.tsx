@@ -61,7 +61,7 @@ export default function AcademyFunnelPage() {
                             <span className="text-primary/80">Eine Fähigkeit, die dich unabhängig macht.</span>
                         </h1>
                         <p className="text-lg sm:text-xl text-muted-foreground font-light !max-w-lg">
-                            Professionelle Lash & Brow Schulungen für Frauen, die Qualität lernen – nicht nur Technik.
+                            Professionelle Lash & Brow Schulungen für Frauen, die Qualität lernen wollen – nicht nur Technik.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 pt-4">
                             <Button asChild size="lg" className="animate-pulse-scale">
