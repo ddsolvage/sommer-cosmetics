@@ -180,11 +180,9 @@ export default function Home() {
       <Section>
         <div className="grid md:grid-cols-2 gap-8 lg:gap-24 items-center">
             <div className="order-2 md:order-1">
-                {PlaceHolderImages.find(p => p.id === "academy_teaser") && (
-                    <div className="aspect-[4/3] overflow-hidden">
-                        <Image src={PlaceHolderImages.find(p => p.id === "academy_teaser")!.imageUrl} alt={PlaceHolderImages.find(p => p.id === "academy_teaser")!.description} width={800} height={600} className="object-cover w-full h-full" data-ai-hint={PlaceHolderImages.find(p => p.id === "academy_teaser")!.imageHint} />
-                    </div>
-                )}
+                <div className="aspect-[4/3] overflow-hidden">
+                    <Image src="/sommer-academy.png" alt="SOMMER Cosmetics Academy" width={800} height={600} className="object-cover w-full h-full" />
+                </div>
             </div>
             <div className="order-1 md:order-2 space-y-6 flex flex-col items-start">
                 <h2 className="flex items-center gap-4">
