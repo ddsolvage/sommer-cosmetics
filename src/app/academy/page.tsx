@@ -5,18 +5,19 @@ import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowDown, ArrowRight, Check, Heart, MessageSquareHeart, ShieldCheck, Sparkles, Star, ThumbsDown, ThumbsUp, X } from "lucide-react";
+import { ArrowDown, ArrowRight, Check, MessageSquareHeart, QuoteIcon, ThumbsDown, ThumbsUp } from "lucide-react";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { motion } from "framer-motion";
 
-const FunnelBlock = ({ children, className }: { children: React.ReactNode, className?: string }) => (
+const FunnelBlock = ({ children, className, ...props }: { children: React.ReactNode, className?: string, [key: string]: any }) => (
     <motion.div
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
         className={className}
+        {...props}
     >
         {children}
     </motion.div>
@@ -35,6 +36,14 @@ const testimonials = [
   },
 ];
 
+const identificationPoints = [
+    "Ich liebe Beauty, aber mir fehlt eine klare, professionelle Anleitung.",
+    "Ich habe Angst, mein Geld in die falsche Schulung zu investieren.",
+    "Ich will nicht nur Technik lernen, sondern wirklich verstehen, warum.",
+    "Ich möchte nicht nur zertifiziert sein, sondern echte Kundinnen gewinnen.",
+    "Ich will mich mit Qualität und Können von der Masse abheben.",
+];
+
 export default function AcademyFunnelPage() {
     const heroImage = PlaceHolderImages.find(p => p.id === "academy_hero");
     const founderImage = PlaceHolderImages.find(p => p.id === "academy_teaser");
@@ -43,21 +52,57 @@ export default function AcademyFunnelPage() {
         <div className="bg-[#fdfbf9]">
 
             {/* TOFU: Aufmerksamkeit & Relevanz */}
-            <Section className="min-h-screen flex items-center justify-center text-center bg-cover bg-center !py-0 relative" style={{ backgroundImage: `url(${heroImage?.imageUrl || ''})` }}>
-                <div className="absolute inset-0 bg-black/40"></div>
-                <div className="relative z-10 text-white max-w-3xl mx-auto space-y-6 px-4 animate-fade-in-up">
-                    <h1 className="font-headliner text-4xl sm:text-5xl md:text-6xl text-shadow-md">
-                        Verwandle deine Leidenschaft für Beauty in eine Karriere.
-                    </h1>
-                    <p className="text-lg sm:text-xl text-white/90 font-light">
-                        Du träumst von einem eigenen Studio, perfekten Ergebnissen und finanzieller Freiheit – aber Unsicherheit und die Angst vor dem ersten Schritt halten dich zurück? Du bist hier genau richtig.
-                    </p>
-                    <Button asChild size="lg" variant="secondary" className="!rounded-full animate-bounce">
-                        <Link href="#mofu">
-                            Entdecke deinen Weg <ArrowDown className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
+            <Section className="min-h-[80vh] flex items-center pt-20 mt-12 !pb-12">
+                 <div className="grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    <div className="space-y-6 text-left animate-fade-in-up">
+                        <h1 className="font-headliner text-4xl sm:text-5xl md:text-6xl !leading-tight">
+                            Mehr als schöne Wimpern. <br />
+                            <span className="text-primary/80">Eine Fähigkeit, die dich unabhängig macht.</span>
+                        </h1>
+                        <p className="text-lg sm:text-xl text-muted-foreground font-light !max-w-lg">
+                            Professionelle Lash & Brow Schulungen für Frauen, die Qualität lernen – nicht nur Technik.
+                        </p>
+                        <div className="flex flex-col sm:flex-row gap-4 pt-4">
+                            <Button asChild size="lg">
+                                <Link href="#qualifizierung">Ist das richtig für mich?</Link>
+                            </Button>
+                            <Button asChild size="lg" variant="ghost">
+                                <Link href="#schulungen">Schulungen ansehen <ArrowRight className="ml-2" /></Link>
+                            </Button>
+                        </div>
+                    </div>
+                     <div className="aspect-square relative rounded-lg overflow-hidden shadow-xl hidden md:block">
+                        {heroImage && (
+                            <Image
+                                src={heroImage.imageUrl}
+                                alt="Professionelle Beauty-Schulung"
+                                fill
+                                className="object-cover"
+                                priority
+                                data-ai-hint={heroImage.imageHint}
+                            />
+                        )}
+                    </div>
                 </div>
+            </Section>
+
+            {/* Identifikation */}
+            <Section className="!py-12 bg-secondary/30">
+                 <FunnelBlock>
+                    <div className="text-center max-w-2xl mx-auto">
+                        <h2 className="font-headliner !text-4xl">Erkennst du dich hier wieder?</h2>
+                    </div>
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-12 max-w-4xl mx-auto">
+                        {identificationPoints.map((point, index) => (
+                           <Card key={index} className="border-0 bg-background/50 shadow-sm">
+                               <CardContent className="p-6 flex items-start gap-4">
+                                   <Check className="h-6 w-6 text-primary mt-1 shrink-0"/>
+                                   <p className="text-base text-foreground/80 !max-w-full">{point}</p>
+                               </CardContent>
+                           </Card>
+                        ))}
+                    </div>
+                 </FunnelBlock>
             </Section>
 
             {/* MOFU: Vertrauen & Autorität */}
@@ -72,10 +117,6 @@ export default function AcademyFunnelPage() {
                             <p className="text-muted-foreground text-base">
                                 Mein Versprechen: Bei uns bist du keine Nummer. Du bist eine zukünftige Expertin, und ich begleite dich auf jedem Schritt deines Weges.
                             </p>
-                            <div className="flex items-center gap-3 pt-4">
-                                <Sparkles className="h-6 w-6 text-primary" />
-                                <span className="font-semibold text-foreground">Deine Abkürzung zum Profi-Level</span>
-                            </div>
                         </div>
                         <div className="aspect-square relative rounded-lg overflow-hidden shadow-xl">
                             {founderImage && (
@@ -99,9 +140,7 @@ export default function AcademyFunnelPage() {
                         {testimonials.map((testimonial) => (
                             <Card key={testimonial.name} className="border-0 bg-background/50 shadow-lg">
                                 <CardHeader>
-                                    <div className="flex items-center gap-1 mb-2">
-                                        {[...Array(5)].map((_, i) => <Star key={i} className="h-5 w-5 text-primary fill-primary" />)}
-                                    </div>
+                                    <QuoteIcon className="h-8 w-8 text-primary/20 mb-2"/>
                                     <CardDescription className="!text-foreground/80 text-base">"{testimonial.quote}"</CardDescription>
                                 </CardHeader>
                                 <CardContent>
@@ -115,7 +154,7 @@ export default function AcademyFunnelPage() {
             </Section>
 
             {/* MOFU+: Qualifizierung & Einwandbehandlung */}
-            <Section className="bg-secondary/30">
+            <Section id="qualifizierung" className="bg-secondary/30">
                 <FunnelBlock>
                     <div className="text-center max-w-3xl mx-auto">
                         <h2 className="font-headliner !text-4xl">Ist diese Ausbildung das Richtige für dich?</h2>
@@ -147,7 +186,7 @@ export default function AcademyFunnelPage() {
             </Section>
             
             {/* BOFU: Entscheidung & Conversion */}
-            <Section id="bofu">
+            <Section id="schulungen">
                 <FunnelBlock>
                      <div className="text-center max-w-3xl mx-auto">
                         <h2 className="font-headliner !text-4xl">Wähle deinen Weg zum Erfolg</h2>
@@ -210,7 +249,7 @@ export default function AcademyFunnelPage() {
                            Eine Schulung bei uns ist mehr als nur ein Kurs – es ist der Startpunkt für deine neue Zukunft. Wir nehmen uns die Zeit, dich kennenzulernen, um sicherzustellen, dass unsere Academy der richtige Schritt für dich ist.
                         </p>
                         <p className="mt-6 text-sm text-muted-foreground">
-                            Der nächste Schritt ist ein kurzes, unverbindliches Gespräch. Lass uns gemeinsam herausfinden, wie wir deine Ziele erreichen können.
+                            Der nächste Schritt ist eine kurze Bewerbung, damit wir dich und deine Ziele kennenlernen. Das ist für dich komplett unverbindlich.
                         </p>
                          <Button asChild size="lg" className="mt-8 animate-pulse">
                             <Link href="/academy/bewerbung">
