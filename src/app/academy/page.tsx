@@ -64,7 +64,7 @@ export default function AcademyFunnelPage() {
                             Professionelle Lash & Brow Schulungen für Frauen, die Qualität lernen – nicht nur Technik.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                            <Button asChild size="lg" className="animate-pulse">
+                            <Button asChild size="lg" className="animate-pulse-scale">
                                 <Link href="/academy/bewerbung">Jetzt bewerben</Link>
                             </Button>
                             <Button asChild size="lg" variant="ghost">
@@ -332,7 +332,7 @@ export default function AcademyFunnelPage() {
                         <p className="mt-6 text-sm text-muted-foreground">
                             Der nächste Schritt ist eine kurze Bewerbung, damit wir dich und deine Ziele kennenlernen. Das ist für dich komplett unverbindlich.
                         </p>
-                         <Button asChild size="lg" className="mt-8 animate-pulse">
+                         <Button asChild size="lg" className="mt-8 animate-pulse-scale">
                             <Link href="/academy/bewerbung">
                                Bewirb dich jetzt auf einen Platz
                             </Link>
