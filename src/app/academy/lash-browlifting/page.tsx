@@ -2,9 +2,27 @@
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check, Clock, GraduationCap, Group, Info, ShieldCheck, Sparkles, Target, UserCheck, X } from "lucide-react";
+import { Check, Clock, Eye, GraduationCap, Group, Info, PenSquare, ShieldCheck, Sparkles, Target, UserCheck, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+
+const timelineItems = [
+    {
+        icon: PenSquare,
+        title: "Phase 1: Theorie & Demo",
+        description: "Der Tag beginnt mit einer kompakten Theorie-Einheit, gefolgt von einer Live-Demonstration beider Behandlungen durch mich.",
+    },
+    {
+        icon: Eye,
+        title: "Phase 2: Praxis am Modell",
+        description: "Du führst beide Behandlungen – Lash- und Browlifting – nacheinander unter meiner Anleitung an deinem eigenen Modell durch.",
+    },
+    {
+        icon: GraduationCap,
+        title: "Phase 3: Abschluss & Zertifikate",
+        description: "Nach erfolgreicher Praxis erhältst du zwei Zertifikate und bist bereit, die neuen Services in deinem Studio anzubieten.",
+    },
+];
 
 export default function LashBrowliftingPage() {
     return (
@@ -61,16 +79,29 @@ export default function LashBrowliftingPage() {
             
             {/* 4. Wie gearbeitet wird */}
             <Section>
-                 <div className="grid md:grid-cols-2 gap-16 items-center">
-                    <div>
-                         <h2 className="font-headliner !text-4xl">Ablauf & Arbeitsweise</h2>
-                        <p className="mt-4 text-base text-muted-foreground">
-                            Effizienz und Praxisnähe stehen im Mittelpunkt. Nach einer kompakten, aber fundierten Theoriephase und einer Live-Demonstration arbeiten Sie den Großteil des Tages selbstständig an einem echten Modell – für beide Behandlungen.
-                        </p>
-                    </div>
-                     <div className="aspect-[4/3] rounded-lg overflow-hidden">
-                        <Image src="https://picsum.photos/seed/academy-lifting/800/600" alt="Arbeitsweise in der Lifting-Schulung" width={800} height={600} className="object-cover w-full h-full" data-ai-hint="brow lamination process" />
-                    </div>
+                <div className="text-center max-w-2xl mx-auto">
+                    <h2 className="font-headliner !text-4xl">Ablauf & Arbeitsweise</h2>
+                    <p className="mt-4 text-base text-muted-foreground">
+                        Effizienz und Praxisnähe stehen im Mittelpunkt. An nur einem Tag erlernst du zwei komplette Behandlungen und bist bereit, sie anzubieten.
+                    </p>
+                </div>
+                <div className="relative mt-16 max-w-3xl mx-auto">
+                    <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border -translate-x-1/2 hidden md:block"></div>
+                    {timelineItems.map((item, index) => {
+                        const Icon = item.icon;
+                        const isEven = index % 2 === 0;
+                        return (
+                            <div key={index} className="relative flex md:items-center gap-6 md:gap-12 mb-12">
+                                <div className={`flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center relative z-10 md:order-2`}>
+                                    <Icon className="w-6 h-6 text-primary" />
+                                </div>
+                                <div className={`w-full md:w-1/2 md:order-1 text-left ${isEven ? 'md:order-1 md:text-right' : 'md:order-3 md:text-left'}`}>
+                                    <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
+                                    <p className="text-muted-foreground">{item.description}</p>
+                                </div>
+                            </div>
+                        );
+                    })}
                 </div>
             </Section>
 

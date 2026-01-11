@@ -2,9 +2,27 @@
 import { Section } from "@/components/layout/section";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check, Clock, GraduationCap, Group, Info, ShieldCheck, Sparkles, Target, UserCheck, X } from "lucide-react";
+import { Check, Clock, Eye, GraduationCap, Group, Info, MessageSquare, ShieldCheck, Sparkles, Target, UserCheck, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+
+const timelineItems = [
+    {
+        icon: MessageSquare,
+        title: "Phase 1: Bedarfsanalyse",
+        description: "Vor der Schulung besprechen wir deine aktuellen Herausforderungen und Ziele, um das Training perfekt auf dich abzustimmen.",
+    },
+    {
+        icon: Eye,
+        title: "Phase 2: Intensivtag im Studio",
+        description: "An einem ganzen Tag arbeiten wir 1:1 an deiner Technik. Wir analysieren, korrigieren und perfektionieren deine Arbeitsweise direkt am Modell.",
+    },
+    {
+        icon: Sparkles,
+        title: "Phase 3: Ergebnis & Zertifikat",
+        description: "Du verlässt das Studio mit verfeinerter Technik, neuem Selbstvertrauen und einem Zertifikat, das deine Expertise bestätigt.",
+    },
+];
 
 export default function PerfektionstrainingPage() {
     return (
@@ -70,16 +88,29 @@ export default function PerfektionstrainingPage() {
             
             {/* 4. Wie gearbeitet wird */}
             <Section>
-                 <div className="grid md:grid-cols-2 gap-16 items-center">
-                    <div>
-                         <h2 className="font-headliner !text-4xl">Ablauf & Arbeitsweise</h2>
-                        <p className="mt-4 text-base text-muted-foreground">
-                            Im Perfektionstraining arbeiten wir gezielt an deinen individuellen Herausforderungen. In einer 1:1-Betreuung oder einer Kleinstgruppe analysieren wir deine Technik und setzen genau dort an, wo du dich verbessern möchtest.
-                        </p>
-                    </div>
-                     <div className="aspect-[4/3] rounded-lg overflow-hidden">
-                        <Image src="https://picsum.photos/seed/academy-perfect/800/600" alt="Arbeitsweise im Perfektionstraining" width={800} height={600} className="object-cover w-full h-full" data-ai-hint="advanced beauty training" />
-                    </div>
+                <div className="text-center max-w-2xl mx-auto">
+                    <h2 className="font-headliner !text-4xl">Ablauf & Arbeitsweise</h2>
+                    <p className="mt-4 text-base text-muted-foreground">
+                        Im Perfektionstraining arbeiten wir gezielt an deinen individuellen Herausforderungen. Jeder Schritt ist darauf ausgelegt, dich auf das nächste Level zu heben.
+                    </p>
+                </div>
+                 <div className="relative mt-16 max-w-3xl mx-auto">
+                    <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border -translate-x-1/2 hidden md:block"></div>
+                    {timelineItems.map((item, index) => {
+                        const Icon = item.icon;
+                        const isEven = index % 2 === 0;
+                        return (
+                            <div key={index} className="relative flex md:items-center gap-6 md:gap-12 mb-12">
+                                <div className={`flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center relative z-10 md:order-2`}>
+                                    <Icon className="w-6 h-6 text-primary" />
+                                </div>
+                                <div className={`w-full md:w-1/2 md:order-1 text-left ${isEven ? 'md:order-1 md:text-right' : 'md:order-3 md:text-left'}`}>
+                                    <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
+                                    <p className="text-muted-foreground">{item.description}</p>
+                                </div>
+                            </div>
+                        );
+                    })}
                 </div>
             </Section>
 
