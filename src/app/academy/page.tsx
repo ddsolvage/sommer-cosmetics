@@ -256,7 +256,7 @@ export default function AcademyFunnelPage() {
                         </p>
                     </div>
                     
-                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch mt-16 max-w-6xl mx-auto">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch mt-16 max-w-6xl mx-auto">
                          <Card className="flex flex-col border-2 border-primary shadow-2xl relative overflow-hidden">
                             <div className="absolute top-0 right-0 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-bl-lg">Für Anfänger</div>
                             <CardHeader className="pt-10">
